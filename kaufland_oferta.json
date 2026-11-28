@@ -2,6 +2,16 @@
   {
     "store": "Kaufland",
     "category": "Hity tygodnia",
+    "name": "Polskie jabłka Szampion (luzem)",
+    "oldPrice": 4.99,
+    "newPrice": 2.99,
+    "discountPct": 40,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700094_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
     "name": "Pomidory (luzem)",
     "oldPrice": 11.99,
     "newPrice": 9.99,
@@ -77,16 +87,6 @@
     "newPrice": 1.79,
     "discountPct": 38,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20173800_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Hity tygodnia",
-    "name": "K-Stąd Takie Dobre (Polskie pieczarki)",
-    "oldPrice": 7.99,
-    "newPrice": 4.99,
-    "discountPct": 37,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700056_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -192,11 +192,11 @@
   {
     "store": "Kaufland",
     "category": "Hity tygodnia",
-    "name": "K-Stoisko Mięsne (Polski schab wieprzowy)",
-    "oldPrice": 11.99,
-    "newPrice": 7.99,
+    "name": "Krakus (Parówki)",
+    "oldPrice": 8.99,
+    "newPrice": 5.99,
     "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00094109_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20987432",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -317,26 +317,6 @@
     "newPrice": 49.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627221019_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Mandarynki Pitufo",
-    "oldPrice": 22.99,
-    "newPrice": 15.99,
-    "discountPct": 30,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/09701720_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Stąd Takie Dobre (Polskie pieczarki)",
-    "oldPrice": 7.99,
-    "newPrice": 4.99,
-    "discountPct": 37,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700056_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -546,7 +526,7 @@
     "oldPrice": 3.99,
     "newPrice": 2.79,
     "discountPct": 30,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20727770_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/2811550000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -742,16 +722,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Żeberka wieprzowe (ekstramięsne)",
-    "oldPrice": 16.99,
-    "newPrice": 14.99,
-    "discountPct": 11,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00100220_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Mięso mielone (wieprzowe z szynki)",
     "oldPrice": 16.99,
     "newPrice": 13.99,
@@ -777,26 +747,6 @@
     "newPrice": 8.99,
     "discountPct": 25,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20915796",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Stoisko Mięsne (Polski schab wieprzowy)",
-    "oldPrice": 11.99,
-    "newPrice": 7.99,
-    "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00094109_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-STOISKO MIĘSNE (Mięso mielone wołowe)",
-    "oldPrice": 16.99,
-    "newPrice": 12.99,
-    "discountPct": 23,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5900562543500_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -833,9 +783,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Filet z piersi (polskiego kurczaka)",
-    "oldPrice": null,
+    "oldPrice": 24.7,
     "newPrice": 16.99,
-    "discountPct": null,
+    "discountPct": 31,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/2823030000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1196,7 +1146,7 @@
     "oldPrice": 2.29,
     "newPrice": 1.69,
     "discountPct": 26,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20216004-1",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/2851270000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1613,9 +1563,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "K-Stąd Takie Dobre (Ogórki konserwowe)",
-    "oldPrice": 7.35,
+    "oldPrice": null,
     "newPrice": 4.99,
-    "discountPct": 32,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00048402_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1846,7 +1796,7 @@
     "oldPrice": null,
     "newPrice": 4.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20775320",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5900749022323_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2822,16 +2772,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Pedigree (Sucha karma dla psów)",
-    "oldPrice": 35.99,
-    "newPrice": 23.99,
-    "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20898581_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Dolina Noteci (Karma dla kotów)",
     "oldPrice": 7.99,
     "newPrice": 5.49,
@@ -3003,9 +2943,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Velvet (Chusteczki higieniczne)",
-    "oldPrice": 7.49,
+    "oldPrice": null,
     "newPrice": 4.99,
-    "discountPct": 33,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00113811_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -3153,9 +3093,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Switch On (Termowentylator\nbiały  2000 W)",
-    "oldPrice": 44.99,
+    "oldPrice": null,
     "newPrice": 34.99,
-    "discountPct": 22,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066629075757_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -3163,9 +3103,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Switch On (Termowentylator\nczarny, 2000 W)",
-    "oldPrice": 44.99,
+    "oldPrice": null,
     "newPrice": 34.99,
-    "discountPct": 22,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066629075740_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -3663,9 +3603,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Switch On (Rozdrabniacz uniwersalny\npoj. 300 ml)",
-    "oldPrice": 50.9,
+    "oldPrice": null,
     "newPrice": 29.99,
-    "discountPct": 41,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066633000554_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -3713,9 +3653,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Subito (Wkład LED S5 choinka\nwys.16,5 cm, śr.5,9 cm)",
-    "oldPrice": 12.99,
+    "oldPrice": null,
     "newPrice": 6.99,
-    "discountPct": 46,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20871414_P-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -4103,9 +4043,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Zestaw Podkładka pod mysz (z kubkiem)",
-    "oldPrice": 49.99,
+    "oldPrice": 34.99,
     "newPrice": 29.99,
-    "discountPct": 40,
+    "discountPct": 14,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20879289_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -4113,9 +4053,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Skarpetki świąteczne",
-    "oldPrice": 24.99,
+    "oldPrice": null,
     "newPrice": 14.99,
-    "discountPct": 40,
+    "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20879340_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -4823,9 +4763,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Znicz Choinka (czas palenia 24 h)",
-    "oldPrice": 12.99,
+    "oldPrice": null,
     "newPrice": 7.99,
-    "discountPct": 38,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20994975_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5766,7 +5706,7 @@
     "oldPrice": null,
     "newPrice": 150.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21008170_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21008170_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5836,7 +5776,7 @@
     "oldPrice": null,
     "newPrice": 24.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20988633_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988633_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5856,7 +5796,7 @@
     "oldPrice": null,
     "newPrice": 24.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20988634_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988634_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6466,7 +6406,7 @@
     "oldPrice": null,
     "newPrice": 150.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21008169_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21008169_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6476,7 +6416,7 @@
     "oldPrice": null,
     "newPrice": 799.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20951171_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20951171_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6526,7 +6466,7 @@
     "oldPrice": null,
     "newPrice": 129.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21006860_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21006860_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -7086,7 +7026,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066631022763_PL_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627557965_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9186,7 +9126,7 @@
     "oldPrice": 69.99,
     "newPrice": 54.99,
     "discountPct": 21,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5907762426633_PL_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5902194100045_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11252,26 +11192,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Sałata lodowa",
-    "oldPrice": 5.99,
-    "newPrice": 3.99,
-    "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700073A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Rzodkiewka",
-    "oldPrice": 3.99,
-    "newPrice": 2.49,
-    "discountPct": 37,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20278458A",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Ogórek długi",
     "oldPrice": 4.99,
     "newPrice": 2.99,
@@ -11297,6 +11217,26 @@
     "newPrice": 1.99,
     "discountPct": 50,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/09700082a-1",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Polskie jabłka Szampion (luzem)",
+    "oldPrice": 4.99,
+    "newPrice": 2.99,
+    "discountPct": 40,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700094_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Polskie jabłka Jonagold (luzem)",
+    "oldPrice": 4.99,
+    "newPrice": 2.99,
+    "discountPct": 40,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700097_P-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {

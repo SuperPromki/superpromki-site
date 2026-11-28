@@ -46,24 +46,13 @@
   {
     "store": "Lidl",
     "category": "Karma dla kotów",
-    "name": "MILLA'S WORLD Karma mokra dla kota",
+    "name": "MILA'S WORLD Zupa dla kota",
     "oldPrice": null,
-    "newPrice": 2.49,
+    "newPrice": 9.99,
     "discountPct": null,
     "note": null,
-    "image": "https://www.lidl.pl/assets/gcpaf8be98671aa49c5972dedd843c6d887.png",
-    "url": "https://www.lidl.pl/p/milla-s-world-karma-mokra-dla-kota/p11316669"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma mokra dla kota, pasztet",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp1c330348a6be4182970bc18dcdd8e6a5.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-pasztet/p11677614"
+    "image": "https://www.lidl.pl/assets/gcp274052e139464c1c9b98f4b57f9afb3a.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-zupa-dla-kota/p11331191"
   },
   {
     "store": "Lidl",
@@ -133,17 +122,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma mokra dla kota kawałki w sosie/galaretce",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpcb4027faab9e42839bc52d1766ee7c88.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie-galaretce/p11713660"
-  },
-  {
-    "store": "Lidl",
     "category": "Mrożone owoce i warzywa",
     "name": "Maliny",
     "oldPrice": null,
@@ -163,17 +141,6 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcpf6f954c928f44f1ababe219597e27dfe.png",
     "url": "https://www.lidl.pl/p/rzeznik-polski-kurczak-filety-z-piersi-xxl/p11219220"
-  },
-  {
-    "store": "Lidl",
-    "category": "Jajka",
-    "name": "Złota Nioska Świeże jaja ściółkowe, wielkość M, klasa A",
-    "oldPrice": null,
-    "newPrice": 8.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp3f8504f798cc416cb749cb3dc3d492e7.png",
-    "url": "https://www.lidl.pl/p/zlota-nioska-swieze-jaja-sciolkowe-wielkosc-m-klasa-a/p11277271"
   },
   {
     "store": "Lidl",
@@ -629,6 +596,17 @@
   {
     "store": "Lidl",
     "category": "Karma dla kotów",
+    "name": "MILLA'S WORLD Karma mokra dla kota",
+    "oldPrice": null,
+    "newPrice": 2.49,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpaf8be98671aa49c5972dedd843c6d887.png",
+    "url": "https://www.lidl.pl/p/milla-s-world-karma-mokra-dla-kota/p11316669"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
     "name": "MILA'S WORLD Karma sucha dla kota sterylizowanego",
     "oldPrice": null,
     "newPrice": 11.99,
@@ -705,17 +683,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Zupa dla kota",
-    "oldPrice": null,
-    "newPrice": 9.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp274052e139464c1c9b98f4b57f9afb3a.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-zupa-dla-kota/p11331191"
-  },
-  {
-    "store": "Lidl",
     "category": "Opieka nad zwierzętami i przekąski",
     "name": "MILA'S WORLD Snack dla kota, kremowa przekąska",
     "oldPrice": null,
@@ -757,6 +724,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpead50bb5a7c74912ab1196f502ea1e52.png",
     "url": "https://www.lidl.pl/p/mila-s-world-funkcyjny-przysmak-dla-kota/p11500158"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota, pasztet",
+    "oldPrice": null,
+    "newPrice": 4.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp1c330348a6be4182970bc18dcdd8e6a5.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-pasztet/p11677614"
   },
   {
     "store": "Lidl",
@@ -999,5 +977,16 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpf77c7b69ff0c4ea383fa22099ef6faec.png",
     "url": "https://www.lidl.pl/p/max-s-world-snack-dla-psa-kostki-twister/p11713658"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota kawałki w sosie/galaretce",
+    "oldPrice": null,
+    "newPrice": 4.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpcb4027faab9e42839bc52d1766ee7c88.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie-galaretce/p11713660"
   }
 ]
