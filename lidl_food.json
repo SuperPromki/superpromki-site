@@ -133,6 +133,17 @@
   },
   {
     "store": "Lidl",
+    "category": "Ryby i owoce morza",
+    "name": "Nautica Łosoś norweski w plastrach, wędzony na zimno",
+    "oldPrice": null,
+    "newPrice": 11.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpa66bbe1834c54f8fbd4a359875c61716.png",
+    "url": "https://www.lidl.pl/p/nautica-losos-norweski-w-plastrach-wedzony-na-zimno/p11008845"
+  },
+  {
+    "store": "Lidl",
     "category": "Warzywa",
     "name": "Ryneczek Lidla Cebula żółta",
     "oldPrice": null,
@@ -222,6 +233,17 @@
   {
     "store": "Lidl",
     "category": "Owoce",
+    "name": "Banany, luzem",
+    "oldPrice": null,
+    "newPrice": 3.49,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpee9b5edda4384d6fba0ac93727dd6b8c.png",
+    "url": "https://www.lidl.pl/p/banany-luzem/p11150766"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
     "name": "Grejpfrut czerwony, luzem",
     "oldPrice": 6.99,
     "newPrice": 5.49,
@@ -229,6 +251,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp19bc26b7d24a484fbcea0f738fd340ac.png",
     "url": "https://www.lidl.pl/p/grejpfrut-czerwony-luzem/p11150771"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Ryneczek Lidla Pomelo żółte, luzem",
+    "oldPrice": null,
+    "newPrice": 6.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpb5f58c1e33e14cbdaebf7c4fc20d4797.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-pomelo-zolte-luzem/p11150773"
   },
   {
     "store": "Lidl",
@@ -243,6 +276,39 @@
   },
   {
     "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Sałata lodowa",
+    "oldPrice": 5.99,
+    "newPrice": 3.49,
+    "discountPct": 41,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpeb805891366c44be80ea427dd470ba76.png",
+    "url": "https://www.lidl.pl/p/salata-lodowa/p11151017"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Ryneczek Lidla Ogórek długi zielony",
+    "oldPrice": null,
+    "newPrice": 3.49,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp7c5d9adbeeed4af7ba340e784635f4fe.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-ogorek-dlugi-zielony/p11151055"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Pomidory trimix",
+    "oldPrice": null,
+    "newPrice": 15.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp22966a32a17d45a1aea1095f216706ee.png",
+    "url": "https://www.lidl.pl/p/pomidory-trimix/p11151110"
+  },
+  {
+    "store": "Lidl",
     "category": "Kiełbasy i wędliny",
     "name": "DELUXE Zestaw salami w plastrach",
     "oldPrice": null,
@@ -251,6 +317,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpb1df701e1fe4469e8156226ee85a4f75.png",
     "url": "https://www.lidl.pl/p/deluxe-zestaw-salami-w-plastrach/p11210005"
+  },
+  {
+    "store": "Lidl",
+    "category": "Marynowane",
+    "name": "Polskie ogórki zielone",
+    "oldPrice": null,
+    "newPrice": 3.49,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp1f8d81f062c4413f848b84376c76fc2e.png",
+    "url": "https://www.lidl.pl/p/polskie-ogorki-zielone/p11214434"
   },
   {
     "store": "Lidl",
@@ -288,13 +365,13 @@
   {
     "store": "Lidl",
     "category": "Ser",
-    "name": "Mlekovita Ser gouda w plastrach, XXL",
-    "oldPrice": 28.89,
+    "name": "Mlekovita Ser gouda Kuchmistrza w plastrach, XXL",
+    "oldPrice": 29.89,
     "newPrice": 16.99,
-    "discountPct": 41,
+    "discountPct": 43,
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp576718a320644c738e6884734d77aae5.png",
-    "url": "https://www.lidl.pl/p/mlekovita-ser-gouda-w-plastrach-xxl/p11405635"
+    "url": "https://www.lidl.pl/p/mlekovita-ser-gouda-kuchmistrza-w-plastrach-xxl/p11405635"
   },
   {
     "store": "Lidl",
