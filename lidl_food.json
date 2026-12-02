@@ -13,17 +13,6 @@
   {
     "store": "Lidl",
     "category": "Karma dla psów",
-    "name": "MAX'S WORLD Karma sucha dla psa",
-    "oldPrice": null,
-    "newPrice": 24.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp5ee7a20965174b288a477465bb7ce2b9.png",
-    "url": "https://www.lidl.pl/p/max-s-world-karma-sucha-dla-psa/p11331089"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla psów",
     "name": "MAX'S WORLD Karma sucha dla psa junior/senior",
     "oldPrice": null,
     "newPrice": 17.99,
@@ -31,6 +20,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpcb0c40ee5a6645799309c8a999f27440.png",
     "url": "https://www.lidl.pl/p/max-s-world-karma-sucha-dla-psa-junior-senior/p11679279"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla psów",
+    "name": "MAX'S WORLD Karma sucha dla psa",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp5ee7a20965174b288a477465bb7ce2b9.png",
+    "url": "https://www.lidl.pl/p/max-s-world-karma-sucha-dla-psa/p11331089"
   },
   {
     "store": "Lidl",
@@ -90,6 +90,17 @@
   {
     "store": "Lidl",
     "category": "Karma dla psów",
+    "name": "MAX'S WORLD Karma mokra dla psa, pasztet",
+    "oldPrice": null,
+    "newPrice": 3.49,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp4e58e99238764ba6ab9691056ab44c1c.png",
+    "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-pasztet/p11713650"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla psów",
     "name": "MAX'S WORLD Kiełbasa dla psa",
     "oldPrice": null,
     "newPrice": 4.69,
@@ -97,6 +108,105 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpd0498f5365c84c77a013a55d98c364ec.png",
     "url": "https://www.lidl.pl/p/max-s-world-kielbasa-dla-psa/p11810622"
+  },
+  {
+    "store": "Lidl",
+    "category": "wyroby czekoladowe",
+    "name": "RAFFAELLO Praliny kokosowe",
+    "oldPrice": null,
+    "newPrice": 19.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpb35c0c710307408ebb40168f91c654c1.png",
+    "url": "https://www.lidl.pl/p/raffaello-praliny-kokosowe/p11409307"
+  },
+  {
+    "store": "Lidl",
+    "category": "Masło",
+    "name": "PILOS Masło, Mleczna krowa, 82%",
+    "oldPrice": null,
+    "newPrice": 2.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpb2470ac9ef4a4bdf9f83a8c9b79ec784.png",
+    "url": "https://www.lidl.pl/p/pilos-maslo-mleczna-krowa-82/p11676840"
+  },
+  {
+    "store": "Lidl",
+    "category": "Składniki do wypieków",
+    "name": "KUCHNIA LIDLA Cukier biały kryształ",
+    "oldPrice": null,
+    "newPrice": 1.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp81e7ea0471fa47d39b1da3a9cba29984.png",
+    "url": "https://www.lidl.pl/p/kuchnia-lidla-cukier-bialy-krysztal/p11000593"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Imbir, luzem",
+    "oldPrice": 2.49,
+    "newPrice": 1.69,
+    "discountPct": 32,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp4405fd82e55a43c9963946e35ed4faf0.png",
+    "url": "https://www.lidl.pl/p/imbir-luzem/p11029618"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Buraki gotowane",
+    "oldPrice": 4.79,
+    "newPrice": 2.99,
+    "discountPct": 37,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp7275a6a018f74b698caeb323dfddc615.png",
+    "url": "https://www.lidl.pl/p/buraki-gotowane/p11029662"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Kaki",
+    "oldPrice": 14.99,
+    "newPrice": 9.99,
+    "discountPct": 33,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpa5e058c5b34f44429b5d862ebd561d74.png",
+    "url": "https://www.lidl.pl/p/kaki/p11029962"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Kiwi",
+    "oldPrice": null,
+    "newPrice": 2.49,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp0cc32875330f418fba701ee012bfe013.png",
+    "url": "https://www.lidl.pl/p/kiwi/p11030005"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Mandarynki, luzem",
+    "oldPrice": null,
+    "newPrice": 4.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp7096935a03ad4cbc9a44e9d64056be3a.png",
+    "url": "https://www.lidl.pl/p/mandarynki-luzem/p11030024"
+  },
+  {
+    "store": "Lidl",
+    "category": "Ryby i owoce morza mrożone",
+    "name": "DELUXE Pierogi z łososiem",
+    "oldPrice": null,
+    "newPrice": 8.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpca67517b9eeb4b5b878db3ea04e53336.png",
+    "url": "https://www.lidl.pl/p/deluxe-pierogi-z-lososiem/p11040861"
   },
   {
     "store": "Lidl",
@@ -122,6 +232,204 @@
   },
   {
     "store": "Lidl",
+    "category": "Owoce",
+    "name": "Pomelo czerwone, luzem",
+    "oldPrice": null,
+    "newPrice": 6.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpaf9c0b3dd5024ceaa659f63be315a43a.png",
+    "url": "https://www.lidl.pl/p/pomelo-czerwone-luzem/p11150775"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Borówki amerykańskie",
+    "oldPrice": null,
+    "newPrice": 6.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpf1fd6dc8a3c04ab0b8b978d090749b61.png",
+    "url": "https://www.lidl.pl/p/borowki-amerykanskie/p11150945"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Brokuły",
+    "oldPrice": null,
+    "newPrice": 3.89,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpbea0d8b51cf940e9b8a4c65c658dc9bc.png",
+    "url": "https://www.lidl.pl/p/brokuly/p11151157"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Awokado zielone",
+    "oldPrice": null,
+    "newPrice": 6.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpb967e1993cd249f2b9fa514cc69c1e72.png",
+    "url": "https://www.lidl.pl/p/awokado-zielone/p11214527"
+  },
+  {
+    "store": "Lidl",
+    "category": "Składniki do wypieków",
+    "name": "POLSKI CUKIER Cukier biały kryształ",
+    "oldPrice": null,
+    "newPrice": 1.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpbf90403f72c64a428b09453978bd401c.png",
+    "url": "https://www.lidl.pl/p/polski-cukier-cukier-bialy-krysztal/p11219258"
+  },
+  {
+    "store": "Lidl",
+    "category": "Ser",
+    "name": "PILOS Ser gouda w kawałku, XXL",
+    "oldPrice": 14.99,
+    "newPrice": 8.49,
+    "discountPct": 43,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp88eda0cd5bb5494d9635fe742dbe7e25.jpg",
+    "url": "https://www.lidl.pl/p/pilos-ser-gouda-w-kawalku-xxl/p11219541"
+  },
+  {
+    "store": "Lidl",
+    "category": "Napoje bezalkoholowe",
+    "name": "Pepsi, 7 UP lub Mirinda",
+    "oldPrice": null,
+    "newPrice": 12.98,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpcd70aa8bc86d48f2a31bc5ec4e031d97.png",
+    "url": "https://www.lidl.pl/p/pepsi-7-up-lub-mirinda/p11254626"
+  },
+  {
+    "store": "Lidl",
+    "category": "Wieprzowina",
+    "name": "RZEŹNIK Schab wieprzowy bez kości",
+    "oldPrice": null,
+    "newPrice": 9.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpf4995eeb8a2f44acb22301e381e6967b.png",
+    "url": "https://www.lidl.pl/p/rzeznik-schab-wieprzowy-bez-kosci/p11305121"
+  },
+  {
+    "store": "Lidl",
+    "category": "Oleje i smary",
+    "name": "KUJAWSKI Olej rzepakowy",
+    "oldPrice": null,
+    "newPrice": 17.97,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpf41756b42af74e2cb43b3d8efc681ac3.png",
+    "url": "https://www.lidl.pl/p/kujawski-olej-rzepakowy/p11405848"
+  },
+  {
+    "store": "Lidl",
+    "category": "Ryby i owoce morza",
+    "name": "TARG RYBNY LIDLA Pstrąg tęczowy patroszony",
+    "oldPrice": null,
+    "newPrice": 26.9,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp7edaa2d2f45a4ffea5146c7123315051.png",
+    "url": "https://www.lidl.pl/p/targ-rybny-lidla-pstrag-teczowy-patroszony/p11405943"
+  },
+  {
+    "store": "Lidl",
+    "category": "wyroby czekoladowe",
+    "name": "Kinder Niespodzianka",
+    "oldPrice": null,
+    "newPrice": 5.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp30aa136174ee45e4b8b8762d89ac47bd.png",
+    "url": "https://www.lidl.pl/p/kinder-niespodzianka/p11409640"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "KABANOS Boczek góralski",
+    "oldPrice": 2.89,
+    "newPrice": 1.49,
+    "discountPct": 48,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp1c0966d67ec6478b9814da35b48b5369.png",
+    "url": "https://www.lidl.pl/p/kabanos-boczek-goralski/p11419085"
+  },
+  {
+    "store": "Lidl",
+    "category": "Ser",
+    "name": "PILOS Holenderska gouda w plastrach",
+    "oldPrice": 9.99,
+    "newPrice": 5.49,
+    "discountPct": 45,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp3e4269474ea640c8a789bdf7109543f5.png",
+    "url": "https://www.lidl.pl/p/pilos-holenderska-gouda-w-plastrach/p11426673"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "PIKOK Kiełbasa żywiecka, XXL",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp9845b9f7fb6a4ee3baf6203084d13b8d.png",
+    "url": "https://www.lidl.pl/p/pikok-kielbasa-zywiecka-xxl/p11434966"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "PIKOK Parówki z szynki, XXL",
+    "oldPrice": 11.39,
+    "newPrice": 6.99,
+    "discountPct": 38,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp598bf72a630b4590a90dafc23da1faab.png",
+    "url": "https://www.lidl.pl/p/pikok-parowki-z-szynki-xxl/p11437364"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Ryneczek Lidla Polska sałata batawska z korzeniem",
+    "oldPrice": 5.99,
+    "newPrice": 4.79,
+    "discountPct": 20,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpb1947a6fca5148fcb42c77b307658a1f.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-polska-salata-batawska-z-korzeniem/p11492478"
+  },
+  {
+    "store": "Lidl",
+    "category": "Woda",
+    "name": "Nestlé Woda mineralna niegazowana",
+    "oldPrice": null,
+    "newPrice": 11.34,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp8a7c0f9d35bb4adfae3311ef306cbfab.png",
+    "url": "https://www.lidl.pl/p/nestle-woda-mineralna-niegazowana/p12215673"
+  },
+  {
+    "store": "Lidl",
+    "category": "Napoje bezalkoholowe",
+    "name": "Coca-Cola Coca-Cola",
+    "oldPrice": null,
+    "newPrice": 19.96,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp0a8b4501f4784546bd25d7a3a4001b4e.png",
+    "url": "https://www.lidl.pl/p/coca-cola-coca-cola/p12215676"
+  },
+  {
+    "store": "Lidl",
     "category": "Konserwy owocowe i warzywne",
     "name": "FRESHONA Owoce mrożone",
     "oldPrice": null,
@@ -133,14 +441,14 @@
   },
   {
     "store": "Lidl",
-    "category": "Ryby i owoce morza",
-    "name": "Nautica Łosoś norweski w plastrach, wędzony na zimno",
-    "oldPrice": null,
-    "newPrice": 11.99,
-    "discountPct": null,
+    "category": "Ser",
+    "name": "Mlekovita Ser gouda Kuchmistrza w plastrach, XXL",
+    "oldPrice": 29.89,
+    "newPrice": 15.99,
+    "discountPct": 46,
     "note": null,
-    "image": "https://www.lidl.pl/assets/gcpa66bbe1834c54f8fbd4a359875c61716.png",
-    "url": "https://www.lidl.pl/p/nautica-losos-norweski-w-plastrach-wedzony-na-zimno/p11008845"
+    "image": "https://www.lidl.pl/assets/gcp576718a320644c738e6884734d77aae5.png",
+    "url": "https://www.lidl.pl/p/mlekovita-ser-gouda-kuchmistrza-w-plastrach-xxl/p11405635"
   },
   {
     "store": "Lidl",
@@ -353,6 +661,50 @@
   },
   {
     "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota, kawałki w sosie",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp1ee13598681b4610840534c5974fa055.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie/p11329208"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla psów",
+    "name": "Max's World Karma mokra dla psa, pâté, saszetki",
+    "oldPrice": null,
+    "newPrice": 26.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpfd5d83e5b28c401daffc9472bd5a4494.png",
+    "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-pate-saszetki/p11329249"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota, kawałki w galaretce",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp91df9ffeb0894472824e21dd0a996222.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-galaretce/p11330843"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "Mila's World Karma mokra dla kota, kawałki w galaretce, saszetki",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpb05721b9bb3d49a6aed4c441c5c2b9e7.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-galaretce-saszetki/p11330857"
+  },
+  {
+    "store": "Lidl",
     "category": "Karma dla psów",
     "name": "MAX'S WORLD Karma mokra dla psa, kawałki w sosie",
     "oldPrice": null,
@@ -361,17 +713,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp0fcf26f653c4403197ecbbf1786bd08f.png",
     "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-kawalki-w-sosie/p11331724"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ser",
-    "name": "Mlekovita Ser gouda Kuchmistrza w plastrach, XXL",
-    "oldPrice": 29.89,
-    "newPrice": 16.99,
-    "discountPct": 43,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp576718a320644c738e6884734d77aae5.png",
-    "url": "https://www.lidl.pl/p/mlekovita-ser-gouda-kuchmistrza-w-plastrach-xxl/p11405635"
   },
   {
     "store": "Lidl",
@@ -419,17 +760,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Masło",
-    "name": "PILOS Masło, Mleczna krowa, 82%",
-    "oldPrice": null,
-    "newPrice": 2.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpb2470ac9ef4a4bdf9f83a8c9b79ec784.png",
-    "url": "https://www.lidl.pl/p/pilos-maslo-mleczna-krowa-82/p11676840"
-  },
-  {
-    "store": "Lidl",
     "category": "Napoje bezalkoholowe",
     "name": "SCHWEPPES Napój gazowany",
     "oldPrice": null,
@@ -471,17 +801,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpb4e436fd6f93406cb53636eb729fea76.png",
     "url": "https://www.lidl.pl/p/deluxe-deluxe-tort/p11041298"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla psów",
-    "name": "MAX'S WORLD Karma mokra dla psa, pasztet",
-    "oldPrice": null,
-    "newPrice": 3.49,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp4e58e99238764ba6ab9691056ab44c1c.png",
-    "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-pasztet/p11713650"
   },
   {
     "store": "Lidl",
@@ -532,55 +851,11 @@
     "category": "Karma dla kotów",
     "name": "MILA'S WORLD Karma mokra dla kota, kawałki w sosie",
     "oldPrice": null,
-    "newPrice": 24.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp1ee13598681b4610840534c5974fa055.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie/p11329208"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma mokra dla kota, kawałki w sosie",
-    "oldPrice": null,
     "newPrice": 18.99,
     "discountPct": null,
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp00c49f698bb446de87600d0d12bb7850.png",
     "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie/p11329229"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla psów",
-    "name": "Max's World Karma mokra dla psa, pâté, saszetki",
-    "oldPrice": null,
-    "newPrice": 26.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpfd5d83e5b28c401daffc9472bd5a4494.png",
-    "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-pate-saszetki/p11329249"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma mokra dla kota, kawałki w galaretce",
-    "oldPrice": null,
-    "newPrice": 24.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp91df9ffeb0894472824e21dd0a996222.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-galaretce/p11330843"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "Mila's World Karma mokra dla kota, kawałki w galaretce, saszetki",
-    "oldPrice": null,
-    "newPrice": 24.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpb05721b9bb3d49a6aed4c441c5c2b9e7.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-galaretce-saszetki/p11330857"
   },
   {
     "store": "Lidl",
