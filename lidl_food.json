@@ -57,17 +57,6 @@
   {
     "store": "Lidl",
     "category": "Opieka nad zwierzętami i przekąski",
-    "name": "MAX'S WORLD Snack dla psa, kostki do żucia",
-    "oldPrice": null,
-    "newPrice": 19.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpdc417d1722654e3886c60077edf1526f.png",
-    "url": "https://www.lidl.pl/p/max-s-world-snack-dla-psa-kostki-do-zucia/p11679595"
-  },
-  {
-    "store": "Lidl",
-    "category": "Opieka nad zwierzętami i przekąski",
     "name": "MAX'S WORLD Snack dla psa, paski do żucia",
     "oldPrice": null,
     "newPrice": 4.99,
@@ -75,17 +64,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp68fc78035e884a60bf95c4c4c0d201cf.png",
     "url": "https://www.lidl.pl/p/max-s-world-snack-dla-psa-paski-do-zucia/p11679819"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma sucha dla kota",
-    "oldPrice": null,
-    "newPrice": 13.49,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp1e51e5b2874844c0a17fff8668578687.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-sucha-dla-kota/p11684484"
   },
   {
     "store": "Lidl",
@@ -97,6 +75,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp575c1bcd9615427d8c44ef1a15acd50b.png",
     "url": "https://www.lidl.pl/p/max-s-world-snack-dla-psa-dentalsticks/p11688529"
+  },
+  {
+    "store": "Lidl",
+    "category": "Lody",
+    "name": "DELUXE Deluxe Tort",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpb4e436fd6f93406cb53636eb729fea76.png",
+    "url": "https://www.lidl.pl/p/deluxe-deluxe-tort/p11041298"
   },
   {
     "store": "Lidl",
@@ -166,17 +155,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma mokra dla kota, kawałki w sosie",
-    "oldPrice": null,
-    "newPrice": 2.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp70ef102eb6884623b889b96824e75569.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie/p11702109"
-  },
-  {
-    "store": "Lidl",
     "category": "Karma dla psów",
     "name": "MAX'S WORLD Karma mokra dla psa, pasztet",
     "oldPrice": null,
@@ -185,17 +163,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp4e58e99238764ba6ab9691056ab44c1c.png",
     "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-pasztet/p11713650"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma mokra dla kota, pasztet",
-    "oldPrice": null,
-    "newPrice": 1.49,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpb4ce56bc79064effb9b413a5cb432c5b.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-pasztet/p11713656"
   },
   {
     "store": "Lidl",
@@ -210,6 +177,28 @@
   },
   {
     "store": "Lidl",
+    "category": "Owoce",
+    "name": "Pomarańcze deserowe, luzem",
+    "oldPrice": null,
+    "newPrice": 3.49,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpbb15602454304b76ac85c07bbc5b4337.png",
+    "url": "https://www.lidl.pl/p/pomarancze-deserowe-luzem/p11150785"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Banany, luzem",
+    "oldPrice": null,
+    "newPrice": 3.49,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpee9b5edda4384d6fba0ac93727dd6b8c.png",
+    "url": "https://www.lidl.pl/p/banany-luzem/p11150766"
+  },
+  {
+    "store": "Lidl",
     "category": "wyroby czekoladowe",
     "name": "RAFFAELLO Praliny kokosowe",
     "oldPrice": null,
@@ -218,6 +207,17 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcpb35c0c710307408ebb40168f91c654c1.png",
     "url": "https://www.lidl.pl/p/raffaello-praliny-kokosowe/p11409307"
+  },
+  {
+    "store": "Lidl",
+    "category": "Wieprzowina",
+    "name": "RZEŹNIK Karkówka wieprzowa",
+    "oldPrice": null,
+    "newPrice": 11.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp366e4fd4d3004c78ad7bdfcc16398f73.png",
+    "url": "https://www.lidl.pl/p/rzeznik-karkowka-wieprzowa/p11412197"
   },
   {
     "store": "Lidl",
@@ -262,6 +262,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp7275a6a018f74b698caeb323dfddc615.png",
     "url": "https://www.lidl.pl/p/buraki-gotowane/p11029662"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Ryneczek Lidla Pomidory truskawowe",
+    "oldPrice": null,
+    "newPrice": 16.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpbb230843fce148a494736c5c22d497ad.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-pomidory-truskawowe/p11029802"
   },
   {
     "store": "Lidl",
@@ -350,6 +361,17 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcpf1fd6dc8a3c04ab0b8b978d090749b61.png",
     "url": "https://www.lidl.pl/p/borowki-amerykanskie/p11150945"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Ryneczek Lidla Ogórek długi zielony",
+    "oldPrice": 3.99,
+    "newPrice": 2.39,
+    "discountPct": 40,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp7c5d9adbeeed4af7ba340e784635f4fe.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-ogorek-dlugi-zielony/p11151055"
   },
   {
     "store": "Lidl",
@@ -496,6 +518,17 @@
   },
   {
     "store": "Lidl",
+    "category": "Napoje bezalkoholowe",
+    "name": "Coca-Cola",
+    "oldPrice": null,
+    "newPrice": 15.98,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpbf70743c9fc147fb9de01eaff46aa272.png",
+    "url": "https://www.lidl.pl/p/coca-cola/p12232548"
+  },
+  {
+    "store": "Lidl",
     "category": "Konserwy mięsne i rybne",
     "name": "DELUXE Selekcja pasztetów",
     "oldPrice": null,
@@ -515,17 +548,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp1e2d0ddb39bb43d1a2720e1aa57d0338.png",
     "url": "https://www.lidl.pl/p/deluxe-migdaly-prazone/p11040339"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ryby i owoce morza mrożone",
-    "name": "DELUXE Carpaccio",
-    "oldPrice": null,
-    "newPrice": 16.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.fr/assets/gcpa9376ebc0aa94214b9b33a105abed76a.png",
-    "url": "https://www.lidl.pl/p/deluxe-carpaccio/p11113443"
   },
   {
     "store": "Lidl",
@@ -570,17 +592,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp1ee13598681b4610840534c5974fa055.png",
     "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie/p11329208"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla psów",
-    "name": "Max's World Karma mokra dla psa, pâté, saszetki",
-    "oldPrice": null,
-    "newPrice": 26.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpfd5d83e5b28c401daffc9472bd5a4494.png",
-    "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-pate-saszetki/p11329249"
   },
   {
     "store": "Lidl",
@@ -650,17 +661,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Lody",
-    "name": "DELUXE Deluxe Tort",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpb4e436fd6f93406cb53636eb729fea76.png",
-    "url": "https://www.lidl.pl/p/deluxe-deluxe-tort/p11041298"
-  },
-  {
-    "store": "Lidl",
     "category": "Kiełbasy i wędliny",
     "name": "ITALIAMO Szynka parmeńska",
     "oldPrice": 13.99,
@@ -702,6 +702,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp00c49f698bb446de87600d0d12bb7850.png",
     "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie/p11329229"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla psów",
+    "name": "Max's World Karma mokra dla psa, pâté, saszetki",
+    "oldPrice": null,
+    "newPrice": 26.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpfd5d83e5b28c401daffc9472bd5a4494.png",
+    "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-pate-saszetki/p11329249"
   },
   {
     "store": "Lidl",
@@ -849,6 +860,17 @@
   {
     "store": "Lidl",
     "category": "Opieka nad zwierzętami i przekąski",
+    "name": "MAX'S WORLD Snack dla psa, kostki do żucia",
+    "oldPrice": null,
+    "newPrice": 19.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpdc417d1722654e3886c60077edf1526f.png",
+    "url": "https://www.lidl.pl/p/max-s-world-snack-dla-psa-kostki-do-zucia/p11679595"
+  },
+  {
+    "store": "Lidl",
+    "category": "Opieka nad zwierzętami i przekąski",
     "name": "MILA'S WORLD Snack dla kota, pałeczki",
     "oldPrice": null,
     "newPrice": 8.99,
@@ -856,6 +878,28 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp2a874c01f98347cd87bb4171f1cf5f5d.png",
     "url": "https://www.lidl.pl/p/mila-s-world-snack-dla-kota-paleczki/p11679806"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma sucha dla kota",
+    "oldPrice": null,
+    "newPrice": 13.49,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp1e51e5b2874844c0a17fff8668578687.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-sucha-dla-kota/p11684484"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota, kawałki w sosie",
+    "oldPrice": null,
+    "newPrice": 2.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp70ef102eb6884623b889b96824e75569.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie/p11702109"
   },
   {
     "store": "Lidl",
@@ -878,6 +922,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpd5394297a76e496182aba6a3550059c9.png",
     "url": "https://www.lidl.pl/p/mila-s-world-karma-sucha-dla-kota/p11711631"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota, pasztet",
+    "oldPrice": null,
+    "newPrice": 1.49,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpb4ce56bc79064effb9b413a5cb432c5b.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-pasztet/p11713656"
   },
   {
     "store": "Lidl",
