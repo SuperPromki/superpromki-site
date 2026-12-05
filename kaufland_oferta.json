@@ -2,6 +2,16 @@
   {
     "store": "Kaufland",
     "category": "Hity tygodnia",
+    "name": "Polskie jabłka Szampion (luzem)",
+    "oldPrice": 4.99,
+    "newPrice": 2.99,
+    "discountPct": 40,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700094_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
     "name": "WINIARY (Majonez dekoracyjny)",
     "oldPrice": 7.99,
     "newPrice": 5.99,
@@ -191,16 +201,6 @@
   },
   {
     "store": "Kaufland",
-    "category": "Hity tygodnia",
-    "name": "Kabanos (Schab śnieżny)",
-    "oldPrice": 4.49,
-    "newPrice": 2.99,
-    "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2819470000000_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
     "category": "Inne",
     "name": "Tarczyński (Krakowska sucha wieprzowa)",
     "oldPrice": 15.99,
@@ -376,7 +376,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20985122_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/PL20985122-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -386,7 +386,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20985121_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/PL20985121-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -426,7 +426,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20985130_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/PL20985130-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -587,16 +587,6 @@
     "newPrice": 7.99,
     "discountPct": 52,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00133472_P-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Nektarynki (układane, luzem)",
-    "oldPrice": 19.99,
-    "newPrice": 16.99,
-    "discountPct": 15,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2830150000000_PL_P-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3416,7 +3406,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20859972_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20859972-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5426,7 +5416,7 @@
     "oldPrice": null,
     "newPrice": 109.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20946677_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20946677-P-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6206,7 +6196,7 @@
     "oldPrice": null,
     "newPrice": 24.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21012371_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21012371_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6856,7 +6846,7 @@
     "oldPrice": null,
     "newPrice": 44.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20977756_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_521025_S-A-Kuscheldecke-mit-Teddyfleece-250gsm-140x180cm-PES-GRS-gg-v01_-XX1A_FS_EU-KL_NFVP-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6866,7 +6856,7 @@
     "oldPrice": null,
     "newPrice": 44.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20977757_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_521025_S-B-Kuscheldecke-mit-Teddyfleece-250gsm-140x180cm-PES-GRS-gg-v01_-XX1A_FS_EU-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6876,7 +6866,7 @@
     "oldPrice": null,
     "newPrice": 44.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20977809_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_521025_S-C-Kuscheldecke-mit-Teddyfleece-250gsm-140x180cm-PES-GRS-gg-v01_-XX1A_FS_EU-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6886,7 +6876,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20913757_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_525248_S-B-Teppich-Flachgewebt-80x150cm-CO-Good-KAT-vs-v01_-XX1A_FS_GL-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6896,7 +6886,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20913642_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_525248_S-A-Teppich-Flachgewebt-80x150cm-CO-Good-KAT-vs-v01_-XX1A_FS_GL-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6906,7 +6896,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20913758_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_525248_S-C-Teppich-Flachgewebt-80x150cm-CO-Good-KAT-vs-v01_-XX1A_FS_GL-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6956,7 +6946,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20985121_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/PL20985121-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6966,7 +6956,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20985122_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/PL20985122-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10746,7 +10736,7 @@
     "oldPrice": 29.99,
     "newPrice": 24.99,
     "discountPct": 16,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20971395",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20971395_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13362,21 +13352,71 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "K-Stąd Takie dobre (Susz owocowy)",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/09701290C_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Polskie ziemniaki jadalne",
     "oldPrice": 9.99,
     "newPrice": 5.99,
     "discountPct": 40,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/09700087_ziemniakiXXL",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Łaciate (Masło klarowane)",
+    "oldPrice": null,
+    "newPrice": 13.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20827251_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Ben & Jerry's (Lody)",
+    "oldPrice": null,
+    "newPrice": 18.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00116390_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Jacobs (Kawa rozpuszczalna)",
+    "oldPrice": 26.99,
+    "newPrice": 24.99,
+    "discountPct": 7,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/8711000513767_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Mandarynki",
+    "oldPrice": 8.99,
+    "newPrice": 4.99,
+    "discountPct": 44,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/09702240",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Polskie jabłka Szampion (luzem)",
+    "oldPrice": 4.99,
+    "newPrice": 2.99,
+    "discountPct": 40,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700094_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Polskie jabłka Jonagold (luzem)",
+    "oldPrice": 4.99,
+    "newPrice": 2.99,
+    "discountPct": 40,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700097_P-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13396,7 +13436,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20985122_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/PL20985122-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13406,7 +13446,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20985121_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/PL20985121-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13446,7 +13486,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20985130_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/PL20985130-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {

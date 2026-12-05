@@ -1,6 +1,17 @@
 [
   {
     "store": "Lidl",
+    "category": "Ser",
+    "name": "PILOS Mascarpone",
+    "oldPrice": null,
+    "newPrice": 6.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp3ee5aa029ae64ea689728a905d92724a.png",
+    "url": "https://www.lidl.pl/p/pilos-mascarpone/p11405920"
+  },
+  {
+    "store": "Lidl",
     "category": "Karma dla psów",
     "name": "MAX'S WORLD Karma sucha dla psa",
     "oldPrice": null,
@@ -221,17 +232,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Ser",
-    "name": "PILOS Mascarpone",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp3ee5aa029ae64ea689728a905d92724a.png",
-    "url": "https://www.lidl.pl/p/pilos-mascarpone/p11405920"
-  },
-  {
-    "store": "Lidl",
     "category": "Masło",
     "name": "PILOS Masło, Mleczna krowa, 82%",
     "oldPrice": null,
@@ -255,13 +255,13 @@
   {
     "store": "Lidl",
     "category": "Warzywa",
-    "name": "Buraki gotowane",
+    "name": "MATRIKET Buraki gotowane",
     "oldPrice": 4.79,
     "newPrice": 2.99,
     "discountPct": 37,
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp7275a6a018f74b698caeb323dfddc615.png",
-    "url": "https://www.lidl.pl/p/buraki-gotowane/p11029662"
+    "url": "https://www.lidl.pl/p/matriket-buraki-gotowane/p11029662"
   },
   {
     "store": "Lidl",
