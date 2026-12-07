@@ -12,17 +12,6 @@
   },
   {
     "store": "Auchan",
-    "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Rafinowany olej rzepakowy 100% Wielkopolski 1 l",
-    "oldPrice": null,
-    "newPrice": 7.89,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/cb38d430-edc8-4f67-b818-c59d6481c4ce/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/rafinowany-olej-rzepakowy-100-wielkopolski-1-l/00764420",
-    "note": "2  za 11,96 zł"
-  },
-  {
-    "store": "Auchan",
     "category": "Dania gotowe i wyroby garmażeryjne",
     "name": "Barszcz czerwony Krakus 1 l",
     "oldPrice": 7.58,
@@ -42,6 +31,17 @@
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/3df43d65-829d-41ad-abf6-b0e8c680e0c2/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/ser-mozzarella-w-zalewie-galbani-125-g/00506346",
     "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Konserwy, przetwory i dodatki kulinarne",
+    "name": "Rafinowany olej rzepakowy 100% Wielkopolski 1 l",
+    "oldPrice": null,
+    "newPrice": 7.89,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/cb38d430-edc8-4f67-b818-c59d6481c4ce/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/rafinowany-olej-rzepakowy-100-wielkopolski-1-l/00764420",
+    "note": "2  za 11,96 zł"
   },
   {
     "store": "Auchan",
@@ -111,6 +111,17 @@
   },
   {
     "store": "Auchan",
+    "category": "Owoce, warzywa i zioła",
+    "name": "Pomidor podłużny Roma Warzywa Auchan 500 g",
+    "oldPrice": null,
+    "newPrice": 7.98,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/0a51f2f6-c89c-4dde-ad3f-6c764ba53bc8/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/pomidor-podluzny-roma-warzywa-auchan-500-g/00163321",
+    "note": "2  za 9,98 zł"
+  },
+  {
+    "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
     "name": "Twaróg półtłusty Pewni Dobrego 250 g",
     "oldPrice": 4.89,
@@ -118,17 +129,6 @@
     "discountPct": 15,
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/ea5d3dad-a79c-4623-82fa-18beac295b60/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/twarog-poltlusty-pewni-dobrego-250-g/00224928",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Mleko, nabiał i jaja",
-    "name": "Mleko częściowo odtłuszczone czekoladowe UHT Mlekovita 200 ml",
-    "oldPrice": 1.68,
-    "newPrice": 1.45,
-    "discountPct": 14,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e745a310-8964-4f6e-97e1-83dcea2d4d3c/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/mleko-czesciowo-odtluszczone-czekoladowe-uht-mlekovita-200-ml/00064296",
     "note": null
   },
   {
@@ -141,6 +141,17 @@
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e3556bd8-d831-446a-99b8-dccb2646548b/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/ogorki-kiszone-stefanek-340-g/00239744",
     "note": "Drugi 50% taniej"
+  },
+  {
+    "store": "Auchan",
+    "category": "Mleko, nabiał i jaja",
+    "name": "Mleko częściowo odtłuszczone czekoladowe UHT Mlekovita 200 ml",
+    "oldPrice": 1.68,
+    "newPrice": 1.45,
+    "discountPct": 14,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e745a310-8964-4f6e-97e1-83dcea2d4d3c/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/mleko-czesciowo-odtluszczone-czekoladowe-uht-mlekovita-200-ml/00064296",
+    "note": null
   },
   {
     "store": "Auchan",
@@ -166,14 +177,14 @@
   },
   {
     "store": "Auchan",
-    "category": "Owoce, warzywa i zioła",
-    "name": "Pomidor podłużny Roma Warzywa Auchan 500 g",
+    "category": "Konserwy, przetwory i dodatki kulinarne",
+    "name": "Papryka słodka mielona Prymat 20 g",
     "oldPrice": null,
-    "newPrice": 7.98,
+    "newPrice": 1.68,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/0a51f2f6-c89c-4dde-ad3f-6c764ba53bc8/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/pomidor-podluzny-roma-warzywa-auchan-500-g/00163321",
-    "note": "2  za 9,98 zł"
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/edaa3483-62c6-4096-a647-4915f958d9ee/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/papryka-slodka-mielona-prymat-20-g/00192074",
+    "note": "3+1 za grosz"
   },
   {
     "store": "Auchan",
@@ -189,6 +200,17 @@
   {
     "store": "Auchan",
     "category": "Konserwy, przetwory i dodatki kulinarne",
+    "name": "Czosnek suszony Prymat 20 g",
+    "oldPrice": null,
+    "newPrice": 1.68,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7d60de96-ea70-4538-9456-edc5891cad88/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/czosnek-suszony-prymat-20-g/00192104",
+    "note": "3+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Konserwy, przetwory i dodatki kulinarne",
     "name": "Goździki całe Prymat 10 g",
     "oldPrice": null,
     "newPrice": 1.74,
@@ -196,6 +218,39 @@
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/66bec864-5a3e-4859-812d-5c7b3628d50a/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/gozdziki-cale-prymat-10-g/00192095",
     "note": "3+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Sypkie i produkty zbożowe",
+    "name": "Makaron spaghetti Barilla 500 g",
+    "oldPrice": null,
+    "newPrice": 6.89,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e3c0cd88-e662-475e-92df-9057f7a03a2c/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/makaron-spaghetti-barilla-500-g/00297240",
+    "note": "2+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Konserwy, przetwory i dodatki kulinarne",
+    "name": "Cynamon mielony Prymat 15 g",
+    "oldPrice": null,
+    "newPrice": 1.68,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/97d859ac-8117-437e-bf1c-3b7e861b8cbc/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/cynamon-mielony-prymat-15-g/00192097",
+    "note": "3+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Konserwy, przetwory i dodatki kulinarne",
+    "name": "Kukurydza konserwowa słodka Dawtona 400 g",
+    "oldPrice": 4.88,
+    "newPrice": 3.69,
+    "discountPct": 24,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/affefa40-a392-41d6-addf-4ce3b7333bb7/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/kukurydza-konserwowa-slodka-dawtona-400-g/00190820",
+    "note": null
   },
   {
     "store": "Auchan",
@@ -221,39 +276,6 @@
   },
   {
     "store": "Auchan",
-    "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Papryka słodka mielona Prymat 20 g",
-    "oldPrice": null,
-    "newPrice": 1.68,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/edaa3483-62c6-4096-a647-4915f958d9ee/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/papryka-slodka-mielona-prymat-20-g/00192074",
-    "note": "3+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Napoje",
-    "name": "Napój gazowany Cola Zero Coca-Cola 330 ml",
-    "oldPrice": null,
-    "newPrice": 4.18,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/6a1280aa-01e8-49c9-a090-c193744485f1/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-cola-zero-coca-cola-330-ml/00633700",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Mleko, nabiał i jaja",
-    "name": "Mleczna kanapka biszkopt z mlecznym nadzieniem   Kinder 28 g",
-    "oldPrice": 2.69,
-    "newPrice": 1.99,
-    "discountPct": 26,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/729b00ec-23c7-4720-9b13-af67bbe84e29/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/mleczna-kanapka-biszkopt-z-mlecznym-nadzieniem-kinder-28-g/00137815",
-    "note": null
-  },
-  {
-    "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
     "name": "Skyr jogurt typu islandzkiego wiśnia Piątnica 330 ml",
     "oldPrice": 5.48,
@@ -265,90 +287,24 @@
   },
   {
     "store": "Auchan",
-    "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Czosnek suszony Prymat 20 g",
-    "oldPrice": null,
-    "newPrice": 1.68,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7d60de96-ea70-4538-9456-edc5891cad88/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/czosnek-suszony-prymat-20-g/00192104",
-    "note": "3+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Cynamon mielony Prymat 15 g",
-    "oldPrice": null,
-    "newPrice": 1.68,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/97d859ac-8117-437e-bf1c-3b7e861b8cbc/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/cynamon-mielony-prymat-15-g/00192097",
-    "note": "3+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Sypkie i produkty zbożowe",
-    "name": "Makaron spaghetti Barilla 500 g",
-    "oldPrice": null,
-    "newPrice": 6.89,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e3c0cd88-e662-475e-92df-9057f7a03a2c/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/makaron-spaghetti-barilla-500-g/00297240",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Kukurydza konserwowa słodka Dawtona 400 g",
-    "oldPrice": 4.88,
-    "newPrice": 3.69,
-    "discountPct": 24,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/affefa40-a392-41d6-addf-4ce3b7333bb7/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/kukurydza-konserwowa-slodka-dawtona-400-g/00190820",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Owoce, warzywa i zioła",
-    "name": "Pomarańcze  drobne Owoce  Auchan na wagę ok. 500 g",
-    "oldPrice": 2.99,
-    "newPrice": 1.0,
-    "discountPct": 67,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/eb9bbfc5-61e5-4fc7-ad69-91b5844b28b6/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/pomarancze-drobne-owoce-auchan-na-wage-ok-500-g/00866370",
+    "category": "Papier toaletowy, ręczniki i chusteczki",
+    "name": "Papier toaletowy 3 warstwy Auchan 10 rolek",
+    "oldPrice": 13.98,
+    "newPrice": 11.99,
+    "discountPct": 14,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/8d746c7b-93b6-4b46-8870-680dcc2a2726/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/papier-toaletowy-3-warstwy-auchan-10-rolek/00328347",
     "note": null
   },
   {
     "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
-    "name": "Twaróg chudy Pewni Dobrego 250 g",
-    "oldPrice": 4.59,
-    "newPrice": 4.15,
-    "discountPct": 10,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/f3268c80-4982-497a-8a45-58ca9fa25a49/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/twarog-chudy-pewni-dobrego-250-g/00224931",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Kuchnie Świata",
-    "name": "Makaron Fusilli z semoliny z pszenicy durum Barilla 500 g",
-    "oldPrice": null,
-    "newPrice": 6.89,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/5c3e8cfa-8ea5-4565-bc8c-2132ceefb839/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/makaron-fusilli-z-semoliny-z-pszenicy-durum-barilla-500-g/00476890",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Owoce, warzywa i zioła",
-    "name": "Buraki gotowane całe Auchan 500 g ",
-    "oldPrice": 4.19,
-    "newPrice": 3.49,
-    "discountPct": 17,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/938325f0-3f5e-412e-9b1b-6c15a025e318/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/buraki-gotowane-cale-auchan-500-g/00859719",
+    "name": "Mleczna kanapka biszkopt z mlecznym nadzieniem   Kinder 28 g",
+    "oldPrice": 2.69,
+    "newPrice": 1.99,
+    "discountPct": 26,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/729b00ec-23c7-4720-9b13-af67bbe84e29/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/mleczna-kanapka-biszkopt-z-mlecznym-nadzieniem-kinder-28-g/00137815",
     "note": null
   },
   {
@@ -364,13 +320,24 @@
   },
   {
     "store": "Auchan",
-    "category": "Napoje",
-    "name": "Napój gazowany Cola Coca-Cola 330 ml",
+    "category": "Kuchnie Świata",
+    "name": "Makaron Fusilli z semoliny z pszenicy durum Barilla 500 g",
     "oldPrice": null,
-    "newPrice": 4.49,
+    "newPrice": 6.89,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/19417db1-ff2d-417c-a591-59359eb76e88/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-cola-coca-cola-330-ml/00633695",
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/5c3e8cfa-8ea5-4565-bc8c-2132ceefb839/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/makaron-fusilli-z-semoliny-z-pszenicy-durum-barilla-500-g/00476890",
+    "note": "2+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Napoje",
+    "name": "Napój gazowany Cola Zero Coca-Cola 330 ml",
+    "oldPrice": null,
+    "newPrice": 4.18,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/6a1280aa-01e8-49c9-a090-c193744485f1/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-cola-zero-coca-cola-330-ml/00633700",
     "note": "2+1 za grosz"
   },
   {
@@ -386,6 +353,28 @@
   },
   {
     "store": "Auchan",
+    "category": "Owoce, warzywa i zioła",
+    "name": "Pomarańcze  drobne Owoce  Auchan na wagę ok. 500 g",
+    "oldPrice": 2.99,
+    "newPrice": 1.0,
+    "discountPct": 67,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/eb9bbfc5-61e5-4fc7-ad69-91b5844b28b6/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/pomarancze-drobne-owoce-auchan-na-wage-ok-500-g/00866370",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Konserwy, przetwory i dodatki kulinarne",
+    "name": "Pieprz czarny mielony Prymat 20 g",
+    "oldPrice": null,
+    "newPrice": 1.28,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/f877f19a-3b83-4df6-ad5b-37130c942ecd/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/pieprz-czarny-mielony-prymat-20-g/00192066",
+    "note": "3+1 za grosz"
+  },
+  {
+    "store": "Auchan",
     "category": "Słodycze",
     "name": "Ciastko biszkoptowe z nadzieniem mlecznym  Lubisie 30 g",
     "oldPrice": null,
@@ -397,6 +386,39 @@
   },
   {
     "store": "Auchan",
+    "category": "Bez glutenu",
+    "name": "Parówki z szynki Krakus 200 g",
+    "oldPrice": null,
+    "newPrice": 6.98,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/48295f98-ee9e-4012-b315-4e17444903f5/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/parowki-z-szynki-krakus-200-g/00908163",
+    "note": "2+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Mleko, nabiał i jaja",
+    "name": "Twaróg chudy Pewni Dobrego 250 g",
+    "oldPrice": 4.59,
+    "newPrice": 4.15,
+    "discountPct": 10,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/f3268c80-4982-497a-8a45-58ca9fa25a49/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/twarog-chudy-pewni-dobrego-250-g/00224931",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Owoce, warzywa i zioła",
+    "name": "Buraki gotowane całe Auchan 500 g ",
+    "oldPrice": 4.19,
+    "newPrice": 3.49,
+    "discountPct": 17,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/938325f0-3f5e-412e-9b1b-6c15a025e318/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/buraki-gotowane-cale-auchan-500-g/00859719",
+    "note": null
+  },
+  {
+    "store": "Auchan",
     "category": "Konserwy, przetwory i dodatki kulinarne",
     "name": "Tuńczyk kawałki w sosie własnym GRAAL 170 g",
     "oldPrice": 9.28,
@@ -404,6 +426,28 @@
     "discountPct": 25,
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/ce28a1ed-9945-4ff8-8442-57a25abb49fd/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/tunczyk-kawalki-w-sosie-wlasnym-graal-170-g/00048595",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Napoje",
+    "name": "Napój gazowany Cola Coca-Cola 330 ml",
+    "oldPrice": null,
+    "newPrice": 4.49,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/19417db1-ff2d-417c-a591-59359eb76e88/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-cola-coca-cola-330-ml/00633695",
+    "note": "2+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Owoce, warzywa i zioła",
+    "name": "Sałata rzymska mini Warzywa Auchan 2 sztuki",
+    "oldPrice": 5.98,
+    "newPrice": 3.95,
+    "discountPct": 34,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/8f79635e-44be-4093-aead-54451e2e4818/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/salata-rzymska-mini-warzywa-auchan-2-sztuki/00825850",
     "note": null
   },
   {
@@ -420,68 +464,24 @@
   {
     "store": "Auchan",
     "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Pieprz czarny mielony Prymat 20 g",
+    "name": "Przyprawa do kurczaka Prymat 30 g",
     "oldPrice": null,
-    "newPrice": 1.28,
+    "newPrice": 1.74,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/f877f19a-3b83-4df6-ad5b-37130c942ecd/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/pieprz-czarny-mielony-prymat-20-g/00192066",
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7ea6451f-a930-4a37-a4e6-f6434479f18c/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/przyprawa-do-kurczaka-prymat-30-g/00192076",
     "note": "3+1 za grosz"
   },
   {
     "store": "Auchan",
-    "category": "Bez glutenu",
-    "name": "Parówki z szynki Krakus 200 g",
+    "category": "Konserwy, przetwory i dodatki kulinarne",
+    "name": "Liść laurowy Prymat 6 g",
     "oldPrice": null,
-    "newPrice": 6.98,
+    "newPrice": 1.68,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/48295f98-ee9e-4012-b315-4e17444903f5/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/parowki-z-szynki-krakus-200-g/00908163",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Słodycze",
-    "name": "Dzwoneczki herbatniki korzenne Tago 300 g",
-    "oldPrice": 9.49,
-    "newPrice": 6.99,
-    "discountPct": 26,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/3fe28d54-72a4-4f05-8ab2-002f34c0795f/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/dzwoneczki-herbatniki-korzenne-tago-300-g/00394217",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Owoce, warzywa i zioła",
-    "name": "Sałata rzymska mini Warzywa Auchan 2 sztuki",
-    "oldPrice": 5.98,
-    "newPrice": 3.95,
-    "discountPct": 34,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/8f79635e-44be-4093-aead-54451e2e4818/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/salata-rzymska-mini-warzywa-auchan-2-sztuki/00825850",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Sypkie i produkty zbożowe",
-    "name": "Makaron Penne Rigate rurki Barilla 500 g",
-    "oldPrice": null,
-    "newPrice": 6.89,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/19bb0368-ed6c-4fdd-ad9c-649590f7bc70/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/makaron-penne-rigate-rurki-barilla-500-g/00297245",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Słodycze",
-    "name": "Czekolada ciemna z pomarańczą i migdałem Lindt 100 g",
-    "oldPrice": 16.98,
-    "newPrice": 7.99,
-    "discountPct": 53,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/4c1b5567-b0da-4fb2-b6ee-3e0221c006a6/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/czekolada-ciemna-z-pomarancza-i-migdalem-lindt-100-g/00355229",
-    "note": null
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/ec99c279-c260-4335-ad00-a7a5b03b7b8f/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/lisc-laurowy-prymat-6-g/00192102",
+    "note": "3+1 za grosz"
   },
   {
     "store": "Auchan",
@@ -496,14 +496,25 @@
   },
   {
     "store": "Auchan",
-    "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Przyprawa do kurczaka Prymat 30 g",
+    "category": "Sypkie i produkty zbożowe",
+    "name": "Makaron Penne Rigate rurki Barilla 500 g",
     "oldPrice": null,
-    "newPrice": 1.74,
+    "newPrice": 6.89,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7ea6451f-a930-4a37-a4e6-f6434479f18c/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/przyprawa-do-kurczaka-prymat-30-g/00192076",
-    "note": "3+1 za grosz"
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/19bb0368-ed6c-4fdd-ad9c-649590f7bc70/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/makaron-penne-rigate-rurki-barilla-500-g/00297245",
+    "note": "2+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Sosy i przeciery",
+    "name": "Ketchup łagodny Pudliszki 480 g",
+    "oldPrice": null,
+    "newPrice": 5.98,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/9d19cc78-c062-41f0-9486-dc70383e33f4/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/ketchup-lagodny-pudliszki-480-g/00096854",
+    "note": "Drugi 50% taniej"
   },
   {
     "store": "Auchan",
@@ -518,35 +529,24 @@
   },
   {
     "store": "Auchan",
-    "category": "Produkty BIO",
-    "name": "BIO Mleko pasteryzowane mikrofiltrowane świeże Piątnica 1 l",
-    "oldPrice": 7.78,
-    "newPrice": 5.45,
-    "discountPct": 30,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/f6dbb04d-3189-40d0-b961-c8437cd6f417/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/bio-mleko-pasteryzowane-mikrofiltrowane-swieze-piatnica-1-l/00221412",
+    "category": "Słodycze",
+    "name": "Czekolada ciemna z kawałkami malin Lindt 100 g",
+    "oldPrice": 16.98,
+    "newPrice": 7.99,
+    "discountPct": 53,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/5eddbaa6-dcc6-4501-a35d-949599e8bb7d/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/czekolada-ciemna-z-kawalkami-malin-lindt-100-g/00296850",
     "note": null
   },
   {
     "store": "Auchan",
-    "category": "Wędliny",
-    "name": "Szynka od Szwagra wieprzowa Krakus 120 g",
-    "oldPrice": null,
-    "newPrice": 9.19,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/83446be7-dfe8-488d-b517-44858d2cb5a7/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/szynka-od-szwagra-wieprzowa-krakus-120-g/00399266",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Liść laurowy Prymat 6 g",
-    "oldPrice": null,
-    "newPrice": 1.68,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/ec99c279-c260-4335-ad00-a7a5b03b7b8f/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/lisc-laurowy-prymat-6-g/00192102",
-    "note": "3+1 za grosz"
+    "category": "Słodycze",
+    "name": "Dzwoneczki herbatniki korzenne Tago 300 g",
+    "oldPrice": 9.49,
+    "newPrice": 6.99,
+    "discountPct": 26,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/3fe28d54-72a4-4f05-8ab2-002f34c0795f/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/dzwoneczki-herbatniki-korzenne-tago-300-g/00394217",
+    "note": null
   }
 ]
