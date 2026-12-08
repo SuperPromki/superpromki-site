@@ -89,6 +89,17 @@
   },
   {
     "store": "Lidl",
+    "category": "Masło",
+    "name": "PILOS Masło ekstra 83%",
+    "oldPrice": null,
+    "newPrice": 2.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpdf4404f8adf94075ae8585885de5a706.png",
+    "url": "https://www.lidl.pl/p/pilos-maslo-ekstra-83/p11427027"
+  },
+  {
+    "store": "Lidl",
     "category": "Środki czyszczące",
     "name": "FAIRY Kapsułki do zmywarki",
     "oldPrice": null,
@@ -97,6 +108,39 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcp9963143a8900459282a3ef7b9f057858.png",
     "url": "https://www.lidl.pl/p/fairy-kapsulki-do-zmywarki/p11000220"
+  },
+  {
+    "store": "Lidl",
+    "category": "Napoje bezalkoholowe",
+    "name": "Coca-Cola lub Coca-Cola Zero",
+    "oldPrice": null,
+    "newPrice": 31.96,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp02fd29da2ab34a91a4011488da0f7cd4.png",
+    "url": "https://www.lidl.pl/p/coca-cola-lub-coca-cola-zero/p11006679"
+  },
+  {
+    "store": "Lidl",
+    "category": "Konserwy mięsne i rybne",
+    "name": "DELUXE Pasztet wieprzowy",
+    "oldPrice": null,
+    "newPrice": 7.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp6a6fbc3045ae49458ea4ac478682939a.png",
+    "url": "https://www.lidl.pl/p/deluxe-pasztet-wieprzowy/p11030457"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Marchew, luzem",
+    "oldPrice": 3.99,
+    "newPrice": 2.99,
+    "discountPct": 25,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpbaf12e5a33084d0a9bbd26c8e0a94c1d.png",
+    "url": "https://www.lidl.pl/p/marchew-luzem/p11151140"
   },
   {
     "store": "Lidl",
@@ -119,17 +163,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpa756bd22fbdc46938f6617597723856a.png",
     "url": "https://www.lidl.pl/p/mowi-losos-atlantycki-filet-ze-skora-xxl/p11006115"
-  },
-  {
-    "store": "Lidl",
-    "category": "Napoje bezalkoholowe",
-    "name": "Coca-Cola lub Coca-Cola Zero",
-    "oldPrice": null,
-    "newPrice": 31.96,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp02fd29da2ab34a91a4011488da0f7cd4.png",
-    "url": "https://www.lidl.pl/p/coca-cola-lub-coca-cola-zero/p11006679"
   },
   {
     "store": "Lidl",
@@ -196,17 +229,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpf9da6fa3f0a245649f0e37919ca99f70.png",
     "url": "https://www.lidl.pl/p/cytryny-luzem/p11030083"
-  },
-  {
-    "store": "Lidl",
-    "category": "Konserwy mięsne i rybne",
-    "name": "DELUXE Pasztet wieprzowy",
-    "oldPrice": null,
-    "newPrice": 7.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp6a6fbc3045ae49458ea4ac478682939a.png",
-    "url": "https://www.lidl.pl/p/deluxe-pasztet-wieprzowy/p11030457"
   },
   {
     "store": "Lidl",
@@ -295,17 +317,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp2d005e24fdb5405e801c8c6cddfa35a6.png",
     "url": "https://www.lidl.pl/p/deska-serow-ser-gran-reserva/p11138026"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Mortadella Bologna IGP z pistacjami",
-    "oldPrice": null,
-    "newPrice": 7.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp50ecddc31b7145738dcc31ee960b9e74.png",
-    "url": "https://www.lidl.pl/p/deluxe-mortadella-bologna-igp-z-pistacjami/p11140049"
   },
   {
     "store": "Lidl",
@@ -548,17 +559,6 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcp0d6c94d830514802892929ea593002cb.png",
     "url": "https://www.lidl.pl/p/woda-mineralna-magnezowo-wapniowa/p11416675"
-  },
-  {
-    "store": "Lidl",
-    "category": "Masło",
-    "name": "PILOS Masło ekstra 83%",
-    "oldPrice": null,
-    "newPrice": 2.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpdf4404f8adf94075ae8585885de5a706.png",
-    "url": "https://www.lidl.pl/p/pilos-maslo-ekstra-83/p11427027"
   },
   {
     "store": "Lidl",
