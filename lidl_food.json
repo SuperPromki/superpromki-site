@@ -89,10 +89,43 @@
   },
   {
     "store": "Lidl",
+    "category": "Owoce",
+    "name": "Liczi, luzem",
+    "oldPrice": null,
+    "newPrice": 1.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpb27139945ccb468b91e19278c44e7d20.png",
+    "url": "https://www.lidl.pl/p/liczi-luzem/p11029891"
+  },
+  {
+    "store": "Lidl",
+    "category": "wyroby czekoladowe",
+    "name": "Ptasie Mleczko®",
+    "oldPrice": null,
+    "newPrice": 18.89,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpf74ca0a1fe9442169fe5434b4d48f2f4.png",
+    "url": "https://www.lidl.pl/p/ptasie-mleczko/p11134874"
+  },
+  {
+    "store": "Lidl",
+    "category": "Drób",
+    "name": "RZEŹNIK Polski kurczak – filety z piersi, XXL",
+    "oldPrice": null,
+    "newPrice": 12.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpf6f954c928f44f1ababe219597e27dfe.png",
+    "url": "https://www.lidl.pl/p/rzeznik-polski-kurczak-filety-z-piersi-xxl/p11219220"
+  },
+  {
+    "store": "Lidl",
     "category": "Masło",
     "name": "PILOS Masło ekstra 83%",
     "oldPrice": null,
-    "newPrice": 2.99,
+    "newPrice": 1.99,
     "discountPct": null,
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcpdf4404f8adf94075ae8585885de5a706.png",
@@ -111,14 +144,102 @@
   },
   {
     "store": "Lidl",
+    "category": "Ciastka i wypieki",
+    "name": "FAVORINA Kruche ciasteczka korzenne",
+    "oldPrice": null,
+    "newPrice": 8.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpd4d3044d34a64e46a7bf1dfc3791dc90.png",
+    "url": "https://www.lidl.pl/p/favorina-kruche-ciasteczka-korzenne/p11001812"
+  },
+  {
+    "store": "Lidl",
     "category": "Napoje bezalkoholowe",
     "name": "Coca-Cola lub Coca-Cola Zero",
     "oldPrice": null,
-    "newPrice": 31.96,
+    "newPrice": 27.96,
     "discountPct": null,
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp02fd29da2ab34a91a4011488da0f7cd4.png",
     "url": "https://www.lidl.pl/p/coca-cola-lub-coca-cola-zero/p11006679"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Pomidory czekoladowe, luzem",
+    "oldPrice": 22.99,
+    "newPrice": 14.99,
+    "discountPct": 34,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpad8e5eee28b74e5f943ad0094a8bda3f.png",
+    "url": "https://www.lidl.pl/p/pomidory-czekoladowe-luzem/p11029576"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "MATRIKET Polskie pomidory Jedyne malinowe, luzem",
+    "oldPrice": 24.99,
+    "newPrice": 17.99,
+    "discountPct": 28,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpe9d5d06ca0664405980f568bc1fec861.png",
+    "url": "https://www.lidl.pl/p/matriket-polskie-pomidory-jedyne-malinowe-luzem/p11029800"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Bio Organic Bio Pomarańcze",
+    "oldPrice": 9.99,
+    "newPrice": 7.99,
+    "discountPct": 20,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpc28dfe96e48049fc8f32ecd7ef3835f3.png",
+    "url": "https://www.lidl.pl/p/bio-organic-bio-pomarancze/p11029840"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Bio Organic Bio Cytryny",
+    "oldPrice": 8.99,
+    "newPrice": 4.99,
+    "discountPct": 44,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpeff07836b37b43d49f50350eb543b2b9.png",
+    "url": "https://www.lidl.pl/p/bio-organic-bio-cytryny/p11029856"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Kaki",
+    "oldPrice": null,
+    "newPrice": 4.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpa5e058c5b34f44429b5d862ebd561d74.png",
+    "url": "https://www.lidl.pl/p/kaki/p11029962"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Mandarynki, luzem",
+    "oldPrice": null,
+    "newPrice": 4.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp7096935a03ad4cbc9a44e9d64056be3a.png",
+    "url": "https://www.lidl.pl/p/mandarynki-luzem/p11030024"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Pomarańcze, XXL",
+    "oldPrice": 9.99,
+    "newPrice": 6.99,
+    "discountPct": 30,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpf8810e0b941449ad8d4eb6301836b99c.png",
+    "url": "https://www.lidl.pl/p/pomarancze-xxl/p11030076"
   },
   {
     "store": "Lidl",
@@ -133,6 +254,17 @@
   },
   {
     "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "DELUXE Mortadella Bologna IGP z pistacjami",
+    "oldPrice": null,
+    "newPrice": 7.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp50ecddc31b7145738dcc31ee960b9e74.png",
+    "url": "https://www.lidl.pl/p/deluxe-mortadella-bologna-igp-z-pistacjami/p11140049"
+  },
+  {
+    "store": "Lidl",
     "category": "Warzywa",
     "name": "Marchew, luzem",
     "oldPrice": 3.99,
@@ -141,6 +273,127 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpbaf12e5a33084d0a9bbd26c8e0a94c1d.png",
     "url": "https://www.lidl.pl/p/marchew-luzem/p11151140"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Awokado zielone",
+    "oldPrice": null,
+    "newPrice": 6.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpb967e1993cd249f2b9fa514cc69c1e72.png",
+    "url": "https://www.lidl.pl/p/awokado-zielone/p11214527"
+  },
+  {
+    "store": "Lidl",
+    "category": "Ciastka i wypieki",
+    "name": "FAVORINA Dzwoneczki korzenne",
+    "oldPrice": null,
+    "newPrice": 6.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpb549fb9c26124efb85d3b5f54a2c8e22.png",
+    "url": "https://www.lidl.pl/p/favorina-dzwoneczki-korzenne/p11259614"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "DELUXE Polędwiczka wędzona",
+    "oldPrice": null,
+    "newPrice": 4.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp489ac965f0354b2689f5cf0804e0df9f.png",
+    "url": "https://www.lidl.pl/p/deluxe-poledwiczka-wedzona/p11265376"
+  },
+  {
+    "store": "Lidl",
+    "category": "Wieprzowina",
+    "name": "RZEŹNIK Szynka wieprzowa, XXL",
+    "oldPrice": null,
+    "newPrice": 9.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp8e92625ccfbc465a830e7d0352bde2a9.png",
+    "url": "https://www.lidl.pl/p/rzeznik-szynka-wieprzowa-xxl/p11305114"
+  },
+  {
+    "store": "Lidl",
+    "category": "Masło",
+    "name": "ŁACIATE Masło ekstra 83%",
+    "oldPrice": null,
+    "newPrice": 4.49,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp19048dc05cd9417db10e6d41555f3ee2.png",
+    "url": "https://www.lidl.pl/p/laciate-maslo-ekstra-83/p11405228"
+  },
+  {
+    "store": "Lidl",
+    "category": "Masło",
+    "name": "Masło ekstra 82%",
+    "oldPrice": null,
+    "newPrice": 4.49,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp6f775eefde1944448342ffb2a6cc1938.png",
+    "url": "https://www.lidl.pl/p/maslo-ekstra-82/p11405777"
+  },
+  {
+    "store": "Lidl",
+    "category": "Drób",
+    "name": "RZEŹNIK Kaczka – tuszka",
+    "oldPrice": 16.99,
+    "newPrice": 9.99,
+    "discountPct": 41,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp3143ad68e72048fcb52d047e90a4abb0.png",
+    "url": "https://www.lidl.pl/p/rzeznik-kaczka-tuszka/p11407883"
+  },
+  {
+    "store": "Lidl",
+    "category": "Wieprzowina",
+    "name": "RZEŹNIK Karkówka wieprzowa bez kości",
+    "oldPrice": null,
+    "newPrice": 11.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp366e4fd4d3004c78ad7bdfcc16398f73.png",
+    "url": "https://www.lidl.pl/p/rzeznik-karkowka-wieprzowa-bez-kosci/p11412197"
+  },
+  {
+    "store": "Lidl",
+    "category": "Ser",
+    "name": "PILOS Ser gouda i edam w plastrach, XXL",
+    "oldPrice": 14.99,
+    "newPrice": 7.99,
+    "discountPct": 46,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpe92a77f168ed4a62aabdaf95313d328e.png",
+    "url": "https://www.lidl.pl/p/pilos-ser-gouda-i-edam-w-plastrach-xxl/p11433359"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Ryneczek Lidla Polska cebula szalotka, luzem",
+    "oldPrice": 1.19,
+    "newPrice": 0.79,
+    "discountPct": 33,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp17c5d3b29d4649feac3bbcfeade6fde9.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-polska-cebula-szalotka-luzem/p11490908"
+  },
+  {
+    "store": "Lidl",
+    "category": "Napoje bezalkoholowe",
+    "name": "Pepsi, Pepsi Zero, Mirinda lub 7UP",
+    "oldPrice": null,
+    "newPrice": 7.98,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpeb1cc2d0ec814d3ba477407339f2cfb1.png",
+    "url": "https://www.lidl.pl/p/pepsi-pepsi-zero-mirinda-lub-7up/p12213968"
   },
   {
     "store": "Lidl",
@@ -376,12 +629,23 @@
   {
     "store": "Lidl",
     "category": "Owoce",
+    "name": "Pomarańcze deserowe, luzem",
+    "oldPrice": 6.99,
+    "newPrice": 3.99,
+    "discountPct": 42,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpbb15602454304b76ac85c07bbc5b4337.png",
+    "url": "https://www.lidl.pl/p/pomarancze-deserowe-luzem/p11150785"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
     "name": "Borówki amerykańskie",
     "oldPrice": null,
     "newPrice": 19.99,
     "discountPct": null,
     "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpf1fd6dc8a3c04ab0b8b978d090749b61.png",
+    "image": "https://www.lidl.pl/assets/gcpcd2f625108f0454691b4271c350a0a5d.png",
     "url": "https://www.lidl.pl/p/borowki-amerykanskie/p11150945"
   },
   {
@@ -474,25 +738,14 @@
   },
   {
     "store": "Lidl",
-    "category": "Wieprzowina",
-    "name": "RZEŹNIK Schab wieprzowy bez kości",
-    "oldPrice": null,
-    "newPrice": 9.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpf4995eeb8a2f44acb22301e381e6967b.png",
-    "url": "https://www.lidl.pl/p/rzeznik-schab-wieprzowy-bez-kosci/p11305121"
-  },
-  {
-    "store": "Lidl",
     "category": "Karma dla psów",
-    "name": "MAX'S WORLD Pasztet dla psa",
+    "name": "MAX & MILA'S WORLD Pasztet dla psa",
     "oldPrice": null,
     "newPrice": 2.99,
     "discountPct": null,
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp5ce933beb984468aa592d2bd253d08ea.png",
-    "url": "https://www.lidl.pl/p/max-s-world-pasztet-dla-psa/p11316017"
+    "url": "https://www.lidl.pl/p/max-mila-s-world-pasztet-dla-psa/p11316017"
   },
   {
     "store": "Lidl",
@@ -530,13 +783,13 @@
   {
     "store": "Lidl",
     "category": "Masło",
-    "name": "Mlekovita Masło klarowane 99,8%",
+    "name": "MLEKOVITA Masło klarowane",
     "oldPrice": 22.99,
     "newPrice": 15.99,
     "discountPct": 30,
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp842c17555523497a9cb68fd52f980867.png",
-    "url": "https://www.lidl.pl/p/mlekovita-maslo-klarowane-99-8/p11408051"
+    "url": "https://www.lidl.pl/p/mlekovita-maslo-klarowane/p11408051"
   },
   {
     "store": "Lidl",
@@ -684,13 +937,13 @@
   {
     "store": "Lidl",
     "category": "Karma dla psów",
-    "name": "MAX'S WORLD Karma mokra dla psa, pâté",
+    "name": "MAX & MILA'S WORLD Karma mokra dla psa, pâté",
     "oldPrice": null,
     "newPrice": 6.49,
     "discountPct": null,
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpef46a4e42d10454db9472d35a108e04b.png",
-    "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-pate/p11679189"
+    "url": "https://www.lidl.pl/p/max-mila-s-world-karma-mokra-dla-psa-pate/p11679189"
   },
   {
     "store": "Lidl",
