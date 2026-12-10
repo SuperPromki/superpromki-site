@@ -2,12 +2,34 @@
   {
     "store": "Biedronka",
     "category": "Spożywcze i inne",
+    "name": "Masło ekstra Polmlek",
+    "oldPrice": null,
+    "newPrice": 1.99,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542730/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
+    "name": "Banany na wagę",
+    "oldPrice": null,
+    "newPrice": 2.99,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542730/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
     "name": "Masło ekstra z Polskiej Mleczarni",
     "oldPrice": null,
     "newPrice": 1.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542334/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542730/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -18,62 +40,7 @@
     "newPrice": 9.89,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542334/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Twaróg sernikowy Delikate",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542334/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Masło ekstra Polmlek",
-    "oldPrice": null,
-    "newPrice": 1.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542334/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Napój gazowany Coca-Cola",
-    "oldPrice": null,
-    "newPrice": 6.49,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542334/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Napój gazowany Coca-Cola Zero Cukru",
-    "oldPrice": null,
-    "newPrice": 6.49,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542334/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Banany na wagę",
-    "oldPrice": null,
-    "newPrice": 2.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542334/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542730/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -84,7 +51,40 @@
     "newPrice": 4.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542334/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542730/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
+    "name": "Twaróg sernikowy Delikate",
+    "oldPrice": null,
+    "newPrice": 4.99,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542730/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
+    "name": "Napój gazowany Coca-Cola",
+    "oldPrice": null,
+    "newPrice": 6.49,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542730/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
+    "name": "Napój gazowany Coca-Cola Zero Cukru",
+    "oldPrice": null,
+    "newPrice": 6.49,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542730/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -95,117 +95,62 @@
     "newPrice": 9.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542331/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542727/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
     "store": "Biedronka",
     "category": "Spożywcze i inne",
-    "name": "Mandarynki",
+    "name": "Świeży filet z pstrąga tęczowego łososiowego ze skórą Marinero",
     "oldPrice": null,
     "newPrice": 3.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542220/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542370/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
     "store": "Biedronka",
     "category": "Spożywcze i inne",
-    "name": "Majonez dekoracyjny Winiary",
+    "name": "Karp płat ze skórą Marinero",
     "oldPrice": null,
-    "newPrice": 9.95,
+    "newPrice": 2.49,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542220/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542370/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
     "store": "Biedronka",
     "category": "Spożywcze i inne",
-    "name": "Pomarańcze deserowe na wagę",
+    "name": "Woda toaletowa Calvin Klein In2U damska",
     "oldPrice": null,
-    "newPrice": 2.99,
+    "newPrice": 99.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/542220/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542370/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
     "store": "Biedronka",
     "category": "Spożywcze i inne",
-    "name": "Pomidor na gałązce na wagę",
+    "name": "Woda toaletowa Calvin Klein In2U męska",
     "oldPrice": null,
-    "newPrice": 7.99,
+    "newPrice": 99.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541491/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542370/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
     "store": "Biedronka",
     "category": "Spożywcze i inne",
-    "name": "Banany na wagę",
+    "name": "Krewetki białe blanszowane mrożone Marinero",
     "oldPrice": null,
-    "newPrice": 3.49,
+    "newPrice": 9.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541491/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Świeże udo z kurczaka",
-    "oldPrice": null,
-    "newPrice": 7.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541491/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Czekoladki Merci klasyczne",
-    "oldPrice": null,
-    "newPrice": 15.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541491/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Kawa ziarnista Lavazza Crema e Gusto Classico",
-    "oldPrice": null,
-    "newPrice": 59.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541491/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Maskotka Gang Zaradniaków",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541491/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Pomidory na gałązce",
-    "oldPrice": null,
-    "newPrice": 7.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541488/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542724/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -590,7 +535,7 @@
     "newPrice": 199.0,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541602/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542739/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -601,18 +546,7 @@
     "newPrice": 99.0,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541602/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Patelnia o śr. 28 cm Tefal",
-    "oldPrice": null,
-    "newPrice": 99.0,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541602/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542739/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -623,18 +557,18 @@
     "newPrice": 99.0,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541602/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542739/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
     "store": "Biedronka",
     "category": "Spożywcze i inne",
-    "name": "Zestaw 2 patelni o śr. 22 cm i 26 cm Tefal",
+    "name": "Patelnia o śr. 28 cm Tefal",
     "oldPrice": null,
-    "newPrice": 199.0,
+    "newPrice": 99.0,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541602/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542739/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -645,117 +579,40 @@
     "newPrice": 199.0,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541602/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542739/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
     "store": "Biedronka",
     "category": "Spożywcze i inne",
-    "name": "Ostrzałka Fiskars",
+    "name": "Zestaw 2 patelni o śr. 22 cm i 26 cm Tefal",
+    "oldPrice": null,
+    "newPrice": 199.0,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542739/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
+    "name": "Rozdrabniacz ręczny Tefal 900 ml",
+    "oldPrice": null,
+    "newPrice": 59.9,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542739/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
+    "name": "Rozdrabniacz ręczny Tefal 500 ml",
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541602/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Naprawczy krem do twarzy Some By Mi Beta Panthenol",
-    "oldPrice": null,
-    "newPrice": 44.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540780/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Maska w płachcie oczyszczająca Real Super Matcha Some By Mi",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540780/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Maska w płachcie wygładzająca Real AHA, BHA, PHA Some By Mi",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540780/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Maska w płachcie nawilżająca Real Hyaluron Some By Mi",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540780/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Maska w płachcie regenerująca Real Snail Some By Mi",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540780/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Maska w płachcie łagodząca Real CICA Some By Mi",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540780/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Maska w płachcie odżywcza Real Honey Some By Mi",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540780/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Maska w płachcie rozświetlająca Real Vitamin Some By Mi",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540780/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Wódka Stumbras 40%",
-    "oldPrice": null,
-    "newPrice": 57.95,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/539616/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542739/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -766,7 +623,18 @@
     "newPrice": 65.95,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/539616/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542454/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
+    "name": "Wódka Stumbras 40%",
+    "oldPrice": null,
+    "newPrice": 57.95,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542454/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -777,7 +645,7 @@
     "newPrice": 17.95,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/539616/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542454/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -788,7 +656,7 @@
     "newPrice": 16.95,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/539616/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542454/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -799,7 +667,7 @@
     "newPrice": 14.95,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/539616/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542454/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -810,18 +678,7 @@
     "newPrice": 36.98,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/539616/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Kubek termiczny",
-    "oldPrice": null,
-    "newPrice": 39.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541599/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542454/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -832,7 +689,18 @@
     "newPrice": 59.9,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541599/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542742/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
+    "name": "Kubek termiczny",
+    "oldPrice": null,
+    "newPrice": 39.99,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542742/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -843,7 +711,7 @@
     "newPrice": 36.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541599/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542742/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -854,7 +722,7 @@
     "newPrice": 34.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541599/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542742/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -865,18 +733,7 @@
     "newPrice": 34.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541599/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Czapka zimowa męska Próchnik",
-    "oldPrice": null,
-    "newPrice": 34.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541599/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542742/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
@@ -887,106 +744,29 @@
     "newPrice": 34.99,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541599/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542742/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {
     "store": "Biedronka",
     "category": "Spożywcze i inne",
-    "name": "Saszetka męska Próchnik 12x19x5 cm",
+    "name": "Czapka zimowa męska Próchnik",
+    "oldPrice": null,
+    "newPrice": 34.99,
+    "discountPct": null,
+    "image": null,
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542742/",
+    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
+  },
+  {
+    "store": "Biedronka",
+    "category": "Spożywcze i inne",
+    "name": "Plecak męski Próchnik 17x30x8,5 cm",
     "oldPrice": null,
     "newPrice": 79.9,
     "discountPct": null,
     "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/541599/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Zestaw 2 noży Zwieger",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540819/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Zestaw 2 łyżek Zwieger",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540819/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Nóż Zwieger",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540819/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Zestaw nóż i obieraczka Zwieger",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540819/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Zestaw łyżka i łopatka Zwieger",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540819/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Zestaw tłuczek do ziemniaków i trzepaczka Zwieger",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540819/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Wyciskarka do czosnku Zwieger",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540819/",
-    "note": "hit z gazetki — dane za pośrednictwem blix.pl"
-  },
-  {
-    "store": "Biedronka",
-    "category": "Spożywcze i inne",
-    "name": "Miniostrzałka Zwieger",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": null,
-    "url": "https://blix.pl/sklep/biedronka/gazetka/540819/",
+    "url": "https://blix.pl/sklep/biedronka/gazetka/542742/",
     "note": "hit z gazetki — dane za pośrednictwem blix.pl"
   },
   {

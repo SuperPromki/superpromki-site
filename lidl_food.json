@@ -89,17 +89,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Owoce",
-    "name": "Liczi, luzem",
-    "oldPrice": null,
-    "newPrice": 1.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpb27139945ccb468b91e19278c44e7d20.png",
-    "url": "https://www.lidl.pl/p/liczi-luzem/p11029891"
-  },
-  {
-    "store": "Lidl",
     "category": "wyroby czekoladowe",
     "name": "Ptasie Mleczko®",
     "oldPrice": null,
@@ -108,6 +97,17 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcpf74ca0a1fe9442169fe5434b4d48f2f4.png",
     "url": "https://www.lidl.pl/p/ptasie-mleczko/p11134874"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Borówki amerykańskie",
+    "oldPrice": null,
+    "newPrice": 19.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpcd2f625108f0454691b4271c350a0a5d.png",
+    "url": "https://www.lidl.pl/p/borowki-amerykanskie/p11150945"
   },
   {
     "store": "Lidl",
@@ -133,17 +133,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Środki czyszczące",
-    "name": "FAIRY Kapsułki do zmywarki",
-    "oldPrice": null,
-    "newPrice": 49.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp9963143a8900459282a3ef7b9f057858.png",
-    "url": "https://www.lidl.pl/p/fairy-kapsulki-do-zmywarki/p11000220"
-  },
-  {
-    "store": "Lidl",
     "category": "Ciastka i wypieki",
     "name": "FAVORINA Kruche ciasteczka korzenne",
     "oldPrice": null,
@@ -158,7 +147,7 @@
     "category": "Napoje bezalkoholowe",
     "name": "Coca-Cola lub Coca-Cola Zero",
     "oldPrice": null,
-    "newPrice": 27.96,
+    "newPrice": 31.96,
     "discountPct": null,
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp02fd29da2ab34a91a4011488da0f7cd4.png",
@@ -178,35 +167,13 @@
   {
     "store": "Lidl",
     "category": "Warzywa",
-    "name": "MATRIKET Polskie pomidory Jedyne malinowe, luzem",
-    "oldPrice": 24.99,
-    "newPrice": 17.99,
-    "discountPct": 28,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpe9d5d06ca0664405980f568bc1fec861.png",
-    "url": "https://www.lidl.pl/p/matriket-polskie-pomidory-jedyne-malinowe-luzem/p11029800"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Bio Organic Bio Pomarańcze",
-    "oldPrice": 9.99,
-    "newPrice": 7.99,
-    "discountPct": 20,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpc28dfe96e48049fc8f32ecd7ef3835f3.png",
-    "url": "https://www.lidl.pl/p/bio-organic-bio-pomarancze/p11029840"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Bio Organic Bio Cytryny",
-    "oldPrice": 8.99,
-    "newPrice": 4.99,
-    "discountPct": 44,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpeff07836b37b43d49f50350eb543b2b9.png",
-    "url": "https://www.lidl.pl/p/bio-organic-bio-cytryny/p11029856"
+    "name": "Ryneczek Lidla Pomidory truskawowe",
+    "oldPrice": null,
+    "newPrice": 15.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpbb230843fce148a494736c5c22d497ad.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-pomidory-truskawowe/p11029802"
   },
   {
     "store": "Lidl",
@@ -218,6 +185,17 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcpa5e058c5b34f44429b5d862ebd561d74.png",
     "url": "https://www.lidl.pl/p/kaki/p11029962"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Kiwi",
+    "oldPrice": null,
+    "newPrice": 0.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp0cc32875330f418fba701ee012bfe013.png",
+    "url": "https://www.lidl.pl/p/kiwi/p11030005"
   },
   {
     "store": "Lidl",
@@ -265,6 +243,17 @@
   },
   {
     "store": "Lidl",
+    "category": "Owoce",
+    "name": "Pomelo czerwone, luzem",
+    "oldPrice": null,
+    "newPrice": 5.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpaf9c0b3dd5024ceaa659f63be315a43a.png",
+    "url": "https://www.lidl.pl/p/pomelo-czerwone-luzem/p11150775"
+  },
+  {
+    "store": "Lidl",
     "category": "Warzywa",
     "name": "Marchew, luzem",
     "oldPrice": 3.99,
@@ -273,6 +262,28 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpbaf12e5a33084d0a9bbd26c8e0a94c1d.png",
     "url": "https://www.lidl.pl/p/marchew-luzem/p11151140"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "RYNECZEK LIDLA Ziemniaki jadalne, luzem",
+    "oldPrice": 3.99,
+    "newPrice": 1.99,
+    "discountPct": 50,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp892e61e1f4eb4789aa6280f714cf654e.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-ziemniaki-jadalne-luzem/p11214363"
+  },
+  {
+    "store": "Lidl",
+    "category": "Marynowane",
+    "name": "Polskie ogórki zielone",
+    "oldPrice": null,
+    "newPrice": 3.49,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp1f8d81f062c4413f848b84376c76fc2e.png",
+    "url": "https://www.lidl.pl/p/polskie-ogorki-zielone/p11214434"
   },
   {
     "store": "Lidl",
@@ -408,83 +419,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Ryby i owoce morza",
-    "name": "MOWI Łosoś atlantycki, filet ze skórą, XXL",
-    "oldPrice": 6.99,
-    "newPrice": 4.99,
-    "discountPct": 28,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpa756bd22fbdc46938f6617597723856a.png",
-    "url": "https://www.lidl.pl/p/mowi-losos-atlantycki-filet-ze-skora-xxl/p11006115"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Ryneczek Lidla Buraki czerwone, luzem",
-    "oldPrice": 2.49,
-    "newPrice": 1.99,
-    "discountPct": 20,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpa3793dd05a264fb7aefc080737c99106.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-buraki-czerwone-luzem/p11029663"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Papryka słodka mix",
-    "oldPrice": null,
-    "newPrice": 13.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpe7b307d3ea1a45a589e3ce83e60f2d81.png",
-    "url": "https://www.lidl.pl/p/papryka-slodka-mix/p11029713"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Ryneczek Lidla Pomidory truskawowe",
-    "oldPrice": null,
-    "newPrice": 15.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpbb230843fce148a494736c5c22d497ad.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-pomidory-truskawowe/p11029802"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Mango, luzem",
-    "oldPrice": null,
-    "newPrice": 8.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp20f24b3d4f844353956650f8f28ab52e.png",
-    "url": "https://www.lidl.pl/p/mango-luzem/p11029894"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Kiwi",
-    "oldPrice": null,
-    "newPrice": 0.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp0cc32875330f418fba701ee012bfe013.png",
-    "url": "https://www.lidl.pl/p/kiwi/p11030005"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Cytryny, luzem",
-    "oldPrice": 11.99,
-    "newPrice": 4.99,
-    "discountPct": 58,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpf9da6fa3f0a245649f0e37919ca99f70.png",
-    "url": "https://www.lidl.pl/p/cytryny-luzem/p11030083"
-  },
-  {
-    "store": "Lidl",
     "category": "Kiełbasy i wędliny",
     "name": "DELUXE Selekcja wędlin wieprzowych",
     "oldPrice": null,
@@ -573,28 +507,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Nduja pikantna",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp98230d514c3b4e6793b02a21c9f83b0f.png",
-    "url": "https://www.lidl.pl/p/deluxe-nduja-pikantna/p11140167"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Bresaola della Valtellina",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp1f781ef6e574407dbfc590697ae22fad.png",
-    "url": "https://www.lidl.pl/p/deluxe-bresaola-della-valtellina/p11140964"
-  },
-  {
-    "store": "Lidl",
     "category": "Konserwy mięsne i rybne",
     "name": "DELUXE Filety z sardeli",
     "oldPrice": null,
@@ -617,61 +529,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Owoce",
-    "name": "Pomelo czerwone, luzem",
-    "oldPrice": null,
-    "newPrice": 5.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpaf9c0b3dd5024ceaa659f63be315a43a.png",
-    "url": "https://www.lidl.pl/p/pomelo-czerwone-luzem/p11150775"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Pomarańcze deserowe, luzem",
-    "oldPrice": 6.99,
-    "newPrice": 3.99,
-    "discountPct": 42,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpbb15602454304b76ac85c07bbc5b4337.png",
-    "url": "https://www.lidl.pl/p/pomarancze-deserowe-luzem/p11150785"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Borówki amerykańskie",
-    "oldPrice": null,
-    "newPrice": 19.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpcd2f625108f0454691b4271c350a0a5d.png",
-    "url": "https://www.lidl.pl/p/borowki-amerykanskie/p11150945"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Bio Banany, luzem",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp807328cdd8bc4b3f99c3d1a8d7b41f37.png",
-    "url": "https://www.lidl.pl/p/bio-banany-luzem/p11150996"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Sałata lodowa",
-    "oldPrice": 5.99,
-    "newPrice": 3.49,
-    "discountPct": 41,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpeb805891366c44be80ea427dd470ba76.png",
-    "url": "https://www.lidl.pl/p/salata-lodowa/p11151017"
-  },
-  {
-    "store": "Lidl",
     "category": "Lody",
     "name": "DELUXE Deluxe Tort bezowy",
     "oldPrice": null,
@@ -683,39 +540,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Ziemniaki jadalne, luzem",
-    "oldPrice": 1.99,
-    "newPrice": 0.99,
-    "discountPct": 50,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp892e61e1f4eb4789aa6280f714cf654e.png",
-    "url": "https://www.lidl.pl/p/ziemniaki-jadalne-luzem/p11214363"
-  },
-  {
-    "store": "Lidl",
-    "category": "Marynowane",
-    "name": "Polskie ogórki zielone",
-    "oldPrice": null,
-    "newPrice": 3.49,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp1f8d81f062c4413f848b84376c76fc2e.png",
-    "url": "https://www.lidl.pl/p/polskie-ogorki-zielone/p11214434"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Ryneczek Lidla Gruszka Nashi",
-    "oldPrice": 3.99,
-    "newPrice": 2.99,
-    "discountPct": 25,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpdd4816541f574b6e948bbd59ccce863f.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-gruszka-nashi/p11214565"
-  },
-  {
-    "store": "Lidl",
     "category": "Wieprzowina",
     "name": "DELUXE Szynka wieprzowa",
     "oldPrice": null,
@@ -724,17 +548,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp07f53975f1d7404483e7374d57e305f8.png",
     "url": "https://www.lidl.pl/p/deluxe-szynka-wieprzowa/p11263500"
-  },
-  {
-    "store": "Lidl",
-    "category": "Drób",
-    "name": "RZEŹNIK Filet z indyka, XXL",
-    "oldPrice": null,
-    "newPrice": 19.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp4d30427aa18a404487657b7ea89c069b.png",
-    "url": "https://www.lidl.pl/p/rzeznik-filet-z-indyka-xxl/p11263684"
   },
   {
     "store": "Lidl",
@@ -772,50 +585,6 @@
   {
     "store": "Lidl",
     "category": "Kiełbasy i wędliny",
-    "name": "Pikok Salami w stylu włoskim",
-    "oldPrice": null,
-    "newPrice": 5.56,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp9d6f0c640efe41a78bed70ca8d11f269.png",
-    "url": "https://www.lidl.pl/p/pikok-salami-w-stylu-wloskim/p11354718"
-  },
-  {
-    "store": "Lidl",
-    "category": "Masło",
-    "name": "MLEKOVITA Masło klarowane",
-    "oldPrice": 22.99,
-    "newPrice": 15.99,
-    "discountPct": 30,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp842c17555523497a9cb68fd52f980867.png",
-    "url": "https://www.lidl.pl/p/mlekovita-maslo-klarowane/p11408051"
-  },
-  {
-    "store": "Lidl",
-    "category": "Desery",
-    "name": "DELUXE Twaróg sernikowy 24%",
-    "oldPrice": 18.99,
-    "newPrice": 14.99,
-    "discountPct": 21,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpcad34bba193a44e8b8d378ba6f321957.png",
-    "url": "https://www.lidl.pl/p/deluxe-twarog-sernikowy-24/p11408476"
-  },
-  {
-    "store": "Lidl",
-    "category": "Woda",
-    "name": "Woda mineralna magnezowo-wapniowa",
-    "oldPrice": null,
-    "newPrice": 3.29,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp0d6c94d830514802892929ea593002cb.png",
-    "url": "https://www.lidl.pl/p/woda-mineralna-magnezowo-wapniowa/p11416675"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
     "name": "RZEŹNIK Boczek, XXL",
     "oldPrice": 14.99,
     "newPrice": 9.99,
@@ -823,17 +592,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpc87b7609e7cb4622aa93f29b5ee849e3.png",
     "url": "https://www.lidl.pl/p/rzeznik-boczek-xxl/p11431673"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ser",
-    "name": "PILOS Ser edam w plastrach, XXL",
-    "oldPrice": 29.89,
-    "newPrice": 17.99,
-    "discountPct": 39,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp1137e78f5b4c4cf19f8a04da625b04de.png",
-    "url": "https://www.lidl.pl/p/pilos-ser-edam-w-plastrach-xxl/p11432037"
   },
   {
     "store": "Lidl",
@@ -878,39 +636,6 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcp4343f174de184c37bc71c9804f4fd829.png",
     "url": "https://www.lidl.pl/p/pilos-mleko-uht-3-2-edycja-limitowana/p11434992"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "PIKOK Kiełbasa śląska, XXL",
-    "oldPrice": 33.9,
-    "newPrice": 14.9,
-    "discountPct": 56,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpccd9feb8471c4a5d950bb420b9fdf0a2.png",
-    "url": "https://www.lidl.pl/p/pikok-kielbasa-slaska-xxl/p11437091"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "Pikok Pikok Premium Kiełbasa krakowska z szynki, XXL",
-    "oldPrice": null,
-    "newPrice": 24.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp64eff289121d49cdb65129c70ccf0b29.png",
-    "url": "https://www.lidl.pl/p/pikok-pikok-premium-kielbasa-krakowska-z-szynki-xxl/p11438030"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ryby i owoce morza mrożone",
-    "name": "Mintaj, filet bez skóry, XXL",
-    "oldPrice": 5.79,
-    "newPrice": 4.39,
-    "discountPct": 24,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp8ee1d6ae51404473ab0c905dff7449b1.png",
-    "url": "https://www.lidl.pl/p/mintaj-filet-bez-skory-xxl/p11438174"
   },
   {
     "store": "Lidl",
@@ -1101,6 +826,72 @@
   },
   {
     "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Ryneczek Lidla Buraki czerwone, luzem",
+    "oldPrice": 2.49,
+    "newPrice": 1.99,
+    "discountPct": 20,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpa3793dd05a264fb7aefc080737c99106.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-buraki-czerwone-luzem/p11029663"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Papryka słodka mix",
+    "oldPrice": null,
+    "newPrice": 13.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpe7b307d3ea1a45a589e3ce83e60f2d81.png",
+    "url": "https://www.lidl.pl/p/papryka-slodka-mix/p11029713"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "DELUXE Nduja pikantna",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp98230d514c3b4e6793b02a21c9f83b0f.png",
+    "url": "https://www.lidl.pl/p/deluxe-nduja-pikantna/p11140167"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "DELUXE Bresaola della Valtellina",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp1f781ef6e574407dbfc590697ae22fad.png",
+    "url": "https://www.lidl.pl/p/deluxe-bresaola-della-valtellina/p11140964"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Sałata lodowa",
+    "oldPrice": 5.99,
+    "newPrice": 3.49,
+    "discountPct": 41,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpeb805891366c44be80ea427dd470ba76.png",
+    "url": "https://www.lidl.pl/p/salata-lodowa/p11151017"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Ryneczek Lidla Gruszka Nashi",
+    "oldPrice": 3.99,
+    "newPrice": 2.99,
+    "discountPct": 25,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpdd4816541f574b6e948bbd59ccce863f.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-gruszka-nashi/p11214565"
+  },
+  {
+    "store": "Lidl",
     "category": "Karma dla kotów",
     "name": "MILA'S WORLD Snack dla kota, filety w sosie",
     "oldPrice": null,
@@ -1186,6 +977,28 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp3639a632afd34d999a14afd81106d12a.png",
     "url": "https://www.lidl.pl/p/max-s-world-snack-dla-psa-suszona-skora-wolowa/p11332100"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "Pikok Salami w stylu włoskim",
+    "oldPrice": null,
+    "newPrice": 5.56,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp9d6f0c640efe41a78bed70ca8d11f269.png",
+    "url": "https://www.lidl.pl/p/pikok-salami-w-stylu-wloskim/p11354718"
+  },
+  {
+    "store": "Lidl",
+    "category": "Desery",
+    "name": "DELUXE Twaróg sernikowy 24%",
+    "oldPrice": 18.99,
+    "newPrice": 14.99,
+    "discountPct": 21,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpcad34bba193a44e8b8d378ba6f321957.png",
+    "url": "https://www.lidl.pl/p/deluxe-twarog-sernikowy-24/p11408476"
   },
   {
     "store": "Lidl",
@@ -1329,17 +1142,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp70ef102eb6884623b889b96824e75569.png",
     "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-sosie/p11702109"
-  },
-  {
-    "store": "Lidl",
-    "category": "Napoje bezalkoholowe",
-    "name": "LIPTON Ice Tea",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp0e561ace7d814f87b8760eb16d7a5029.png",
-    "url": "https://www.lidl.pl/p/lipton-ice-tea/p11704791"
   },
   {
     "store": "Lidl",
