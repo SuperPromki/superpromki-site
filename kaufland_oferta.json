@@ -12,10 +12,20 @@
   {
     "store": "Kaufland",
     "category": "Hity tygodnia",
+    "name": "Mandarynki (luzem)",
+    "oldPrice": 9.99,
+    "newPrice": 4.99,
+    "discountPct": 50,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700031_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
     "name": "Karkówka wieprzowa",
-    "oldPrice": 21.99,
+    "oldPrice": 22.99,
     "newPrice": 11.99,
-    "discountPct": 45,
+    "discountPct": 47,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20728358",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -77,16 +87,6 @@
     "newPrice": 3.49,
     "discountPct": 36,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20086970_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Hity tygodnia",
-    "name": "Mlekovita (Masło Polskie ekstra 82% tł.)",
-    "oldPrice": 6.99,
-    "newPrice": 4.49,
-    "discountPct": 35,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00600940-289",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -673,9 +673,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Mandarynki (luzem)",
-    "oldPrice": 5.99,
+    "oldPrice": 9.99,
     "newPrice": 4.99,
-    "discountPct": 16,
+    "discountPct": 50,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700031_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -743,9 +743,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Karkówka wieprzowa",
-    "oldPrice": 21.99,
+    "oldPrice": 22.99,
     "newPrice": 11.99,
-    "discountPct": 45,
+    "discountPct": 47,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20728358",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -767,26 +767,6 @@
     "newPrice": 9.99,
     "discountPct": 25,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00100069_P-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Polędwiczka wieprzowa",
-    "oldPrice": 32.99,
-    "newPrice": 26.99,
-    "discountPct": 18,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20728361_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Mięso mielone (wieprzowe z szynki)",
-    "oldPrice": 16.99,
-    "newPrice": 13.99,
-    "discountPct": 17,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20614423_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1133,9 +1113,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Madej Wróbel (Frankfurterki)",
-    "oldPrice": 3.89,
+    "oldPrice": 3.79,
     "newPrice": 2.69,
-    "discountPct": 30,
+    "discountPct": 29,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20896891",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1202,41 +1182,11 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "K-Stąd Takie Dobre (Karp świeży tusza)",
-    "oldPrice": null,
-    "newPrice": 4.29,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00034536A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Stąd Takie Dobre (Karp świeży dzwonko)",
-    "oldPrice": null,
-    "newPrice": 4.39,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00034626A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Karp (patroszony)",
     "oldPrice": null,
     "newPrice": 2.29,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00130773_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Stąd Takie Dobre (Karp świeży\nfilet nacinany)",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2873200000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1297,16 +1247,6 @@
     "newPrice": 2.49,
     "discountPct": 30,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20220092_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Łosoś norweski (filet ze skórą)",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20888301_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1523,9 +1463,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Mlekovita (Masło Polskie ekstra 82% tł.)",
-    "oldPrice": 6.99,
+    "oldPrice": 5.99,
     "newPrice": 4.49,
-    "discountPct": 35,
+    "discountPct": 25,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00600940-289",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2096,7 +2036,7 @@
     "oldPrice": 24.99,
     "newPrice": 21.99,
     "discountPct": 12,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/8000500179864_PL_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00076639_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2706,7 +2646,7 @@
     "oldPrice": null,
     "newPrice": 14.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20845706_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5906599503432_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3006,7 +2946,7 @@
     "oldPrice": 7.99,
     "newPrice": 5.49,
     "discountPct": 31,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00115893A_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00113093-2",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5626,7 +5566,7 @@
     "oldPrice": 49.99,
     "newPrice": 29.99,
     "discountPct": 40,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20661746_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20661746_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -6996,7 +6936,7 @@
     "oldPrice": null,
     "newPrice": 299.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627599811_PL_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628185846_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -7096,7 +7036,7 @@
     "oldPrice": null,
     "newPrice": 349.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20762367_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066635014054_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -8086,7 +8026,7 @@
     "oldPrice": null,
     "newPrice": 44.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20736143_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20736143_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -8096,7 +8036,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20736142_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20736142_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11946,7 +11886,7 @@
     "oldPrice": 29.99,
     "newPrice": 19.99,
     "discountPct": 33,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20087816_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20087816_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13206,7 +13146,7 @@
     "oldPrice": null,
     "newPrice": 6.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21000804_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21000804_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13326,7 +13266,7 @@
     "oldPrice": 24.99,
     "newPrice": 19.99,
     "discountPct": 20,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00096258_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00096258",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13446,7 +13386,7 @@
     "oldPrice": null,
     "newPrice": 14.49,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00068821_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/3614070059355_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {

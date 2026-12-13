@@ -34,17 +34,6 @@
   },
   {
     "store": "Auchan",
-    "category": "Owoce, warzywa i zioła",
-    "name": "Cytryny Owoce  Auchan 500 g",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b4a272d8-acf9-4f33-9515-b4565478e4e3/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/cytryny-owoce-auchan-500-g/00033976",
-    "note": "2  za 5,98 zł"
-  },
-  {
-    "store": "Auchan",
     "category": "Papier toaletowy, ręczniki i chusteczki",
     "name": "Chusteczki uniwersalne 2 warstwy Auchan sztuka",
     "oldPrice": 5.98,
@@ -56,6 +45,17 @@
   },
   {
     "store": "Auchan",
+    "category": "Owoce, warzywa i zioła",
+    "name": "Cytryny Owoce  Auchan 500 g",
+    "oldPrice": null,
+    "newPrice": 4.99,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b4a272d8-acf9-4f33-9515-b4565478e4e3/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/cytryny-owoce-auchan-500-g/00033976",
+    "note": "2  za 5,98 zł"
+  },
+  {
+    "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
     "name": "Twarożek Domowy naturalny Piątnica 150 g ",
     "oldPrice": 3.28,
@@ -63,17 +63,6 @@
     "discountPct": 25,
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/46b0e68f-c6f0-45f4-a5a6-83ad29b83ab2/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/twarozek-domowy-naturalny-piatnica-150-g/00338679",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Mleko, nabiał i jaja",
-    "name": "Mleko świeże 3.2% Łaciate 1 l",
-    "oldPrice": 4.18,
-    "newPrice": 3.25,
-    "discountPct": 22,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/cf2a8a18-095c-48e3-b5e5-907e8b0fea9b/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/mleko-swieze-3-2-laciate-1-l/00041595",
     "note": null
   },
   {
@@ -90,24 +79,13 @@
   {
     "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
-    "name": "Serek wiejski lekki Piątnica 150 g",
-    "oldPrice": 3.28,
-    "newPrice": 2.45,
-    "discountPct": 25,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/f71a4aa1-9634-4a34-8423-fc932c74b66b/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/serek-wiejski-lekki-piatnica-150-g/00070286",
+    "name": "Mleko świeże 3.2% Łaciate 1 l",
+    "oldPrice": 4.18,
+    "newPrice": 3.25,
+    "discountPct": 22,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/cf2a8a18-095c-48e3-b5e5-907e8b0fea9b/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/mleko-swieze-3-2-laciate-1-l/00041595",
     "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Mięso i drób",
-    "name": "Mięso mielone wieprzowo-wołowe MAP Auchan 500 g",
-    "oldPrice": null,
-    "newPrice": 14.19,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1052aee5-99bc-4529-a3d4-fb9b87a11034/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/mieso-mielone-wieprzowo-wolowe-map-auchan-500-g/00571961",
-    "note": "Drugi 60% taniej"
   },
   {
     "store": "Auchan",
@@ -122,6 +100,28 @@
   },
   {
     "store": "Auchan",
+    "category": "Mięso i drób",
+    "name": "Mięso mielone wieprzowo-wołowe MAP Auchan 500 g",
+    "oldPrice": null,
+    "newPrice": 14.19,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1052aee5-99bc-4529-a3d4-fb9b87a11034/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/mieso-mielone-wieprzowo-wolowe-map-auchan-500-g/00571961",
+    "note": "Drugi 60% taniej"
+  },
+  {
+    "store": "Auchan",
+    "category": "Mleko, nabiał i jaja",
+    "name": "Serek wiejski lekki Piątnica 150 g",
+    "oldPrice": 3.28,
+    "newPrice": 2.45,
+    "discountPct": 25,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/f71a4aa1-9634-4a34-8423-fc932c74b66b/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/serek-wiejski-lekki-piatnica-150-g/00070286",
+    "note": null
+  },
+  {
+    "store": "Auchan",
     "category": "Mrożonki",
     "name": "Truskawki bez szypułek Auchan 450 g",
     "oldPrice": 6.85,
@@ -129,6 +129,17 @@
     "discountPct": 20,
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a14a44ae-0f38-4f58-9b9c-09d34a1b48e1/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/truskawki-bez-szypulek-auchan-450-g/00904677",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Soki, nektary",
+    "name": "Sok pomarańczowy Auchan 1 l",
+    "oldPrice": 5.09,
+    "newPrice": 4.29,
+    "discountPct": 16,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a469c3ab-382c-4213-827b-b57b8a9a4e49/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/sok-pomaranczowy-auchan-1-l/00634749",
     "note": null
   },
   {
@@ -144,28 +155,6 @@
   },
   {
     "store": "Auchan",
-    "category": "Soki, nektary",
-    "name": "Sok pomarańczowy Auchan 1 l",
-    "oldPrice": 5.09,
-    "newPrice": 4.29,
-    "discountPct": 16,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a469c3ab-382c-4213-827b-b57b8a9a4e49/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/sok-pomaranczowy-auchan-1-l/00634749",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Mleko, nabiał i jaja",
-    "name": "Serek homogenizowany waniliowy Piątnica 150 g",
-    "oldPrice": 3.38,
-    "newPrice": 2.45,
-    "discountPct": 28,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7d8e8e7d-43de-4b9d-ac62-e7419c44c2c5/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/serek-homogenizowany-waniliowy-piatnica-150-g/00629944",
-    "note": null
-  },
-  {
-    "store": "Auchan",
     "category": "Wypieki",
     "name": "Kwasek. Kwas cytrynowy spożywczy Auchan 20 g",
     "oldPrice": null,
@@ -178,12 +167,12 @@
   {
     "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
-    "name": "Serek homogenizowany stracciatella Piątnica 150 g",
-    "oldPrice": 3.38,
-    "newPrice": 2.45,
-    "discountPct": 28,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b5b65008-5d79-4b82-baad-483e515044d6/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/serek-homogenizowany-stracciatella-piatnica-150-g/00629949",
+    "name": "Jaja ekologiczne Pewni Dobrego 10 sztuk",
+    "oldPrice": 15.99,
+    "newPrice": 13.95,
+    "discountPct": 13,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b9cbe87d-e22c-45bf-b691-0a95d42bd0d9/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/jaja-ekologiczne-pewni-dobrego-10-sztuk/00089368",
     "note": null
   },
   {
@@ -199,13 +188,13 @@
   },
   {
     "store": "Auchan",
-    "category": "Mleko, nabiał i jaja",
-    "name": "Mleko świeże 2% Łaciate 1 l",
-    "oldPrice": 4.08,
-    "newPrice": 3.25,
-    "discountPct": 20,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/911c244f-6a7e-47a2-a970-9d33b278e6ad/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/mleko-swieze-2-laciate-1-l/00041594",
+    "category": "Owoce, warzywa i zioła",
+    "name": "Włoszczyzna XXL Warzywa Auchan 1 sztuka",
+    "oldPrice": 9.99,
+    "newPrice": 6.99,
+    "discountPct": 30,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a3d37beb-f313-41e0-b356-9c4b7671268e/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/wloszczyzna-xxl-warzywa-auchan-1-sztuka/00961193",
     "note": null
   },
   {
@@ -222,23 +211,23 @@
   {
     "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
-    "name": "Jaja ekologiczne Pewni Dobrego 10 sztuk",
-    "oldPrice": 15.99,
-    "newPrice": 13.95,
-    "discountPct": 13,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b9cbe87d-e22c-45bf-b691-0a95d42bd0d9/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/jaja-ekologiczne-pewni-dobrego-10-sztuk/00089368",
+    "name": "Duńskie masło klasyczne 82% tłuszczu Lurpak 200 g",
+    "oldPrice": 11.38,
+    "newPrice": 5.95,
+    "discountPct": 48,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7d824385-3267-41d2-9563-6f2e3e84635a/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/dunskie-maslo-klasyczne-82-tluszczu-lurpak-200-g/00589730",
     "note": null
   },
   {
     "store": "Auchan",
-    "category": "Owoce, warzywa i zioła",
-    "name": "Włoszczyzna XXL Warzywa Auchan 1 sztuka",
-    "oldPrice": 9.99,
-    "newPrice": 6.99,
-    "discountPct": 30,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a3d37beb-f313-41e0-b356-9c4b7671268e/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/wloszczyzna-xxl-warzywa-auchan-1-sztuka/00961193",
+    "category": "Mleko, nabiał i jaja",
+    "name": "Mleko świeże 2% Łaciate 1 l",
+    "oldPrice": 4.08,
+    "newPrice": 3.25,
+    "discountPct": 20,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/911c244f-6a7e-47a2-a970-9d33b278e6ad/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/mleko-swieze-2-laciate-1-l/00041594",
     "note": null
   },
   {
@@ -255,12 +244,23 @@
   {
     "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
-    "name": "Duńskie masło klasyczne 82% tłuszczu Lurpak 200 g",
-    "oldPrice": 11.38,
-    "newPrice": 5.95,
-    "discountPct": 48,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7d824385-3267-41d2-9563-6f2e3e84635a/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/dunskie-maslo-klasyczne-82-tluszczu-lurpak-200-g/00589730",
+    "name": "Serek homogenizowany waniliowy Piątnica 150 g",
+    "oldPrice": 3.38,
+    "newPrice": 2.45,
+    "discountPct": 28,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7d8e8e7d-43de-4b9d-ac62-e7419c44c2c5/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/serek-homogenizowany-waniliowy-piatnica-150-g/00629944",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Mleko, nabiał i jaja",
+    "name": "Serek homogenizowany stracciatella Piątnica 150 g",
+    "oldPrice": 3.38,
+    "newPrice": 2.45,
+    "discountPct": 28,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b5b65008-5d79-4b82-baad-483e515044d6/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/serek-homogenizowany-stracciatella-piatnica-150-g/00629949",
     "note": null
   },
   {
@@ -287,39 +287,6 @@
   },
   {
     "store": "Auchan",
-    "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Groszek tradycyjny Bonduelle 400/240 g",
-    "oldPrice": 5.18,
-    "newPrice": 3.99,
-    "discountPct": 23,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a4733d74-f115-4d98-b659-455af344be41/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/groszek-tradycyjny-bonduelle-400-240-g/00031288",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Bez glutenu",
-    "name": "Parówki z szynki bez glutenu Tarczyński 220 g",
-    "oldPrice": 7.28,
-    "newPrice": 5.49,
-    "discountPct": 25,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/34a5d9dd-fc1f-4b1a-b748-493b268f0233/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/parowki-z-szynki-bez-glutenu-tarczynski-220-g/00043731",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Ryby i owoce morza",
-    "name": "Łosoś atlantycki wędzony na zimno plastry Connoisseur 100 g",
-    "oldPrice": 19.39,
-    "newPrice": 11.99,
-    "discountPct": 38,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/3cf8331e-6ccd-4602-b6cf-32e8b024bb1a/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/losos-atlantycki-wedzony-na-zimno-plastry-connoisseur-100-g/00393403",
-    "note": null
-  },
-  {
-    "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
     "name": "Śmietanka UHT 30% Łaciata 250 ml",
     "oldPrice": 6.69,
@@ -328,28 +295,6 @@
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/07fe243a-964b-4be1-aaf8-83f7557b869f/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/smietanka-uht-30-laciata-250-ml/00606871",
     "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Dania gotowe i wyroby garmażeryjne",
-    "name": "Koncentrat barszczu czerwonego Krakus 300ml",
-    "oldPrice": 5.79,
-    "newPrice": 3.99,
-    "discountPct": 31,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/9f284237-3b81-4afe-90fa-5e88273287ea/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/koncentrat-barszczu-czerwonego-krakus-300ml/00157501",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Wypieki",
-    "name": "Drożdże suszone instant Auchan 8 g",
-    "oldPrice": null,
-    "newPrice": 0.99,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/9e30dea2-8791-4199-b3a7-09d74c896d5e/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/drozdze-suszone-instant-auchan-8-g/00810793",
-    "note": "Trzeci za 1 gr"
   },
   {
     "store": "Auchan",
@@ -364,13 +309,35 @@
   },
   {
     "store": "Auchan",
+    "category": "Konserwy, przetwory i dodatki kulinarne",
+    "name": "Groszek tradycyjny Bonduelle 400/240 g",
+    "oldPrice": 5.18,
+    "newPrice": 3.99,
+    "discountPct": 23,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a4733d74-f115-4d98-b659-455af344be41/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/groszek-tradycyjny-bonduelle-400-240-g/00031288",
+    "note": null
+  },
+  {
+    "store": "Auchan",
     "category": "Owoce, warzywa i zioła",
-    "name": "Ogórki kiszone Auchan 500 g",
-    "oldPrice": 7.29,
-    "newPrice": 5.79,
-    "discountPct": 21,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e90ad284-c9b5-422e-87ca-e0433f481864/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/ogorki-kiszone-auchan-500-g/00488760",
+    "name": "Awokado Ready to Eat kaliber 12 Owoce  Auchan sztuka",
+    "oldPrice": null,
+    "newPrice": 6.99,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/0e865eaf-55f2-43a7-9fc0-b8311f243c80/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/awokado-ready-to-eat-kaliber-12-owoce-auchan-sztuka/00221735",
+    "note": "2  za 9,98 zł"
+  },
+  {
+    "store": "Auchan",
+    "category": "Ryby i owoce morza",
+    "name": "Łosoś atlantycki wędzony na zimno plastry Connoisseur 100 g",
+    "oldPrice": 19.39,
+    "newPrice": 11.99,
+    "discountPct": 38,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/3cf8331e-6ccd-4602-b6cf-32e8b024bb1a/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/losos-atlantycki-wedzony-na-zimno-plastry-connoisseur-100-g/00393403",
     "note": null
   },
   {
@@ -386,35 +353,13 @@
   },
   {
     "store": "Auchan",
-    "category": "Owoce, warzywa i zioła",
-    "name": "Awokado Ready to Eat kaliber 12 Owoce  Auchan sztuka",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/0e865eaf-55f2-43a7-9fc0-b8311f243c80/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/awokado-ready-to-eat-kaliber-12-owoce-auchan-sztuka/00221735",
-    "note": "2  za 9,98 zł"
-  },
-  {
-    "store": "Auchan",
-    "category": "Mleko, nabiał i jaja",
-    "name": "Masło ekstra Wypasione 82% tłuszczu Mlekovita 200 g",
-    "oldPrice": 8.29,
-    "newPrice": 4.49,
-    "discountPct": 46,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/abd2086f-77e4-4fff-9d03-8f929a35acac/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/maslo-ekstra-wypasione-82-tluszczu-mlekovita-200-g/00533020",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Mleko, nabiał i jaja",
-    "name": "Słodka śmietanka 30% do deserów i zup Piątnica 400 g",
-    "oldPrice": 8.08,
-    "newPrice": 6.75,
-    "discountPct": 16,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b1f70cbe-f181-4475-abdf-ac33d02c3b2d/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/slodka-smietanka-30-do-deserow-i-zup-piatnica-400-g/00362764",
+    "category": "Dania gotowe i wyroby garmażeryjne",
+    "name": "Koncentrat barszczu czerwonego Krakus 300ml",
+    "oldPrice": 5.79,
+    "newPrice": 3.99,
+    "discountPct": 31,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/9f284237-3b81-4afe-90fa-5e88273287ea/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/koncentrat-barszczu-czerwonego-krakus-300ml/00157501",
     "note": null
   },
   {
@@ -430,14 +375,36 @@
   },
   {
     "store": "Auchan",
-    "category": "Mleko, nabiał i jaja",
-    "name": "Serek homogenizowany truskawkowy Piątnica 150 g",
-    "oldPrice": 3.38,
-    "newPrice": 2.45,
-    "discountPct": 28,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7e8b5b9d-3ea4-4aeb-8cfe-3858419b673d/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/serek-homogenizowany-truskawkowy-piatnica-150-g/00629947",
+    "category": "Owoce, warzywa i zioła",
+    "name": "Ogórki kiszone Auchan 500 g",
+    "oldPrice": 7.29,
+    "newPrice": 5.79,
+    "discountPct": 21,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e90ad284-c9b5-422e-87ca-e0433f481864/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/ogorki-kiszone-auchan-500-g/00488760",
     "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Bez glutenu",
+    "name": "Parówki z szynki bez glutenu Tarczyński 220 g",
+    "oldPrice": 7.28,
+    "newPrice": 5.49,
+    "discountPct": 25,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/34a5d9dd-fc1f-4b1a-b748-493b268f0233/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/parowki-z-szynki-bez-glutenu-tarczynski-220-g/00043731",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Wypieki",
+    "name": "Drożdże suszone instant Auchan 8 g",
+    "oldPrice": null,
+    "newPrice": 0.99,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/9e30dea2-8791-4199-b3a7-09d74c896d5e/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/drozdze-suszone-instant-auchan-8-g/00810793",
+    "note": "Trzeci za 1 gr"
   },
   {
     "store": "Auchan",
@@ -452,28 +419,6 @@
   },
   {
     "store": "Auchan",
-    "category": "Słodycze",
-    "name": "Czekolada mleczna Auchan 100 g",
-    "oldPrice": null,
-    "newPrice": 4.89,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/d778d3d8-2340-4fb9-89ff-8dcf425ca6a5/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/czekolada-mleczna-auchan-100-g/00514132",
-    "note": "Trzeci za 1 gr"
-  },
-  {
-    "store": "Auchan",
-    "category": "Bez glutenu",
-    "name": "Parówki z fileta z kurczaka bez glutenu Tarczyński 180 g",
-    "oldPrice": 7.28,
-    "newPrice": 5.49,
-    "discountPct": 25,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/49e31643-4732-4876-8682-16d477d15d30/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/parowki-z-fileta-z-kurczaka-bez-glutenu-tarczynski-180-g/00304164",
-    "note": null
-  },
-  {
-    "store": "Auchan",
     "category": "Wypieki",
     "name": "Cukier z wanilią Bourbon   Auchan 15 g",
     "oldPrice": null,
@@ -485,6 +430,17 @@
   },
   {
     "store": "Auchan",
+    "category": "Konserwy, przetwory i dodatki kulinarne",
+    "name": "Ciecierzyca konserwowa Auchan 400 g",
+    "oldPrice": null,
+    "newPrice": 2.99,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/868a017f-42b5-484b-9679-0b2c7c9e7013/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/ciecierzyca-konserwowa-auchan-400-g/00825948",
+    "note": "Trzeci za 1 zł"
+  },
+  {
+    "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
     "name": "Śmietana 18% ekstra kremowa  Zott 180 g",
     "oldPrice": null,
@@ -493,6 +449,28 @@
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/649d6d01-f106-4ee6-9d9e-0d31538e5408/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/smietana-18-ekstra-kremowa-zott-180-g/00158695",
     "note": "1+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Słodycze",
+    "name": "Czekolada mleczna Auchan 100 g",
+    "oldPrice": null,
+    "newPrice": 4.89,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/d778d3d8-2340-4fb9-89ff-8dcf425ca6a5/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/czekolada-mleczna-auchan-100-g/00514132",
+    "note": "Trzeci za 1 gr"
+  },
+  {
+    "store": "Auchan",
+    "category": "Mleko, nabiał i jaja",
+    "name": "Serek homogenizowany truskawkowy Piątnica 150 g",
+    "oldPrice": 3.38,
+    "newPrice": 2.45,
+    "discountPct": 28,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7e8b5b9d-3ea4-4aeb-8cfe-3858419b673d/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/serek-homogenizowany-truskawkowy-piatnica-150-g/00629947",
+    "note": null
   },
   {
     "store": "Auchan",
@@ -508,24 +486,24 @@
   {
     "store": "Auchan",
     "category": "Mleko, nabiał i jaja",
-    "name": "Serek homogenizowany ciasteczkowy Piątnica 150 g",
-    "oldPrice": 3.38,
-    "newPrice": 2.45,
-    "discountPct": 28,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/07f55e0b-2c3d-416a-89ac-d4311927e3be/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/serek-homogenizowany-ciasteczkowy-piatnica-150-g/00994051",
+    "name": "Słodka śmietanka 30% do deserów i zup Piątnica 400 g",
+    "oldPrice": 8.08,
+    "newPrice": 6.75,
+    "discountPct": 16,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b1f70cbe-f181-4475-abdf-ac33d02c3b2d/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/slodka-smietanka-30-do-deserow-i-zup-piatnica-400-g/00362764",
     "note": null
   },
   {
     "store": "Auchan",
-    "category": "Konserwy, przetwory i dodatki kulinarne",
-    "name": "Ciecierzyca konserwowa Auchan 400 g",
-    "oldPrice": null,
-    "newPrice": 2.99,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/868a017f-42b5-484b-9679-0b2c7c9e7013/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/ciecierzyca-konserwowa-auchan-400-g/00825948",
-    "note": "Trzeci za 1 zł"
+    "category": "Bez glutenu",
+    "name": "Parówki z fileta z kurczaka bez glutenu Tarczyński 180 g",
+    "oldPrice": 7.28,
+    "newPrice": 5.49,
+    "discountPct": 25,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/49e31643-4732-4876-8682-16d477d15d30/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/parowki-z-fileta-z-kurczaka-bez-glutenu-tarczynski-180-g/00304164",
+    "note": null
   },
   {
     "store": "Auchan",
@@ -540,13 +518,35 @@
   },
   {
     "store": "Auchan",
-    "category": "Pewni Dobrego",
-    "name": "20 ekologicznych jaj różnej wielkości Pewni Dobrego 20 sztuk",
-    "oldPrice": 32.99,
-    "newPrice": 25.95,
-    "discountPct": 21,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1c28e91a-d67a-41ca-ae21-9bf344840dd1/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/20-ekologicznych-jaj-roznej-wielkosci-pewni-dobrego-20-sztuk/00932939",
+    "category": "Sery",
+    "name": "Ser maasdamer w plastrach Hochland 135 g",
+    "oldPrice": null,
+    "newPrice": 7.28,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/359155d6-d5db-4c3a-9100-9d50a94e246b/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/ser-maasdamer-w-plastrach-hochland-135-g/00445096",
+    "note": "Drugi 50% taniej"
+  },
+  {
+    "store": "Auchan",
+    "category": "Sery",
+    "name": "Ser tylżycki w plastrach Hochland 135 g",
+    "oldPrice": null,
+    "newPrice": 7.28,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/d281a0c8-adea-4c69-8196-d6f2536530fd/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/ser-tylzycki-w-plastrach-hochland-135-g/00445098",
+    "note": "Drugi 50% taniej"
+  },
+  {
+    "store": "Auchan",
+    "category": "Wędliny",
+    "name": "Szynka od Szwagra porcja Krakus na wagę ok. 500 g",
+    "oldPrice": 22.5,
+    "newPrice": 12.45,
+    "discountPct": 45,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/5edf2198-43bd-4f54-863f-0c70d7fa86a6/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/szynka-od-szwagra-porcja-krakus-na-wage-ok-500-g/00731842",
     "note": null
   }
 ]
