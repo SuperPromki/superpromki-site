@@ -2,6 +2,39 @@
   {
     "store": "Lidl",
     "category": "Karma dla psów",
+    "name": "MAX'S WORLD Kiełbasa dla psa",
+    "oldPrice": null,
+    "newPrice": 4.69,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpd0498f5365c84c77a013a55d98c364ec.png",
+    "url": "https://www.lidl.pl/p/max-s-world-kielbasa-dla-psa/p11810622"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla psów",
+    "name": "MAX'S WORLD Pasztet dla psa",
+    "oldPrice": null,
+    "newPrice": 2.49,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp1c6b48be0f744844bfbd6d8e766ba434.png",
+    "url": "https://www.lidl.pl/p/max-s-world-pasztet-dla-psa/p11316284"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota, filety rybne",
+    "oldPrice": null,
+    "newPrice": 18.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp89f6f0e06e814182b39a4250c8ed72cc.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-filety-rybne/p11329205"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla psów",
     "name": "MAX'S WORLD Karma sucha dla psa",
     "oldPrice": null,
     "newPrice": 26.99,
@@ -23,25 +56,58 @@
   },
   {
     "store": "Lidl",
-    "category": "Ser",
-    "name": "DESKA SERÓW Ser gran reserva",
+    "category": "Karma dla psów",
+    "name": "MAX & MILA'S WORLD Pasztet dla psa",
     "oldPrice": null,
-    "newPrice": 12.99,
+    "newPrice": 2.99,
     "discountPct": null,
     "note": null,
-    "image": "https://www.lidl.pl/assets/gcp2d005e24fdb5405e801c8c6cddfa35a6.png",
-    "url": "https://www.lidl.pl/p/deska-serow-ser-gran-reserva/p11138026"
+    "image": "https://www.lidl.pl/assets/gcp5ce933beb984468aa592d2bd253d08ea.png",
+    "url": "https://www.lidl.pl/p/max-mila-s-world-pasztet-dla-psa/p11316017"
   },
   {
     "store": "Lidl",
-    "category": "wyroby czekoladowe",
-    "name": "Ptasie Mleczko®",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota, kawałki w galaretce, saszetki",
     "oldPrice": null,
-    "newPrice": 18.89,
+    "newPrice": 24.99,
     "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpf74ca0a1fe9442169fe5434b4d48f2f4.png",
-    "url": "https://www.lidl.pl/p/ptasie-mleczko/p11134874"
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpb05721b9bb3d49a6aed4c441c5c2b9e7.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-galaretce-saszetki/p11330857"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla psów",
+    "name": "MAX'S WORLD Karma mokra dla psa, kawałki w sosie",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp0fcf26f653c4403197ecbbf1786bd08f.png",
+    "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-kawalki-w-sosie/p11331724"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota, delikatne kawałki w sosie",
+    "oldPrice": null,
+    "newPrice": 1.69,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp9243b16ade074f76b9d2b988cc69a1e0.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-delikatne-kawalki-w-sosie/p11678701"
+  },
+  {
+    "store": "Lidl",
+    "category": "Karma dla kotów",
+    "name": "MILA'S WORLD Karma mokra dla kota, pâté, saszetki",
+    "oldPrice": null,
+    "newPrice": 9.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpefd152ea48be4faa9c9d66c2e64b6ff2.png",
+    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-pate-saszetki/p11701112"
   },
   {
     "store": "Lidl",
@@ -111,28 +177,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Ser",
-    "name": "Deluxe Zestaw 3 serów",
-    "oldPrice": null,
-    "newPrice": 24.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpd716978a6f104ec3a38d8b6b38f6e0d4.png",
-    "url": "https://www.lidl.pl/p/deluxe-zestaw-3-serow/p11433321"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ser",
-    "name": "Deluxe Polski ser dojrzewający w plastrach",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpb6b1dd643758487a8feb47ec03abe458.png",
-    "url": "https://www.lidl.pl/p/deluxe-polski-ser-dojrzewajacy-w-plastrach/p11433492"
-  },
-  {
-    "store": "Lidl",
     "category": "Soki owocowe",
     "name": "SOLEVITA Sok 100% pomarańcza",
     "oldPrice": null,
@@ -178,6 +222,17 @@
   {
     "store": "Lidl",
     "category": "Owoce",
+    "name": "Bio Pomarańcze",
+    "oldPrice": null,
+    "newPrice": 9.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpbf2c4d99ae604759a7536683fc257f40.png",
+    "url": "https://www.lidl.pl/p/bio-pomarancze/p11029840"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
     "name": "Liczi, luzem",
     "oldPrice": null,
     "newPrice": 1.99,
@@ -196,6 +251,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp62fba83758074a0ab00433df9944c7b7.png",
     "url": "https://www.lidl.pl/p/minisalata-rzymska/p11029892"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Kiwi",
+    "oldPrice": null,
+    "newPrice": 0.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp0cc32875330f418fba701ee012bfe013.png",
+    "url": "https://www.lidl.pl/p/kiwi/p11030005"
   },
   {
     "store": "Lidl",
@@ -266,7 +332,18 @@
   {
     "store": "Lidl",
     "category": "Owoce",
-    "name": "Ryneczek Lidla Polskie jabłka Pinova, luzem",
+    "name": "Pomelo czerwone, luzem",
+    "oldPrice": null,
+    "newPrice": 5.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpaf9c0b3dd5024ceaa659f63be315a43a.png",
+    "url": "https://www.lidl.pl/p/pomelo-czerwone-luzem/p11150775"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "RYNECZEK LIDLA Polskie jabłka Pinova, luzem",
     "oldPrice": 5.99,
     "newPrice": 2.99,
     "discountPct": 50,
@@ -323,7 +400,7 @@
     "category": "Wieprzowina",
     "name": "RZEŹNIK Schab wieprzowy bez kości",
     "oldPrice": null,
-    "newPrice": 9.99,
+    "newPrice": 7.99,
     "discountPct": null,
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcpf4995eeb8a2f44acb22301e381e6967b.png",
@@ -353,14 +430,14 @@
   },
   {
     "store": "Lidl",
-    "category": "Dżemy, pasty do smarowania i miód",
-    "name": "Krem do smarowania",
+    "category": "Masło",
+    "name": "Masło ekstra 82%",
     "oldPrice": null,
-    "newPrice": 18.99,
+    "newPrice": 4.49,
     "discountPct": null,
     "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpe533cbd1e65547948d1e2bb9713db24c.png",
-    "url": "https://www.lidl.pl/p/krem-do-smarowania/p11407975"
+    "image": "https://www.lidl.pl/assets/gcp6f775eefde1944448342ffb2a6cc1938.png",
+    "url": "https://www.lidl.pl/p/maslo-ekstra-82/p11405777"
   },
   {
     "store": "Lidl",
@@ -430,6 +507,39 @@
   },
   {
     "store": "Lidl",
+    "category": "Ryby i owoce morza",
+    "name": "Polski świeży karp, płat ze skórą",
+    "oldPrice": null,
+    "newPrice": 6.49,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp3a0b5c855d5e44efb534d8800a65e308.png",
+    "url": "https://www.lidl.pl/p/polski-swiezy-karp-plat-ze-skora/p11425960"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "RZEŹNIK Boczek, XXL",
+    "oldPrice": 14.99,
+    "newPrice": 9.99,
+    "discountPct": 33,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpc87b7609e7cb4622aa93f29b5ee849e3.png",
+    "url": "https://www.lidl.pl/p/rzeznik-boczek-xxl/p11431673"
+  },
+  {
+    "store": "Lidl",
+    "category": "Drób",
+    "name": "DELUXE Kaczka faszerowana boczkiem i ziemniakami",
+    "oldPrice": 20.99,
+    "newPrice": 11.99,
+    "discountPct": 42,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpf7343fd326044d20a652365c0e69beb9.png",
+    "url": "https://www.lidl.pl/p/deluxe-kaczka-faszerowana-boczkiem-i-ziemniakami/p11433942"
+  },
+  {
+    "store": "Lidl",
     "category": "Kiełbasy i wędliny",
     "name": "PIKOK Kiełbasa podwawelska, XXL",
     "oldPrice": 17.99,
@@ -452,127 +562,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Owoce",
-    "name": "Borówki amerykańskie",
-    "oldPrice": null,
-    "newPrice": 19.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpcd2f625108f0454691b4271c350a0a5d.png",
-    "url": "https://www.lidl.pl/p/borowki-amerykanskie/p11150945"
-  },
-  {
-    "store": "Lidl",
-    "category": "Drób",
-    "name": "RZEŹNIK Polski kurczak – filety z piersi, XXL",
-    "oldPrice": null,
-    "newPrice": 12.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpf6f954c928f44f1ababe219597e27dfe.png",
-    "url": "https://www.lidl.pl/p/rzeznik-polski-kurczak-filety-z-piersi-xxl/p11219220"
-  },
-  {
-    "store": "Lidl",
-    "category": "Masło",
-    "name": "PILOS Masło ekstra 83%",
-    "oldPrice": null,
-    "newPrice": 1.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpdf4404f8adf94075ae8585885de5a706.png",
-    "url": "https://www.lidl.pl/p/pilos-maslo-ekstra-83/p11427027"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ciastka i wypieki",
-    "name": "FAVORINA Kruche ciasteczka korzenne",
-    "oldPrice": null,
-    "newPrice": 8.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpd4d3044d34a64e46a7bf1dfc3791dc90.png",
-    "url": "https://www.lidl.pl/p/favorina-kruche-ciasteczka-korzenne/p11001812"
-  },
-  {
-    "store": "Lidl",
-    "category": "Napoje bezalkoholowe",
-    "name": "Coca-Cola lub Coca-Cola Zero",
-    "oldPrice": null,
-    "newPrice": 31.96,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp02fd29da2ab34a91a4011488da0f7cd4.png",
-    "url": "https://www.lidl.pl/p/coca-cola-lub-coca-cola-zero/p11006679"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Pomidory czekoladowe, luzem",
-    "oldPrice": 22.99,
-    "newPrice": 14.99,
-    "discountPct": 34,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpad8e5eee28b74e5f943ad0094a8bda3f.png",
-    "url": "https://www.lidl.pl/p/pomidory-czekoladowe-luzem/p11029576"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Ryneczek Lidla Pomidory truskawowe",
-    "oldPrice": null,
-    "newPrice": 15.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpbb230843fce148a494736c5c22d497ad.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-pomidory-truskawowe/p11029802"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Kaki",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpa5e058c5b34f44429b5d862ebd561d74.png",
-    "url": "https://www.lidl.pl/p/kaki/p11029962"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Kiwi",
-    "oldPrice": null,
-    "newPrice": 0.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp0cc32875330f418fba701ee012bfe013.png",
-    "url": "https://www.lidl.pl/p/kiwi/p11030005"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Mandarynki, luzem",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp7096935a03ad4cbc9a44e9d64056be3a.png",
-    "url": "https://www.lidl.pl/p/mandarynki-luzem/p11030024"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Pomarańcze, XXL",
-    "oldPrice": 9.99,
-    "newPrice": 6.99,
-    "discountPct": 30,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpf8810e0b941449ad8d4eb6301836b99c.png",
-    "url": "https://www.lidl.pl/p/pomarancze-xxl/p11030076"
-  },
-  {
-    "store": "Lidl",
     "category": "Konserwy mięsne i rybne",
     "name": "DELUXE Pasztet wieprzowy",
     "oldPrice": null,
@@ -581,182 +570,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp6a6fbc3045ae49458ea4ac478682939a.png",
     "url": "https://www.lidl.pl/p/deluxe-pasztet-wieprzowy/p11030457"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Mortadella Bologna IGP z pistacjami",
-    "oldPrice": null,
-    "newPrice": 7.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp50ecddc31b7145738dcc31ee960b9e74.png",
-    "url": "https://www.lidl.pl/p/deluxe-mortadella-bologna-igp-z-pistacjami/p11140049"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Pomelo czerwone, luzem",
-    "oldPrice": null,
-    "newPrice": 5.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpaf9c0b3dd5024ceaa659f63be315a43a.png",
-    "url": "https://www.lidl.pl/p/pomelo-czerwone-luzem/p11150775"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Marchew, luzem",
-    "oldPrice": 3.99,
-    "newPrice": 2.99,
-    "discountPct": 25,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpbaf12e5a33084d0a9bbd26c8e0a94c1d.png",
-    "url": "https://www.lidl.pl/p/marchew-luzem/p11151140"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "RYNECZEK LIDLA Ziemniaki jadalne, luzem",
-    "oldPrice": 3.99,
-    "newPrice": 1.99,
-    "discountPct": 50,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp892e61e1f4eb4789aa6280f714cf654e.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-ziemniaki-jadalne-luzem/p11214363"
-  },
-  {
-    "store": "Lidl",
-    "category": "Marynowane",
-    "name": "Polskie ogórki zielone",
-    "oldPrice": null,
-    "newPrice": 3.49,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp1f8d81f062c4413f848b84376c76fc2e.png",
-    "url": "https://www.lidl.pl/p/polskie-ogorki-zielone/p11214434"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Awokado zielone",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpb967e1993cd249f2b9fa514cc69c1e72.png",
-    "url": "https://www.lidl.pl/p/awokado-zielone/p11214527"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ciastka i wypieki",
-    "name": "FAVORINA Dzwoneczki korzenne",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpb549fb9c26124efb85d3b5f54a2c8e22.png",
-    "url": "https://www.lidl.pl/p/favorina-dzwoneczki-korzenne/p11259614"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Polędwiczka wędzona",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp489ac965f0354b2689f5cf0804e0df9f.png",
-    "url": "https://www.lidl.pl/p/deluxe-poledwiczka-wedzona/p11265376"
-  },
-  {
-    "store": "Lidl",
-    "category": "Wieprzowina",
-    "name": "RZEŹNIK Szynka wieprzowa, XXL",
-    "oldPrice": null,
-    "newPrice": 9.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp8e92625ccfbc465a830e7d0352bde2a9.png",
-    "url": "https://www.lidl.pl/p/rzeznik-szynka-wieprzowa-xxl/p11305114"
-  },
-  {
-    "store": "Lidl",
-    "category": "Masło",
-    "name": "ŁACIATE Masło ekstra 83%",
-    "oldPrice": null,
-    "newPrice": 4.49,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp19048dc05cd9417db10e6d41555f3ee2.png",
-    "url": "https://www.lidl.pl/p/laciate-maslo-ekstra-83/p11405228"
-  },
-  {
-    "store": "Lidl",
-    "category": "Masło",
-    "name": "Masło ekstra 82%",
-    "oldPrice": null,
-    "newPrice": 4.49,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp6f775eefde1944448342ffb2a6cc1938.png",
-    "url": "https://www.lidl.pl/p/maslo-ekstra-82/p11405777"
-  },
-  {
-    "store": "Lidl",
-    "category": "Drób",
-    "name": "RZEŹNIK Kaczka – tuszka",
-    "oldPrice": 16.99,
-    "newPrice": 9.99,
-    "discountPct": 41,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp3143ad68e72048fcb52d047e90a4abb0.png",
-    "url": "https://www.lidl.pl/p/rzeznik-kaczka-tuszka/p11407883"
-  },
-  {
-    "store": "Lidl",
-    "category": "Wieprzowina",
-    "name": "RZEŹNIK Karkówka wieprzowa bez kości",
-    "oldPrice": null,
-    "newPrice": 11.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp366e4fd4d3004c78ad7bdfcc16398f73.png",
-    "url": "https://www.lidl.pl/p/rzeznik-karkowka-wieprzowa-bez-kosci/p11412197"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ser",
-    "name": "PILOS Ser gouda i edam w plastrach, XXL",
-    "oldPrice": 14.99,
-    "newPrice": 7.99,
-    "discountPct": 46,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpe92a77f168ed4a62aabdaf95313d328e.png",
-    "url": "https://www.lidl.pl/p/pilos-ser-gouda-i-edam-w-plastrach-xxl/p11433359"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Ryneczek Lidla Polska cebula szalotka, luzem",
-    "oldPrice": 1.19,
-    "newPrice": 0.79,
-    "discountPct": 33,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp17c5d3b29d4649feac3bbcfeade6fde9.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-polska-cebula-szalotka-luzem/p11490908"
-  },
-  {
-    "store": "Lidl",
-    "category": "Napoje bezalkoholowe",
-    "name": "Pepsi, Pepsi Zero, Mirinda lub 7UP",
-    "oldPrice": null,
-    "newPrice": 7.98,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpeb1cc2d0ec814d3ba477407339f2cfb1.png",
-    "url": "https://www.lidl.pl/p/pepsi-pepsi-zero-mirinda-lub-7up/p12213968"
   },
   {
     "store": "Lidl",
@@ -816,7 +629,7 @@
   {
     "store": "Lidl",
     "category": "Ryby i owoce morza mrożone",
-    "name": "Deluxe Carpaccio z ośmiornicy w oleju",
+    "name": "DELUXE Carpaccio z ośmiornicy w oleju",
     "oldPrice": null,
     "newPrice": 19.99,
     "discountPct": null,
@@ -881,28 +694,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Karma dla psów",
-    "name": "MAX & MILA'S WORLD Pasztet dla psa",
-    "oldPrice": null,
-    "newPrice": 2.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp5ce933beb984468aa592d2bd253d08ea.png",
-    "url": "https://www.lidl.pl/p/max-mila-s-world-pasztet-dla-psa/p11316017"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla psów",
-    "name": "MAX'S WORLD Pasztet dla psa",
-    "oldPrice": null,
-    "newPrice": 2.49,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp1c6b48be0f744844bfbd6d8e766ba434.png",
-    "url": "https://www.lidl.pl/p/max-s-world-pasztet-dla-psa/p11316284"
-  },
-  {
-    "store": "Lidl",
     "category": "Karma dla kotów",
     "name": "MILA'S WORLD Zupa dla kota",
     "oldPrice": null,
@@ -914,17 +705,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "RZEŹNIK Boczek, XXL",
-    "oldPrice": 14.99,
-    "newPrice": 9.99,
-    "discountPct": 33,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpc87b7609e7cb4622aa93f29b5ee849e3.png",
-    "url": "https://www.lidl.pl/p/rzeznik-boczek-xxl/p11431673"
-  },
-  {
-    "store": "Lidl",
     "category": "wyroby czekoladowe",
     "name": "DELUXE Śliwka z czekoladą z okolic Nałęczowa",
     "oldPrice": null,
@@ -933,39 +713,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp5021d9c256544e47bd432ce1a194ea15.png",
     "url": "https://www.lidl.pl/p/deluxe-sliwka-z-czekolada-z-okolic-naleczowa/p11433460"
-  },
-  {
-    "store": "Lidl",
-    "category": "Mleko i śmietana",
-    "name": "PILOS Mleko UHT 3,2%, edycja limitowana",
-    "oldPrice": null,
-    "newPrice": 1.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp4343f174de184c37bc71c9804f4fd829.png",
-    "url": "https://www.lidl.pl/p/pilos-mleko-uht-3-2-edycja-limitowana/p11434992"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Ryneczek Lidla Polskie jabłka Szampion, luzem",
-    "oldPrice": 4.99,
-    "newPrice": 2.99,
-    "discountPct": 40,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp593668dc597a4868aec3f76ff1a63209.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-polskie-jablka-szampion-luzem/p11491826"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma mokra dla kota, delikatne kawałki w sosie",
-    "oldPrice": null,
-    "newPrice": 1.69,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp9243b16ade074f76b9d2b988cc69a1e0.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-delikatne-kawalki-w-sosie/p11678701"
   },
   {
     "store": "Lidl",
@@ -991,17 +738,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Karma dla psów",
-    "name": "MAX'S WORLD Kiełbasa dla psa",
-    "oldPrice": null,
-    "newPrice": 4.69,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpd0498f5365c84c77a013a55d98c364ec.png",
-    "url": "https://www.lidl.pl/p/max-s-world-kielbasa-dla-psa/p11810622"
-  },
-  {
-    "store": "Lidl",
     "category": "Ryby i owoce morza mrożone",
     "name": "DELUXE Pierogi z łososiem",
     "oldPrice": null,
@@ -1021,17 +757,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp1e2d0ddb39bb43d1a2720e1aa57d0338.png",
     "url": "https://www.lidl.pl/p/deluxe-migdaly-prazone/p11040339"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ryby i owoce morza mrożone",
-    "name": "DELUXE Carpaccio",
-    "oldPrice": null,
-    "newPrice": 16.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpa9376ebc0aa94214b9b33a105abed76a.png",
-    "url": "https://www.lidl.pl/p/deluxe-carpaccio/p11113443"
   },
   {
     "store": "Lidl",
@@ -1058,17 +783,6 @@
   {
     "store": "Lidl",
     "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma mokra dla kota, filety rybne",
-    "oldPrice": null,
-    "newPrice": 18.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp89f6f0e06e814182b39a4250c8ed72cc.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-filety-rybne/p11329205"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
     "name": "MILA'S WORLD Karma mokra dla kota, kawałki w sosie",
     "oldPrice": null,
     "newPrice": 24.99,
@@ -1087,116 +801,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp91df9ffeb0894472824e21dd0a996222.png",
     "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-galaretce/p11330843"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "Mila's World Karma mokra dla kota, kawałki w galaretce, saszetki",
-    "oldPrice": null,
-    "newPrice": 24.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpb05721b9bb3d49a6aed4c441c5c2b9e7.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-kawalki-w-galaretce-saszetki/p11330857"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla psów",
-    "name": "MAX'S WORLD Karma mokra dla psa, kawałki w sosie",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp0fcf26f653c4403197ecbbf1786bd08f.png",
-    "url": "https://www.lidl.pl/p/max-s-world-karma-mokra-dla-psa-kawalki-w-sosie/p11331724"
-  },
-  {
-    "store": "Lidl",
-    "category": "Karma dla kotów",
-    "name": "MILA'S WORLD Karma mokra dla kota, pâté, saszetki",
-    "oldPrice": null,
-    "newPrice": 9.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpefd152ea48be4faa9c9d66c2e64b6ff2.png",
-    "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-pate-saszetki/p11701112"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Ryneczek Lidla Buraki czerwone, luzem",
-    "oldPrice": 2.49,
-    "newPrice": 1.99,
-    "discountPct": 20,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpa3793dd05a264fb7aefc080737c99106.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-buraki-czerwone-luzem/p11029663"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Papryka słodka mix",
-    "oldPrice": null,
-    "newPrice": 13.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpe7b307d3ea1a45a589e3ce83e60f2d81.png",
-    "url": "https://www.lidl.pl/p/papryka-slodka-mix/p11029713"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ser",
-    "name": "DELUXE Ser owczy dojrzewający z truflami",
-    "oldPrice": null,
-    "newPrice": 12.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpe3287c346f7547c3b3bfcac4edb95070.png",
-    "url": "https://www.lidl.pl/p/deluxe-ser-owczy-dojrzewajacy-z-truflami/p11138023"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Nduja pikantna",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp98230d514c3b4e6793b02a21c9f83b0f.png",
-    "url": "https://www.lidl.pl/p/deluxe-nduja-pikantna/p11140167"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Bresaola della Valtellina",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp1f781ef6e574407dbfc590697ae22fad.png",
-    "url": "https://www.lidl.pl/p/deluxe-bresaola-della-valtellina/p11140964"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Sałata lodowa",
-    "oldPrice": 5.99,
-    "newPrice": 3.49,
-    "discountPct": 41,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpeb805891366c44be80ea427dd470ba76.png",
-    "url": "https://www.lidl.pl/p/salata-lodowa/p11151017"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Ryneczek Lidla Gruszka Nashi",
-    "oldPrice": 3.99,
-    "newPrice": 2.99,
-    "discountPct": 25,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpdd4816541f574b6e948bbd59ccce863f.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-gruszka-nashi/p11214565"
   },
   {
     "store": "Lidl",
@@ -1234,7 +838,7 @@
   {
     "store": "Lidl",
     "category": "Karma dla psów",
-    "name": "Max's World Karma mokra dla psa, pâté, saszetki",
+    "name": "MAX'S WORLD Karma mokra dla psa, pâté, saszetki",
     "oldPrice": null,
     "newPrice": 26.99,
     "discountPct": null,
@@ -1285,28 +889,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp3639a632afd34d999a14afd81106d12a.png",
     "url": "https://www.lidl.pl/p/max-s-world-snack-dla-psa-suszona-skora-wolowa/p11332100"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "Pikok Salami w stylu włoskim",
-    "oldPrice": null,
-    "newPrice": 5.56,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp9d6f0c640efe41a78bed70ca8d11f269.png",
-    "url": "https://www.lidl.pl/p/pikok-salami-w-stylu-wloskim/p11354718"
-  },
-  {
-    "store": "Lidl",
-    "category": "Desery",
-    "name": "DELUXE Twaróg sernikowy 24%",
-    "oldPrice": 18.99,
-    "newPrice": 14.99,
-    "discountPct": 21,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpcad34bba193a44e8b8d378ba6f321957.png",
-    "url": "https://www.lidl.pl/p/deluxe-twarog-sernikowy-24/p11408476"
   },
   {
     "store": "Lidl",
