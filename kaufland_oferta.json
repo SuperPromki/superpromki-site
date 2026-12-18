@@ -2,6 +2,16 @@
   {
     "store": "Kaufland",
     "category": "Hity tygodnia",
+    "name": "Pomarańcze (luzem)",
+    "oldPrice": 6.99,
+    "newPrice": 2.99,
+    "discountPct": 57,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700035_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
     "name": "Morliny (Kiełbasa śląska)",
     "oldPrice": 2.69,
     "newPrice": 1.29,
@@ -27,6 +37,16 @@
     "newPrice": 5.99,
     "discountPct": 49,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00083163_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
+    "name": "Szynka wieprzowa",
+    "oldPrice": 17.89,
+    "newPrice": 9.99,
+    "discountPct": 44,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20728360",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -86,7 +106,7 @@
     "oldPrice": 11.49,
     "newPrice": 6.99,
     "discountPct": 39,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20092545",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20092545_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -177,26 +197,6 @@
     "newPrice": 7.99,
     "discountPct": 33,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/5902409701562_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Hity tygodnia",
-    "name": "Mieszko Cherrissimo (Praliny)",
-    "oldPrice": 23.99,
-    "newPrice": 15.99,
-    "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00126544_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Hity tygodnia",
-    "name": "Milka (Ciastka)",
-    "oldPrice": 5.99,
-    "newPrice": 3.99,
-    "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20931944",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -432,6 +432,46 @@
   {
     "store": "Kaufland",
     "category": "Inne",
+    "name": "Palmolive (Mydło w płynie)",
+    "oldPrice": 41.98,
+    "newPrice": 20.99,
+    "discountPct": 50,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20175006",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Palmolive (Mydło w kostce)",
+    "oldPrice": 5.98,
+    "newPrice": 2.99,
+    "discountPct": 50,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/8693495033985_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Palmolive (Mydło w płynie)",
+    "oldPrice": 33.98,
+    "newPrice": 16.99,
+    "discountPct": 50,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/8693495025263_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Palmolive (Mydło w płynie)",
+    "oldPrice": 21.98,
+    "newPrice": 10.99,
+    "discountPct": 50,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00039383-638",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
     "name": "Gourmet (Karma dla kotów)",
     "oldPrice": null,
     "newPrice": 7.99,
@@ -526,7 +566,7 @@
     "oldPrice": null,
     "newPrice": 349.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5901035519152_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21014064_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -536,7 +576,7 @@
     "oldPrice": null,
     "newPrice": 99.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20718253_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20718253",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -762,6 +802,16 @@
   {
     "store": "Kaufland",
     "category": "Inne",
+    "name": "Pomarańcze (luzem)",
+    "oldPrice": 6.99,
+    "newPrice": 2.99,
+    "discountPct": 57,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700035_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
     "name": "Polska marchew (luzem)",
     "oldPrice": 3.99,
     "newPrice": 1.99,
@@ -856,7 +906,7 @@
     "oldPrice": null,
     "newPrice": 139.9,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2811030000000-P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20754523_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1123,9 +1173,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Duda (Filet pieczony z kurczaka)",
-    "oldPrice": 9.49,
+    "oldPrice": 9.29,
     "newPrice": 6.99,
-    "discountPct": 26,
+    "discountPct": 24,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20899268",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1282,6 +1332,16 @@
   {
     "store": "Kaufland",
     "category": "Inne",
+    "name": "Szynka wieprzowa",
+    "oldPrice": 17.89,
+    "newPrice": 9.99,
+    "discountPct": 44,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20728360",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
     "name": "Przepiórki (bez podrobów)",
     "oldPrice": null,
     "newPrice": 13.99,
@@ -1296,7 +1356,7 @@
     "oldPrice": 35.99,
     "newPrice": 32.99,
     "discountPct": 8,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2800860000000_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00101560_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1326,7 +1386,7 @@
     "oldPrice": null,
     "newPrice": 4.29,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00034536A_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00034536_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1404,7 +1464,7 @@
     "category": "Inne",
     "name": "Karp (patroszony)",
     "oldPrice": null,
-    "newPrice": 2.29,
+    "newPrice": 1.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00130773_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
@@ -1483,9 +1543,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "ALMETTE (Puszysty serek twarogowy)",
-    "oldPrice": 6.49,
+    "oldPrice": null,
     "newPrice": 4.49,
-    "discountPct": 30,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00500051_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1706,7 +1766,7 @@
     "oldPrice": 11.49,
     "newPrice": 6.99,
     "discountPct": 39,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20092545",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20092545_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1846,7 +1906,7 @@
     "oldPrice": 1.69,
     "newPrice": 0.99,
     "discountPct": 41,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00063316_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00063316_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2083,10 +2143,10 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Kamis (Musztarda)",
-    "oldPrice": 3.69,
+    "oldPrice": null,
     "newPrice": 2.99,
-    "discountPct": 18,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5900084229395_PL_P",
+    "discountPct": null,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_01302850_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2106,7 +2166,7 @@
     "oldPrice": null,
     "newPrice": 6.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21006845_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21006845_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2296,7 +2356,7 @@
     "oldPrice": null,
     "newPrice": 1.49,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21014545_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21014545_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2316,7 +2376,7 @@
     "oldPrice": null,
     "newPrice": 7.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20824557",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20824557_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2326,7 +2386,7 @@
     "oldPrice": 6.99,
     "newPrice": 5.99,
     "discountPct": 14,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20815244",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20815244_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2336,7 +2396,7 @@
     "oldPrice": null,
     "newPrice": 7.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20682517_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20682517_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2346,7 +2406,7 @@
     "oldPrice": 17.99,
     "newPrice": 16.99,
     "discountPct": 5,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21005999_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21005999_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2356,7 +2416,7 @@
     "oldPrice": null,
     "newPrice": 14.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20898433a",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20898433_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2366,7 +2426,7 @@
     "oldPrice": null,
     "newPrice": 3.29,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20903654_P-2",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20903654_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2666,7 +2726,7 @@
     "oldPrice": null,
     "newPrice": 9.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20930643",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20930643_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2676,7 +2736,7 @@
     "oldPrice": 14.99,
     "newPrice": 9.99,
     "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00105931_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00105931_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2906,7 +2966,7 @@
     "oldPrice": null,
     "newPrice": 13.47,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21007943",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21007943_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2996,7 +3056,7 @@
     "oldPrice": null,
     "newPrice": 17.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE01275705-P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20433472_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3016,7 +3076,7 @@
     "oldPrice": null,
     "newPrice": 14.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5906599503432_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20845706_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3316,7 +3376,7 @@
     "oldPrice": null,
     "newPrice": 12.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5901478012487_23P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20858524_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3326,7 +3386,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20345810",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20345810_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3336,7 +3396,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20175098",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20175098_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3356,7 +3416,7 @@
     "oldPrice": 27.49,
     "newPrice": 14.99,
     "discountPct": 45,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20932496",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20932496_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3486,7 +3546,7 @@
     "oldPrice": null,
     "newPrice": 899.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20739270-P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20739270_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3783,9 +3843,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Crelando (Długopisy żelowe)",
-    "oldPrice": 16.99,
+    "oldPrice": null,
     "newPrice": 12.73,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627851445_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -3846,7 +3906,7 @@
     "oldPrice": null,
     "newPrice": 119.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20718253_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20718253",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3886,7 +3946,7 @@
     "oldPrice": null,
     "newPrice": 111.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20178516_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20178516_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -4186,7 +4246,7 @@
     "oldPrice": null,
     "newPrice": 8.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5904036613829_PL_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21010088_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5086,7 +5146,7 @@
     "oldPrice": null,
     "newPrice": 9.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_524951_S-C-FIX01-Spezialbesteck-KAT-v01_-XX1A_FS_EU-KL_NFVP-1",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20970056_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5136,7 +5196,7 @@
     "oldPrice": null,
     "newPrice": 499.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5901035519152_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21014064_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5176,7 +5236,7 @@
     "oldPrice": null,
     "newPrice": 89.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20902641",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20902641_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5186,7 +5246,7 @@
     "oldPrice": null,
     "newPrice": 99.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20902642",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20902642_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5206,7 +5266,7 @@
     "oldPrice": null,
     "newPrice": 89.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20902645",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20902645_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5236,7 +5296,7 @@
     "oldPrice": null,
     "newPrice": 7.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20837379_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20837379_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5246,7 +5306,7 @@
     "oldPrice": null,
     "newPrice": 24.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20102657_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20102657_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5473,9 +5533,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Wóz strażacki",
-    "oldPrice": 89.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20971402_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5483,9 +5543,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Konsola mini",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 9.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20972487_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5583,9 +5643,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Minecraft (Łamigłówka)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20985883",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5593,9 +5653,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Ravensburger (Minecraft Explorers)",
-    "oldPrice": 39.99,
+    "oldPrice": null,
     "newPrice": 29.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20985892",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5613,9 +5673,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 9.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-E-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5623,9 +5683,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 9.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-A-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5633,9 +5693,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 9.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-C-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5643,9 +5703,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 9.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-B-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5653,9 +5713,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 9.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-D-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5663,9 +5723,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Domek (z akcesoriami)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20967711_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5673,9 +5733,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Parking miejski (z resorakami\nróżne rodzaje)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 34.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20967709C_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5683,9 +5743,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lalka Bobas (Ola lub Adaś)",
-    "oldPrice": 79.99,
+    "oldPrice": null,
     "newPrice": 59.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20967707",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5693,9 +5753,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "K-Pop Demon Hunters (Light Stick\nRóżdżka)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20936809B_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5723,9 +5783,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "K-Pop Demon Hunters (Monopoly Deal\nGra karciana)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975367_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5853,9 +5913,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Maskotka świąteczna (różne rodzaje)",
-    "oldPrice": 14.99,
+    "oldPrice": null,
     "newPrice": 7.48,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20983377A_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5873,9 +5933,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Tomy John Deere (Ładowarka Buddy)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 34.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20972759_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5983,9 +6043,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Zamek Księżniczki (Dream Castle)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 24.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20981384_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5993,9 +6053,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Barbie (Lalka Klara)",
-    "oldPrice": 99.99,
+    "oldPrice": null,
     "newPrice": 74.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20967410",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6003,9 +6063,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Fisher-Price (Aparat Malucha)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20985135_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6013,9 +6073,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Puzzle 3D",
-    "oldPrice": 89.99,
+    "oldPrice": null,
     "newPrice": 67.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20959130",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6023,9 +6083,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Puzzle 3D",
-    "oldPrice": 89.99,
+    "oldPrice": null,
     "newPrice": 67.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20959132",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6033,9 +6093,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Gravi Trax Jr Ocean (Zestaw startowy do gry)",
-    "oldPrice": 149.0,
+    "oldPrice": null,
     "newPrice": 111.74,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20986012",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6043,9 +6103,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "LITTLE CHEF (TOYSINN)",
-    "oldPrice": 24.99,
+    "oldPrice": null,
     "newPrice": 18.73,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20990961",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6053,9 +6113,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Zestaw do tworzenia obrazów (z drewna)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20991550",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6063,9 +6123,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Triominos Classic (Gra logiczna)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 52.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20997791",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6083,9 +6143,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Kapibara świąteczna (Maskotka\nróżne rodzaje)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 14.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20969427C_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6113,9 +6173,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Głowa lalki (do stylizacji)",
-    "oldPrice": 39.99,
+    "oldPrice": null,
     "newPrice": 29.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/8721345305064_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6133,9 +6193,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Paly-Doh (Blender do smoothies)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20689910_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6143,9 +6203,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Furby (K-Pop Demon Hunters\nTygrys Derpy)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 52.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/5010996443168_PL_P-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6153,9 +6213,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Furby (K-Pop Demon Hunters\nDemon Saja Boys)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 52.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/5010996443182_PL_P-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6163,9 +6223,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Play-Doh (Pączkarnia)",
-    "oldPrice": 89.99,
+    "oldPrice": null,
     "newPrice": 67.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20961054",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6173,9 +6233,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Play-Doh (Małe przysmaki z cukierni)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975181",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6183,9 +6243,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "NERF Elite Rebel Ops (Wyrzutnia)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 24.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975183",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6193,9 +6253,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle)",
-    "oldPrice": 24.99,
+    "oldPrice": null,
     "newPrice": 12.48,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20975808_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6203,9 +6263,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 14.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975809B_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6213,9 +6273,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 14.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975811E_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6223,9 +6283,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle)",
-    "oldPrice": 24.99,
+    "oldPrice": null,
     "newPrice": 12.48,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975812_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6233,9 +6293,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle)",
-    "oldPrice": 9.99,
+    "oldPrice": null,
     "newPrice": 4.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975825E_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6243,9 +6303,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle)",
-    "oldPrice": 24.99,
+    "oldPrice": null,
     "newPrice": 12.48,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20975826_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6253,9 +6313,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle 1000 el. Houses mix\nBN 2026)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 14.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975835A_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6263,9 +6323,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle Wild Animal)",
-    "oldPrice": 34.99,
+    "oldPrice": null,
     "newPrice": 17.48,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975836D_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6273,9 +6333,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle Botanic Fruits mix\n1000 el.)",
-    "oldPrice": 34.99,
+    "oldPrice": null,
     "newPrice": 17.48,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975837A_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6283,9 +6343,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 14.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975838C_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6293,9 +6353,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Interdruk (Puzzle box)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 14.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20975949L_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6303,9 +6363,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Welly (Samochód PRL)",
-    "oldPrice": 39.99,
+    "oldPrice": null,
     "newPrice": 19.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20988336A_P-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6323,9 +6383,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Fuggler Baddies (Pluszak\nróżne rodzaje)",
-    "oldPrice": 79.99,
+    "oldPrice": null,
     "newPrice": 39.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20984912_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6333,9 +6393,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Klocki (Magnetyczne)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 29.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20986995_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6343,9 +6403,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Science4You (Fabryka kul do kąpieli)",
-    "oldPrice": 79.99,
+    "oldPrice": null,
     "newPrice": 59.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20990671",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6353,9 +6413,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "MINI SHOP (TOYSINN)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 14.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20990775",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6363,9 +6423,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Koszulka DIY",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20990852",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6373,9 +6433,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Obraz do wyklejania",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20827088",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6383,9 +6443,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Sequence Classic (Gra rodzinna)",
-    "oldPrice": 99.99,
+    "oldPrice": null,
     "newPrice": 74.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20997497",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6413,9 +6473,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Formuła 1 (Skala 1:64\nzestaw)",
-    "oldPrice": 39.99,
+    "oldPrice": null,
     "newPrice": 29.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20899378_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6503,9 +6563,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Carotina Baby (20 gier edukacyjnych)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20972828_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6513,9 +6573,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lisciani (Akademia Mangi\nStudio artystyczne)",
-    "oldPrice": 79.99,
+    "oldPrice": null,
     "newPrice": 59.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20972827_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6523,9 +6583,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Carotina Baby (Ministolik edukacyjny)",
-    "oldPrice": 39.99,
+    "oldPrice": null,
     "newPrice": 19.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20972826_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6533,9 +6593,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Geomag Magicube (Bloki do układania)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20972819_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6543,9 +6603,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Blister (zawiera 250 koralików)",
-    "oldPrice": 24.99,
+    "oldPrice": null,
     "newPrice": 18.73,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20972816_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6553,9 +6613,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "HAMA (Blister)",
-    "oldPrice": 9.99,
+    "oldPrice": null,
     "newPrice": 7.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20972815C_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6713,9 +6773,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lisciani (Gry planszowe)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20867194",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6733,9 +6793,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lisciani (Szkoła rysowania)",
-    "oldPrice": 119.0,
+    "oldPrice": null,
     "newPrice": 89.24,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20882060",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6743,9 +6803,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Maskotka",
-    "oldPrice": 39.99,
+    "oldPrice": null,
     "newPrice": 19.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20982320_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6753,9 +6813,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Fisher Price (Książeczka z wierszykami)",
-    "oldPrice": 99.99,
+    "oldPrice": null,
     "newPrice": 74.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20984379_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6763,9 +6823,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl (Gra Skoczki)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20984383_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6773,9 +6833,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Barbie (Bąbelkowa syrenka)",
-    "oldPrice": 99.99,
+    "oldPrice": null,
     "newPrice": 74.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20908890_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6793,9 +6853,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Geomag Magicube (Bloki do układania)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20973155_282_29_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6803,9 +6863,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Carotina (Tablica LED)",
-    "oldPrice": 109.0,
+    "oldPrice": null,
     "newPrice": 81.74,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20973156_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6813,9 +6873,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl Connect Squad (Puzzle)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 14.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20957832",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6943,9 +7003,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Brick Trick (Układanka 3D)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20980361",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6953,9 +7013,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Science4You (Fabryka sztuczek)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 52.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20980376",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -6963,9 +7023,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Autobus miejski 1:16",
-    "oldPrice": 39.99,
+    "oldPrice": null,
     "newPrice": 19.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20843001_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7003,9 +7063,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl (Gra planszowa Kury)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 52.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20980728",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7013,9 +7073,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl (Gra Yappa)",
-    "oldPrice": 89.99,
+    "oldPrice": null,
     "newPrice": 67.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20980731",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7023,9 +7083,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl (Gra Klucz do opowieści)",
-    "oldPrice": 79.99,
+    "oldPrice": null,
     "newPrice": 59.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20980740",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7033,9 +7093,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl (Gra Bet the Music)",
-    "oldPrice": 89.99,
+    "oldPrice": null,
     "newPrice": 67.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20980742",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7043,9 +7103,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl (Puzzle Premium + Kids)",
-    "oldPrice": 24.99,
+    "oldPrice": null,
     "newPrice": 18.73,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20980745",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7053,9 +7113,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl (Puzzle Premium + Kids)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 22.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20980748e",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7083,9 +7143,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Gravitrax (Zestaw startowy\nSpiderman)",
-    "oldPrice": 189.0,
+    "oldPrice": null,
     "newPrice": 141.74,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20987574",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7093,9 +7153,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Rexus (Naklejki świąteczne)",
-    "oldPrice": 4.99,
+    "oldPrice": null,
     "newPrice": 2.48,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20988767",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7103,9 +7163,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Rexus (Zestaw artystyczny)",
-    "oldPrice": 39.99,
+    "oldPrice": null,
     "newPrice": 19.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20988768",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7113,9 +7173,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Rexus (List do Św. Mikołaja)",
-    "oldPrice": 6.99,
+    "oldPrice": null,
     "newPrice": 3.48,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20988770",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7123,9 +7183,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Kalambury jak z obrazka (Gra towarzyska)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/21001095",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7133,9 +7193,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Ekipa Budowlana (Gra planszowa)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/21001097",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7143,9 +7203,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Toi-Toys (Ciężarówka)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 9.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20849193",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7193,9 +7253,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Monster High (Ukryte sekrety\nlalka)",
-    "oldPrice": 89.99,
+    "oldPrice": null,
     "newPrice": 67.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20810348_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7203,9 +7263,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Zestaw do stylizacji (paznokci\ndla dzieci)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 14.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20967617E_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7213,9 +7273,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Kolejka (Bożonarodzeniowa\nz lokomotywą parową)",
-    "oldPrice": 119.0,
+    "oldPrice": null,
     "newPrice": 89.24,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20967616A",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7223,9 +7283,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "4 Pixels (Klocki)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 52.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20967706B_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7233,9 +7293,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Zwierzątko interaktywne (fryzjer lub lekarz)",
-    "oldPrice": 89.99,
+    "oldPrice": null,
     "newPrice": 67.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20967612",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7243,9 +7303,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Tor wielopoziomowy (z mostem\n193 elementy)",
-    "oldPrice": 129.0,
+    "oldPrice": null,
     "newPrice": 64.48,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20967611_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7253,9 +7313,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "City Truck (Auta)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 52.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20968796",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7263,9 +7323,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Middle Truck (Auta)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 52.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20968797",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7273,9 +7333,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Kookyloos (Fairytale)",
-    "oldPrice": 69.99,
+    "oldPrice": null,
     "newPrice": 34.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20977898F_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7283,9 +7343,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Malowanie (po numerach)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 37.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20990383_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7293,19 +7353,19 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Hot Wheels (Color Shifters)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 22.48,
-    "discountPct": 25,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00039828_P.jpg",
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE01426100-P-3",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl (Gra Spy Guy)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 29.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20665436_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7313,19 +7373,19 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Carotina 10 Gier (Gra edukacyjna\nsztuka)",
-    "oldPrice": 39.99,
+    "oldPrice": null,
     "newPrice": 19.98,
-    "discountPct": 50,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20664826_P",
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20664826A_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
     "store": "Kaufland",
     "category": "Inne",
     "name": "Carotina 1000 pytań (Gra edukacyjna\nsztuka)",
-    "oldPrice": 49.99,
+    "oldPrice": null,
     "newPrice": 24.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20664827_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7333,9 +7393,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Dickie Toys (Samochód ciężarowy)",
-    "oldPrice": 29.99,
+    "oldPrice": null,
     "newPrice": 22.48,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20489056",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7343,9 +7403,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Carotina (Zestaw 50 gier)",
-    "oldPrice": 59.99,
+    "oldPrice": null,
     "newPrice": 44.98,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20772768_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -7353,9 +7413,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Trefl (Puzzle)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 9.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20096256_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -8466,7 +8526,7 @@
     "oldPrice": null,
     "newPrice": 69.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627595967_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20869886_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -8486,7 +8546,7 @@
     "oldPrice": null,
     "newPrice": 89.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627596001_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20869881_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -8526,7 +8586,7 @@
     "oldPrice": null,
     "newPrice": 69.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627595929_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20871442_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -8536,7 +8596,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627601286_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20873166_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -8546,7 +8606,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627601316_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20873168_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -8556,7 +8616,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627601347_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20873169_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -8566,7 +8626,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627601255_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20873170_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -8646,7 +8706,7 @@
     "oldPrice": null,
     "newPrice": 299.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628185846_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20872089_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9076,7 +9136,7 @@
     "oldPrice": null,
     "newPrice": 129.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20653593_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066632000890_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9106,7 +9166,7 @@
     "oldPrice": null,
     "newPrice": 129.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20699330_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20653593-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9166,7 +9226,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20786165_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20786165_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9206,7 +9266,7 @@
     "oldPrice": null,
     "newPrice": 29.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20519944_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/887961924350_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9326,13 +9386,13 @@
     "oldPrice": null,
     "newPrice": 3.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5900852047794_PL_P-1",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20350540_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Bobovita (Mus)",
+    "name": "Bobovita (Mus dla dzieci)",
     "oldPrice": 4.99,
     "newPrice": 3.99,
     "discountPct": 20,
@@ -9596,7 +9656,7 @@
     "oldPrice": null,
     "newPrice": 14.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20742974_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20742974_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9666,7 +9726,7 @@
     "oldPrice": null,
     "newPrice": 99.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20919921_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20919921_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9686,7 +9746,7 @@
     "oldPrice": 34.99,
     "newPrice": 29.99,
     "discountPct": 14,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/8411936727817_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20841352_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9706,7 +9766,7 @@
     "oldPrice": 119.99,
     "newPrice": 99.99,
     "discountPct": 16,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20885051B_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20885051_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9726,7 +9786,7 @@
     "oldPrice": null,
     "newPrice": 99.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/10475_Lifestyle_Cons_crop",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20884835_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9746,7 +9806,7 @@
     "oldPrice": 29.99,
     "newPrice": 19.99,
     "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20981380_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20981380_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9756,7 +9816,7 @@
     "oldPrice": 299.99,
     "newPrice": 199.0,
     "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20986013_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20986013_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9766,7 +9826,7 @@
     "oldPrice": 129.99,
     "newPrice": 99.99,
     "discountPct": 23,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20974055A_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20974055_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9786,7 +9846,7 @@
     "oldPrice": null,
     "newPrice": 19.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20984966_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20984966_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9816,7 +9876,7 @@
     "oldPrice": null,
     "newPrice": 12.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988472B_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20988472_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9826,7 +9886,7 @@
     "oldPrice": null,
     "newPrice": 7.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988473G_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20988473_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9846,7 +9906,7 @@
     "oldPrice": 59.99,
     "newPrice": 49.99,
     "discountPct": 16,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20884934_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20884934_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9886,7 +9946,7 @@
     "oldPrice": null,
     "newPrice": 5.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00019721F_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00019721_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9916,7 +9976,7 @@
     "oldPrice": null,
     "newPrice": 9.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00081043_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00081043_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9926,7 +9986,7 @@
     "oldPrice": null,
     "newPrice": 9.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00095573_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00095573_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9966,7 +10026,7 @@
     "oldPrice": null,
     "newPrice": 9.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00075974_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00075974_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9986,7 +10046,7 @@
     "oldPrice": 10.99,
     "newPrice": 9.99,
     "discountPct": 9,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/074299057854_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_06101491_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -9996,7 +10056,7 @@
     "oldPrice": 69.99,
     "newPrice": 39.99,
     "discountPct": 42,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE6124168_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_06101494_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10276,7 +10336,7 @@
     "oldPrice": 19.99,
     "newPrice": 14.99,
     "discountPct": 25,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20972483_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20972483_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10296,7 +10356,7 @@
     "oldPrice": 49.99,
     "newPrice": 34.99,
     "discountPct": 30,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20985840",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20985840_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10336,7 +10396,7 @@
     "oldPrice": 199.99,
     "newPrice": 109.0,
     "discountPct": 45,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20986210",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20986210_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10346,7 +10406,7 @@
     "oldPrice": 44.99,
     "newPrice": 34.99,
     "discountPct": 22,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20989560-1",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20989560_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10356,7 +10416,7 @@
     "oldPrice": null,
     "newPrice": 139.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20886984_20_282_29",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20886984_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10376,7 +10436,7 @@
     "oldPrice": 69.99,
     "newPrice": 39.99,
     "discountPct": 42,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20986054_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20986054_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10406,7 +10466,7 @@
     "oldPrice": 59.99,
     "newPrice": 39.99,
     "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988339B_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20988339_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10426,7 +10486,7 @@
     "oldPrice": 89.99,
     "newPrice": 69.99,
     "discountPct": 22,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20989340",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20989340_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10436,7 +10496,7 @@
     "oldPrice": 59.99,
     "newPrice": 39.99,
     "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20984911a",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20984911_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10446,7 +10506,7 @@
     "oldPrice": 44.99,
     "newPrice": 29.99,
     "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20980534O_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20980534_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10476,7 +10536,7 @@
     "oldPrice": 79.99,
     "newPrice": 49.99,
     "discountPct": 37,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20981697_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20981697_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10516,7 +10576,7 @@
     "oldPrice": 14.99,
     "newPrice": 9.99,
     "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20183800E_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20183800_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10526,7 +10586,7 @@
     "oldPrice": null,
     "newPrice": 69.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/887961993431_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20802466_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10536,7 +10596,7 @@
     "oldPrice": 39.99,
     "newPrice": 29.99,
     "discountPct": 25,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5907442109641_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00117091_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10846,7 +10906,7 @@
     "oldPrice": null,
     "newPrice": 19.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_06103600_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE1234838-P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10856,7 +10916,7 @@
     "oldPrice": null,
     "newPrice": 399.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20920082b",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20920082_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10906,7 +10966,7 @@
     "oldPrice": null,
     "newPrice": 169.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20884868_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20884868_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10916,7 +10976,7 @@
     "oldPrice": null,
     "newPrice": 49.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20884866B_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20884866_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10946,7 +11006,7 @@
     "oldPrice": null,
     "newPrice": 169.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20885073a",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20885073_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -10976,7 +11036,7 @@
     "oldPrice": null,
     "newPrice": 199.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5702017829968_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20920106_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11006,7 +11066,7 @@
     "oldPrice": 114.99,
     "newPrice": 89.99,
     "discountPct": 21,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5702018068205_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20884969_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11036,7 +11096,7 @@
     "oldPrice": 179.99,
     "newPrice": 99.99,
     "discountPct": 44,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20986059",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20986059_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11096,7 +11156,7 @@
     "oldPrice": null,
     "newPrice": 169.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20843717a",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20843717_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11106,7 +11166,7 @@
     "oldPrice": 59.99,
     "newPrice": 39.99,
     "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20984913",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20984913_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11176,7 +11236,7 @@
     "oldPrice": null,
     "newPrice": 26.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988469",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20988469_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11186,7 +11246,7 @@
     "oldPrice": null,
     "newPrice": 12.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988552",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20988552_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11236,7 +11296,7 @@
     "oldPrice": 89.99,
     "newPrice": 69.99,
     "discountPct": 22,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20943943",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20943943_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11326,7 +11386,7 @@
     "oldPrice": 89.99,
     "newPrice": 69.99,
     "discountPct": 22,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20664819_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20664819",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11346,7 +11406,7 @@
     "oldPrice": 99.99,
     "newPrice": 69.99,
     "discountPct": 30,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/778988460115_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20746218_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11386,7 +11446,7 @@
     "oldPrice": 49.99,
     "newPrice": 39.99,
     "discountPct": 20,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00114542_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00114542_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11696,7 +11756,7 @@
     "oldPrice": 5.79,
     "newPrice": 3.99,
     "discountPct": 31,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20086762_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20086762_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11856,7 +11916,7 @@
     "oldPrice": null,
     "newPrice": 6.99,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/8003938012635_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20929744_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12023,9 +12083,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "San Lucar (Kokos Drink & Eat)",
-    "oldPrice": 14.99,
+    "oldPrice": null,
     "newPrice": 11.99,
-    "discountPct": 20,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00146837-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -12182,26 +12242,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Taurus (Uszka z kapustą i grzybami)",
-    "oldPrice": 12.99,
-    "newPrice": 9.99,
-    "discountPct": 23,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20999049_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Taurus (Uszka z grzybami)",
-    "oldPrice": 12.99,
-    "newPrice": 9.99,
-    "discountPct": 23,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20999048_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Myfood (Mintaj)",
     "oldPrice": 22.99,
     "newPrice": 17.99,
@@ -12333,9 +12373,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "K-Classic (Lody na patyku Maxx)",
-    "oldPrice": 16.65,
+    "oldPrice": null,
     "newPrice": 13.99,
-    "discountPct": 15,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20912560",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -12386,7 +12426,7 @@
     "oldPrice": 88.36,
     "newPrice": 67.96,
     "discountPct": 23,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00016973_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00016973_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12752,16 +12792,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Taurus (Pierogi z kapustą i grzybami)",
-    "oldPrice": 9.99,
-    "newPrice": 7.99,
-    "discountPct": 20,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20999946_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Taurus (Krokiety z kapustą)",
     "oldPrice": 3.49,
     "newPrice": 2.49,
@@ -12916,7 +12946,7 @@
     "oldPrice": 5.49,
     "newPrice": 3.99,
     "discountPct": 27,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00500179_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00500179_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12946,7 +12976,7 @@
     "oldPrice": null,
     "newPrice": 64.9,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20998303_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20998303_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12956,7 +12986,7 @@
     "oldPrice": 11.6,
     "newPrice": 8.99,
     "discountPct": 22,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20784274_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20784274_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12966,7 +12996,7 @@
     "oldPrice": 7.99,
     "newPrice": 5.99,
     "discountPct": 25,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20991289",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20991289_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12976,7 +13006,7 @@
     "oldPrice": 5.99,
     "newPrice": 4.99,
     "discountPct": 16,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20974090",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20974090_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12986,7 +13016,7 @@
     "oldPrice": null,
     "newPrice": 2.69,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21003059_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21003059_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13282,6 +13312,46 @@
   {
     "store": "Kaufland",
     "category": "Inne",
+    "name": "Palmolive (Mydło w płynie)",
+    "oldPrice": 41.98,
+    "newPrice": 20.99,
+    "discountPct": 50,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20175006",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Palmolive (Mydło w kostce)",
+    "oldPrice": 5.98,
+    "newPrice": 2.99,
+    "discountPct": 50,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/8693495033985_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Palmolive (Mydło w płynie)",
+    "oldPrice": 33.98,
+    "newPrice": 16.99,
+    "discountPct": 50,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/8693495025263_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Palmolive (Mydło w płynie)",
+    "oldPrice": 21.98,
+    "newPrice": 10.99,
+    "discountPct": 50,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00039383-638",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
     "name": "Gourmet (Karma dla kotów)",
     "oldPrice": null,
     "newPrice": 7.99,
@@ -13376,7 +13446,7 @@
     "oldPrice": null,
     "newPrice": 349.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5901035519152_PL_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21014064_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13386,7 +13456,7 @@
     "oldPrice": null,
     "newPrice": 99.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20718253_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20718253",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13636,7 +13706,7 @@
     "oldPrice": null,
     "newPrice": 139.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20903179_P",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20903179_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
