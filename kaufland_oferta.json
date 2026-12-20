@@ -42,16 +42,6 @@
   {
     "store": "Kaufland",
     "category": "Hity tygodnia",
-    "name": "Szynka wieprzowa",
-    "oldPrice": 17.89,
-    "newPrice": 9.99,
-    "discountPct": 44,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20728360",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Hity tygodnia",
     "name": "Fantasia (Jogurt kremowy)",
     "oldPrice": 3.49,
     "newPrice": 1.99,
@@ -197,6 +187,16 @@
     "newPrice": 7.99,
     "discountPct": 33,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/5902409701562_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
+    "name": "Mieszko Cherrissimo (Praliny)",
+    "oldPrice": 23.99,
+    "newPrice": 15.99,
+    "discountPct": 33,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00126544_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1292,16 +1292,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Szynka wieprzowa",
-    "oldPrice": 17.89,
-    "newPrice": 9.99,
-    "discountPct": 44,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20728360",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Przepiórki (bez podrobów)",
     "oldPrice": null,
     "newPrice": 13.99,
@@ -1417,16 +1407,6 @@
     "newPrice": 9.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20903188_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Karp (patroszony)",
-    "oldPrice": null,
-    "newPrice": 1.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00130773_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2722,7 +2702,7 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Hortex (Sok 100% jabłkowy)",
+    "name": "Hortex (Sok 100% jabłkowy\nlub jabłkowo-owocowy)",
     "oldPrice": null,
     "newPrice": 2.99,
     "discountPct": null,
@@ -6133,9 +6113,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Magic Moments (Figurka Śnieżni Przyjaciele\nróżne rodzaje)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 9.98,
-    "discountPct": 50,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20853204",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -13123,9 +13103,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Polskie pieczarki (luzem)",
-    "oldPrice": 15.99,
+    "oldPrice": null,
     "newPrice": 9.99,
-    "discountPct": 37,
+    "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700055_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
