@@ -52,16 +52,6 @@
   {
     "store": "Kaufland",
     "category": "Hity tygodnia",
-    "name": "K-Stoisko Mięsne (Polski schab wieprzowy)",
-    "oldPrice": 11.99,
-    "newPrice": 6.99,
-    "discountPct": 41,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00094109_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Hity tygodnia",
     "name": "Fantasia (Jogurt kremowy)",
     "oldPrice": 4.99,
     "newPrice": 2.99,
@@ -197,6 +187,16 @@
     "newPrice": 15.99,
     "discountPct": 33,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00126544_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
+    "name": "Milka (Ciastka)",
+    "oldPrice": 5.99,
+    "newPrice": 3.99,
+    "discountPct": 33,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20931944",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -902,116 +902,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Ligawa wołowa",
-    "oldPrice": 59.9,
-    "newPrice": 54.9,
-    "discountPct": 8,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20086649_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Golonka wieprzowa tylna (cięta od szynki)",
-    "oldPrice": 14.99,
-    "newPrice": 10.99,
-    "discountPct": 26,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00100067_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Boczek wieprzowy (łuskany, bez kości, ze skórą)",
-    "oldPrice": 20.89,
-    "newPrice": 13.99,
-    "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00100721_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Żeberka schabowe (krojone w paski)",
-    "oldPrice": 20.9,
-    "newPrice": 15.99,
-    "discountPct": 23,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00100065_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Udo z indyka",
-    "oldPrice": null,
-    "newPrice": 18.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/01000405A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Filet z piersi kaczki (bez kości ze skórą)",
-    "oldPrice": 39.99,
-    "newPrice": 29.99,
-    "discountPct": 25,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/01005130A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Noga z kaczki",
-    "oldPrice": 35.99,
-    "newPrice": 29.99,
-    "discountPct": 16,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/01005131_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Stąd Takie Dobre (Kaczka faszerowana)",
-    "oldPrice": 20.99,
-    "newPrice": 15.99,
-    "discountPct": 23,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20878219",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Stąd Takie Dobre (Filet z piersi kurczaka)",
-    "oldPrice": null,
-    "newPrice": 44.9,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20853253-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Indykpol (Sztuka mięsa z indyka)",
-    "oldPrice": null,
-    "newPrice": 23.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20696686_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "INDYKPOL (Udo z indyka)",
-    "oldPrice": null,
-    "newPrice": 25.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20085190_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Krakus (Szynka od Szwagra)",
     "oldPrice": 4.19,
     "newPrice": 2.79,
@@ -1252,61 +1142,11 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "K-Stoisko Mięsne (Polski schab wieprzowy)",
-    "oldPrice": 11.99,
-    "newPrice": 6.99,
-    "discountPct": 41,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00094109_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Stoisko Mięsne (Polędwiczka wieprzowa)",
-    "oldPrice": 29.99,
-    "newPrice": 26.99,
-    "discountPct": 10,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00094159_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Favourites (Udziec jagnięcy\nz kością)",
-    "oldPrice": null,
-    "newPrice": 59.9,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20708573_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Morliny (Kiełbasa śląska)",
     "oldPrice": 2.69,
     "newPrice": 1.29,
     "discountPct": 52,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20832392",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Przepiórki (bez podrobów)",
-    "oldPrice": null,
-    "newPrice": 13.99,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00053981_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Szponder wołowy (krojony)",
-    "oldPrice": 35.99,
-    "newPrice": 32.99,
-    "discountPct": 8,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2800860000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1347,16 +1187,6 @@
     "newPrice": 4.39,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00034626A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Norso (Krewetki Vannamei)",
-    "oldPrice": 33.99,
-    "newPrice": 27.99,
-    "discountPct": 17,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20898091_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2172,36 +2002,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Cukiernia P. Chojecki (Ciasto Miodownik)",
-    "oldPrice": null,
-    "newPrice": 3.49,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20097952_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Cukiernia Michaś (Seromakowiec)",
-    "oldPrice": null,
-    "newPrice": 2.79,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2878640000000_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Cukiernia P. Chojecki (Ciasto Opera)",
-    "oldPrice": 3.99,
-    "newPrice": 2.99,
-    "discountPct": 25,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2872760000000_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Łowicz (Dżem)",
     "oldPrice": 9.99,
     "newPrice": 6.99,
@@ -2247,16 +2047,6 @@
     "newPrice": 6.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/02904642_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Stąd Takie Dobre (Sernik w stylu wiedeńskim)",
-    "oldPrice": 16.99,
-    "newPrice": 15.99,
-    "discountPct": 5,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21005998_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2337,16 +2127,6 @@
     "newPrice": 7.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20682517_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Stąd Takie Dobre (Sernik z polewą czekoladową)",
-    "oldPrice": 17.99,
-    "newPrice": 16.99,
-    "discountPct": 5,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21005999_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2692,6 +2472,66 @@
   {
     "store": "Kaufland",
     "category": "Inne",
+    "name": "Dafi (Koncentrat o smaku wina\npoj. 0,5 l)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20876008_20Syrop_20Secco_20Bianco_500ml_Render-1",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Dafi (Koncentrat malina-róża\npoj. 0,5 l)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20845706_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Dafi (Koncentrat syropu)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20903303_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Dafi (Koncentrat syropu)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20903304_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Dafi (Koncentrat napoju)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21002586_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Dafi (Koncentrat napoju arbuz)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21002521_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
     "name": "Pepsi, Pepsi Zero (Napój gazowany)",
     "oldPrice": null,
     "newPrice": 25.96,
@@ -2987,66 +2827,6 @@
     "newPrice": 17.99,
     "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20433472_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Dafi (Koncentrat o smaku wina\npoj. 0,5 l)",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20876008_20Syrop_20Secco_20Bianco_500ml_Render-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Dafi (Koncentrat malina-róża\npoj. 0,5 l)",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20845706_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Dafi (Koncentrat syropu)",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20903303_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Dafi (Koncentrat syropu)",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20903304_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Dafi (Koncentrat napoju)",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21002586_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Dafi (Koncentrat napoju arbuz)",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21002521_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3357,6 +3137,126 @@
     "newPrice": 9.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20762494",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Clatronic (Mikser  HM 6054 CB)",
+    "oldPrice": null,
+    "newPrice": 79.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20284307_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "VARTA (Baterie alkaliczne\nLonglife AAA)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20999636_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Crelando (Długopisy żelowe)",
+    "oldPrice": null,
+    "newPrice": 12.73,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627851445_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Grand Theft Auto VI (z dodatkiem Vintage Vice Cit\nwersja Code in a Box)",
+    "oldPrice": null,
+    "newPrice": 329.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/KL-21005915-5026555439800-GTA-VI-PS5",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Sony (Kontroler DualSense\ndo konsoli PlayStation 5)",
+    "oldPrice": null,
+    "newPrice": 229.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21005954-Sony_DualSense",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Gerlach (Zestaw noży Comfort)",
+    "oldPrice": null,
+    "newPrice": 139.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20993062_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Tracer (Stacja multimedialna\nCR-PLAY 10.2)",
+    "oldPrice": null,
+    "newPrice": 299.0,
+    "discountPct": null,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21013242_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "VARTA (Baterie alkaliczne\nLonglife AA)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20998692_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Rozdrabniacz (wym. 19 x 19 x 26,5 cm)",
+    "oldPrice": null,
+    "newPrice": 119.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20718253",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Switch on (Frytkownica beztłuszczowa)",
+    "oldPrice": null,
+    "newPrice": 249.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627508554_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Odkurzacz akumulatorowy",
+    "oldPrice": null,
+    "newPrice": 499.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4006160044898_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "BOSCH (Maszynka do mielenia\nSmartPower MFW2510W)",
+    "oldPrice": null,
+    "newPrice": 349.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4242005135615_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3747,126 +3647,6 @@
     "newPrice": 179.0,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20995837_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Clatronic (Mikser  HM 6054 CB)",
-    "oldPrice": null,
-    "newPrice": 79.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20284307_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "VARTA (Baterie alkaliczne\nLonglife AAA)",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20999636_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Crelando (Długopisy żelowe)",
-    "oldPrice": null,
-    "newPrice": 12.73,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627851445_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Grand Theft Auto VI (z dodatkiem Vintage Vice Cit\nwersja Code in a Box)",
-    "oldPrice": null,
-    "newPrice": 329.0,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/KL-21005915-5026555439800-GTA-VI-PS5",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Sony (Kontroler DualSense\ndo konsoli PlayStation 5)",
-    "oldPrice": null,
-    "newPrice": 229.0,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21005954-Sony_DualSense",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Gerlach (Zestaw noży Comfort)",
-    "oldPrice": null,
-    "newPrice": 139.0,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20993062_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Tracer (Stacja multimedialna\nCR-PLAY 10.2)",
-    "oldPrice": null,
-    "newPrice": 299.0,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21013242_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "VARTA (Baterie alkaliczne\nLonglife AA)",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20998692_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Rozdrabniacz (wym. 19 x 19 x 26,5 cm)",
-    "oldPrice": null,
-    "newPrice": 119.0,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20718253",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Switch on (Frytkownica beztłuszczowa)",
-    "oldPrice": null,
-    "newPrice": 249.0,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627508554_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Odkurzacz akumulatorowy",
-    "oldPrice": null,
-    "newPrice": 499.0,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4006160044898_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "BOSCH (Maszynka do mielenia\nSmartPower MFW2510W)",
-    "oldPrice": null,
-    "newPrice": 349.0,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4242005135615_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12092,16 +11872,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "WARMIA (Filet z gęsi)",
-    "oldPrice": null,
-    "newPrice": 39.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21003972_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Olewnik (Kabanosy Staropolskie)",
     "oldPrice": null,
     "newPrice": 8.99,
@@ -12672,41 +12442,11 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "AMI (Filet kaczki)",
-    "oldPrice": 24.99,
-    "newPrice": 19.99,
-    "discountPct": 20,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00096258",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "DROSED (Żołądki z gęsi)",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20786997",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "K-Stąd Takie Dobre (Borówka lub Żurawina)",
     "oldPrice": null,
     "newPrice": 6.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20723241",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Ami (Nogi z kaczki)",
-    "oldPrice": 26.99,
-    "newPrice": 19.99,
-    "discountPct": 25,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5907803067443_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -13102,31 +12842,291 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Polskie pieczarki (luzem)",
-    "oldPrice": null,
+    "name": "Polskie ziemniaki (jadalne, luzem)",
+    "oldPrice": 1.99,
+    "newPrice": 0.99,
+    "discountPct": 50,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700010A_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Cytryny (luzem)",
+    "oldPrice": 11.99,
+    "newPrice": 4.99,
+    "discountPct": 58,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700052_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "K-Stąd Takie Dobre (Polskie pomidory malinowe)",
+    "oldPrice": 24.99,
+    "newPrice": 17.99,
+    "discountPct": 28,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20898831_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Winogrona czerwone (luzem)",
+    "oldPrice": 19.99,
+    "newPrice": 12.99,
+    "discountPct": 35,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/09700650_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Jeżyny",
+    "oldPrice": 13.99,
+    "newPrice": 11.99,
+    "discountPct": 14,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09701630_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Pomelo żółte",
+    "oldPrice": 9.99,
+    "newPrice": 5.99,
+    "discountPct": 40,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00020498_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Polskie gruszki Konferencja",
+    "oldPrice": 7.99,
+    "newPrice": 4.99,
+    "discountPct": 37,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/2835900000000_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Truskawki",
+    "oldPrice": 17.99,
     "newPrice": 9.99,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700055_P.jpg",
+    "discountPct": 44,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00096138_P-1",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Velvet (Papier toaletowy)",
+    "name": "Papryka czerwona",
+    "oldPrice": 17.99,
+    "newPrice": 14.99,
+    "discountPct": 16,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700018_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Polska pietruszka (korzeń, luzem)",
+    "oldPrice": 6.99,
+    "newPrice": 4.99,
+    "discountPct": 28,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700068_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Sałata lodowa",
+    "oldPrice": 5.99,
+    "newPrice": 3.99,
+    "discountPct": 33,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/8427992002232_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Rzodkiewka",
+    "oldPrice": 3.99,
+    "newPrice": 2.99,
+    "discountPct": 25,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20278458A",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Coca-Cola, Coca-Cola Zero, (Coca-Cola Zero-Zero\nNapój gazowany)",
     "oldPrice": null,
-    "newPrice": 15.99,
+    "newPrice": 19.96,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20168284_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20876816",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "MK Cafe Premium (Kawa rozpuszczalna)",
-    "oldPrice": 34.99,
+    "name": "MK Cafe Perfetto (Kawa ziarnista)",
+    "oldPrice": null,
+    "newPrice": 69.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20992740",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "MK CAFÉ (Kawa ziarnista)",
+    "oldPrice": 83.99,
+    "newPrice": 49.99,
+    "discountPct": 40,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00070421_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Lay's (Chipsy ziemniaczane)",
+    "oldPrice": null,
+    "newPrice": 7.49,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20602328_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Lay's (Chipsy ziemniaczane)",
+    "oldPrice": null,
+    "newPrice": 7.49,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20602323_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Lay's (Chipsy ziemniaczane)",
+    "oldPrice": null,
+    "newPrice": 7.49,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20602325_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Nescafe Dolce Gusto (Kawa w kapsułkach)",
+    "oldPrice": null,
     "newPrice": 19.99,
-    "discountPct": 42,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00085416_P",
+    "discountPct": null,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20709503_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Nescafe Dolce Gusto (Kawa w kapsułkach)",
+    "oldPrice": null,
+    "newPrice": 19.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/7613036867436_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Nescafe Dolce Gusto (Cappuccino)",
+    "oldPrice": null,
+    "newPrice": 19.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/7613036306270_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Nescafe Dolce Gusto (Kawa w kapsułkach)",
+    "oldPrice": null,
+    "newPrice": 19.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/7613037491159_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Nescafe Dolce Gusto (Kawa w kapsułkach)",
+    "oldPrice": null,
+    "newPrice": 19.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00142562_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Lajkonik (Talarki)",
+    "oldPrice": 4.99,
+    "newPrice": 3.99,
+    "discountPct": 20,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20943735_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Olewnik (Szynka wędzarza)",
+    "oldPrice": 4.99,
+    "newPrice": 1.99,
+    "discountPct": 60,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/2823290000000_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Jacobs Origins (Kawa)",
+    "oldPrice": 43.99,
+    "newPrice": 24.99,
+    "discountPct": 43,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20904510_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Jacobs Origins (Kawa mielona)",
+    "oldPrice": 43.99,
+    "newPrice": 24.99,
+    "discountPct": 43,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20900871",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Pepsi Zero (Napój gazowany)",
+    "oldPrice": 2.49,
+    "newPrice": 1.99,
+    "discountPct": 20,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20877745",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Pepsi (Napój gazowany)",
+    "oldPrice": 2.49,
+    "newPrice": 1.99,
+    "discountPct": 20,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20877744",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {

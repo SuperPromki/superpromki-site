@@ -167,6 +167,28 @@
   {
     "store": "Lidl",
     "category": "Warzywa",
+    "name": "Ziemniaki jadalne sałatkowe",
+    "oldPrice": 5.99,
+    "newPrice": 4.99,
+    "discountPct": 16,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp850e112b37174e0ea17d5307e7237c70.png",
+    "url": "https://www.lidl.pl/p/ziemniaki-jadalne-salatkowe/p11029603"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "RYNECZEK LIDLA Polski seler, luzem",
+    "oldPrice": null,
+    "newPrice": 4.79,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpd64d642020be42159995674ee43f26d6.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-polski-seler-luzem/p11029620"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
     "name": "Pieczarki mini",
     "oldPrice": null,
     "newPrice": 5.49,
@@ -200,6 +222,39 @@
   {
     "store": "Lidl",
     "category": "Owoce",
+    "name": "Bio Pomarańcze",
+    "oldPrice": 9.99,
+    "newPrice": 7.99,
+    "discountPct": 20,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpbf2c4d99ae604759a7536683fc257f40.png",
+    "url": "https://www.lidl.pl/p/bio-pomarancze/p11029840"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Truskawki",
+    "oldPrice": 14.99,
+    "newPrice": 9.99,
+    "discountPct": 33,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp56bfe966b7544f7589bd8dd0f66c6098.png",
+    "url": "https://www.lidl.pl/p/truskawki/p11029931"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Kiwi",
+    "oldPrice": null,
+    "newPrice": 0.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp93de7d2b86dd47eebdd45f2c7cc33a9d.png",
+    "url": "https://www.lidl.pl/p/kiwi/p11030005"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
     "name": "Winogrona jasne bezpestkowe, luzem",
     "oldPrice": 24.99,
     "newPrice": 13.99,
@@ -207,6 +262,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpe7a7301c6e5443aab95ea3d7dc69ca16.png",
     "url": "https://www.lidl.pl/p/winogrona-jasne-bezpestkowe-luzem/p11030010"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Pomarańcze, XXL, luzem",
+    "oldPrice": 9.99,
+    "newPrice": 6.99,
+    "discountPct": 30,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpdad13678fe014f2c9348e13199e59e2d.png",
+    "url": "https://www.lidl.pl/p/pomarancze-xxl-luzem/p11030074"
   },
   {
     "store": "Lidl",
@@ -229,6 +295,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpd34ee4e8cf084b8098347dc1cb956b0b.png",
     "url": "https://www.lidl.pl/p/deluxe-losos-wedzony-z-pistacjami-w-plastrach/p11146101"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Polska marchew, luzem",
+    "oldPrice": null,
+    "newPrice": 3.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpbaf12e5a33084d0a9bbd26c8e0a94c1d.png",
+    "url": "https://www.lidl.pl/p/polska-marchew-luzem/p11151140"
   },
   {
     "store": "Lidl",
@@ -271,7 +348,7 @@
     "newPrice": 7.99,
     "discountPct": 46,
     "note": null,
-    "image": null,
+    "image": "https://www.lidl.pl/assets/gcpab363eab0fbb47e18ac0b76306d31a59.png",
     "url": "https://www.lidl.pl/p/pilos-ser-gouda-w-kawalku-xxl/p11219541"
   },
   {
@@ -306,6 +383,28 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpc5157e8c473c49f2a300b0f44b480947.png",
     "url": "https://www.lidl.pl/p/deluxe-salami/p11255213"
+  },
+  {
+    "store": "Lidl",
+    "category": "Warzywa",
+    "name": "RYNECZEK LIDLA Polska pietruszka, luzem",
+    "oldPrice": null,
+    "newPrice": 6.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp36b4c78948dc4ce5b240517862fc2860.png",
+    "url": "https://www.lidl.pl/p/ryneczek-lidla-polska-pietruszka-luzem/p11274301"
+  },
+  {
+    "store": "Lidl",
+    "category": "Wieprzowina",
+    "name": "RZEŹNIK Szynka wieprzowa, XXL",
+    "oldPrice": null,
+    "newPrice": 7.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcp8e92625ccfbc465a830e7d0352bde2a9.png",
+    "url": "https://www.lidl.pl/p/rzeznik-szynka-wieprzowa-xxl/p11305114"
   },
   {
     "store": "Lidl",
@@ -350,6 +449,17 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp576718a320644c738e6884734d77aae5.png",
     "url": "https://www.lidl.pl/p/mlekovita-ser-gouda-kuchmistrza-w-plastrach-xxl/p11405635"
+  },
+  {
+    "store": "Lidl",
+    "category": "Desery",
+    "name": "PILOS Twaróg sernikowy 6%",
+    "oldPrice": null,
+    "newPrice": 9.79,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpf1e8bd652a494aa0afa73f50f379512c.png",
+    "url": "https://www.lidl.pl/p/pilos-twarog-sernikowy-6/p11405713"
   },
   {
     "store": "Lidl",
@@ -496,39 +606,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Drób",
-    "name": "RZEŹNIK Polski kurczak – filety z piersi, XXL",
-    "oldPrice": null,
-    "newPrice": 12.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpf6f954c928f44f1ababe219597e27dfe.png",
-    "url": "https://www.lidl.pl/p/rzeznik-polski-kurczak-filety-z-piersi-xxl/p11219220"
-  },
-  {
-    "store": "Lidl",
-    "category": "Masło",
-    "name": "PILOS Pilos Masło ekstra 82%",
-    "oldPrice": null,
-    "newPrice": 1.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpf5382298b6724c2ab6ec48b6652000ef.png",
-    "url": "https://www.lidl.pl/p/pilos-pilos-maslo-ekstra-82/p11407867"
-  },
-  {
-    "store": "Lidl",
-    "category": "wyroby czekoladowe",
-    "name": "FAVORINA Chlebek marcepanowy w czekoladzie",
-    "oldPrice": null,
-    "newPrice": 9.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpff58738b6f234b55834aa13edf76773a.png",
-    "url": "https://www.lidl.pl/p/favorina-chlebek-marcepanowy-w-czekoladzie/p11001894"
-  },
-  {
-    "store": "Lidl",
     "category": "Ciastka i wypieki",
     "name": "DELUXE Ciasteczka cantuccini",
     "oldPrice": null,
@@ -537,116 +614,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp0d4897c254cb4eb89e853808605c7ed3.png",
     "url": "https://www.lidl.pl/p/deluxe-ciasteczka-cantuccini/p11002848"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Ziemniaki jadalne sałatkowe",
-    "oldPrice": 5.99,
-    "newPrice": 4.99,
-    "discountPct": 16,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp850e112b37174e0ea17d5307e7237c70.png",
-    "url": "https://www.lidl.pl/p/ziemniaki-jadalne-salatkowe/p11029603"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "RYNECZEK LIDLA Seler, luzem",
-    "oldPrice": null,
-    "newPrice": 4.79,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpd64d642020be42159995674ee43f26d6.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-seler-luzem/p11029620"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Pomidory koktajlowe kiściowe",
-    "oldPrice": 12.99,
-    "newPrice": 8.99,
-    "discountPct": 30,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp1ca3e7056bbd4d03bab447061fb18887.png",
-    "url": "https://www.lidl.pl/p/pomidory-koktajlowe-kisciowe/p11029678"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Bio Pomarańcze",
-    "oldPrice": 9.99,
-    "newPrice": 7.99,
-    "discountPct": 20,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpbf2c4d99ae604759a7536683fc257f40.png",
-    "url": "https://www.lidl.pl/p/bio-pomarancze/p11029840"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Bio Cytryny",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpeff07836b37b43d49f50350eb543b2b9.png",
-    "url": "https://www.lidl.pl/p/bio-cytryny/p11029856"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Liczi, luzem",
-    "oldPrice": null,
-    "newPrice": 1.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpb27139945ccb468b91e19278c44e7d20.png",
-    "url": "https://www.lidl.pl/p/liczi-luzem/p11029891"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Truskawki",
-    "oldPrice": 14.99,
-    "newPrice": 9.99,
-    "discountPct": 33,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp56bfe966b7544f7589bd8dd0f66c6098.png",
-    "url": "https://www.lidl.pl/p/truskawki/p11029931"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Kiwi",
-    "oldPrice": null,
-    "newPrice": 0.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp93de7d2b86dd47eebdd45f2c7cc33a9d.png",
-    "url": "https://www.lidl.pl/p/kiwi/p11030005"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Pomarańcze, XXL, luzem",
-    "oldPrice": 9.99,
-    "newPrice": 6.99,
-    "discountPct": 30,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpdad13678fe014f2c9348e13199e59e2d.png",
-    "url": "https://www.lidl.pl/p/pomarancze-xxl-luzem/p11030074"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kawa, herbata i kakao",
-    "name": "DELUXE Świąteczna herbata",
-    "oldPrice": null,
-    "newPrice": 19.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpd7704ccc57cb49c68af9eeeb3f02ccc2.png",
-    "url": "https://www.lidl.pl/p/deluxe-swiateczna-herbata/p11040217"
   },
   {
     "store": "Lidl",
@@ -661,17 +628,6 @@
   },
   {
     "store": "Lidl",
-    "category": "wyroby czekoladowe",
-    "name": "SCHOGETTEN Czekolada",
-    "oldPrice": null,
-    "newPrice": 7.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpd41d0b0532cd4265ab1f2ed634d442a4.png",
-    "url": "https://www.lidl.pl/p/schogetten-czekolada/p11068657"
-  },
-  {
-    "store": "Lidl",
     "category": "Słodkie wypieki",
     "name": "DELUXE Babka panettone z kremem",
     "oldPrice": null,
@@ -680,303 +636,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpa3456e34b4cd4eb18b105babf401ea98.png",
     "url": "https://www.lidl.pl/p/deluxe-babka-panettone-z-kremem/p11082869"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Filet ze skórą z piersi kaczki",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpe0924425ae6844fdb68a84a734fc5923.png",
-    "url": "https://www.lidl.pl/p/deluxe-filet-ze-skora-z-piersi-kaczki/p11131113"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Pomelo czerwone, luzem",
-    "oldPrice": null,
-    "newPrice": 5.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpaf9c0b3dd5024ceaa659f63be315a43a.png",
-    "url": "https://www.lidl.pl/p/pomelo-czerwone-luzem/p11150775"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Polska marchew, luzem",
-    "oldPrice": null,
-    "newPrice": 3.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpbaf12e5a33084d0a9bbd26c8e0a94c1d.png",
-    "url": "https://www.lidl.pl/p/polska-marchew-luzem/p11151140"
-  },
-  {
-    "store": "Lidl",
-    "category": "Słodkie wypieki",
-    "name": "FAVORINA Strucla z nadzieniem marcepanowym",
-    "oldPrice": null,
-    "newPrice": 14.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpf4c107e68a4341b5bd2a294b08ebfb88.png",
-    "url": "https://www.lidl.pl/p/favorina-strucla-z-nadzieniem-marcepanowym/p11151501"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ciastka i wypieki",
-    "name": "FAVORINA Pierniki w czekoladzie",
-    "oldPrice": null,
-    "newPrice": 16.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpeb80b11f2f4044d1b4cecdae93e0dc80.png",
-    "url": "https://www.lidl.pl/p/favorina-pierniki-w-czekoladzie/p11208581"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Awokado zielone",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpb967e1993cd249f2b9fa514cc69c1e72.png",
-    "url": "https://www.lidl.pl/p/awokado-zielone/p11214527"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kawa, herbata i kakao",
-    "name": "DELUXE Herbata kwitnąca",
-    "oldPrice": null,
-    "newPrice": 32.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp7cc98bd133b2465194c5793dbf978015.png",
-    "url": "https://www.lidl.pl/p/deluxe-herbata-kwitnaca/p11254449"
-  },
-  {
-    "store": "Lidl",
-    "category": "Wieprzowina",
-    "name": "RZEŹNIK Szynka wieprzowa, XXL",
-    "oldPrice": null,
-    "newPrice": 7.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp8e92625ccfbc465a830e7d0352bde2a9.png",
-    "url": "https://www.lidl.pl/p/rzeznik-szynka-wieprzowa-xxl/p11305114"
-  },
-  {
-    "store": "Lidl",
-    "category": "Desery",
-    "name": "PILOS Twaróg sernikowy 6%",
-    "oldPrice": null,
-    "newPrice": 9.79,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpf1e8bd652a494aa0afa73f50f379512c.png",
-    "url": "https://www.lidl.pl/p/pilos-twarog-sernikowy-6/p11405713"
-  },
-  {
-    "store": "Lidl",
-    "category": "Drób",
-    "name": "RZEŹNIK Kaczka – tuszka",
-    "oldPrice": 16.99,
-    "newPrice": 7.99,
-    "discountPct": 52,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp3143ad68e72048fcb52d047e90a4abb0.png",
-    "url": "https://www.lidl.pl/p/rzeznik-kaczka-tuszka/p11407883"
-  },
-  {
-    "store": "Lidl",
-    "category": "Sosy i przyprawy",
-    "name": "KANIA Majonez klasyczny z żółtkami jaj od kur z wolnego wybiegu",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpa72b8b18ded5428f9d213e62f0f54762.png",
-    "url": "https://www.lidl.pl/p/kania-majonez-klasyczny-z-zoltkami-jaj-od-kur-z-wolnego-wybiegu/p11408148"
-  },
-  {
-    "store": "Lidl",
-    "category": "Desery",
-    "name": "DELUXE Twaróg sernikowy 24%",
-    "oldPrice": 18.99,
-    "newPrice": 14.99,
-    "discountPct": 21,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpcad34bba193a44e8b8d378ba6f321957.png",
-    "url": "https://www.lidl.pl/p/deluxe-twarog-sernikowy-24/p11408476"
-  },
-  {
-    "store": "Lidl",
-    "category": "Wieprzowina",
-    "name": "RZEŹNIK Karkówka wieprzowa bez kości",
-    "oldPrice": null,
-    "newPrice": 11.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp366e4fd4d3004c78ad7bdfcc16398f73.png",
-    "url": "https://www.lidl.pl/p/rzeznik-karkowka-wieprzowa-bez-kosci/p11412197"
-  },
-  {
-    "store": "Lidl",
-    "category": "Chłodzone dania gotowe",
-    "name": "DELUXE Bigos z mięsem, grzybami i suszonymi śliwkami",
-    "oldPrice": null,
-    "newPrice": 20.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp25e2cbf09a984cbf996d2f7d7d02d95e.png",
-    "url": "https://www.lidl.pl/p/deluxe-bigos-z-miesem-grzybami-i-suszonymi-sliwkami/p11415323"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "PIKOK PURE Parówki z szynki, XXL",
-    "oldPrice": 13.59,
-    "newPrice": 6.79,
-    "discountPct": 50,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpd7b760b66a634ca0943346e092c55c5e.png",
-    "url": "https://www.lidl.pl/p/pikok-pure-parowki-z-szynki-xxl/p11418604"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "KABANOS Boczek góralski",
-    "oldPrice": 2.89,
-    "newPrice": 1.49,
-    "discountPct": 48,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp1c0966d67ec6478b9814da35b48b5369.png",
-    "url": "https://www.lidl.pl/p/kabanos-boczek-goralski/p11419085"
-  },
-  {
-    "store": "Lidl",
-    "category": "wyroby czekoladowe",
-    "name": "Toffifee",
-    "oldPrice": null,
-    "newPrice": 9.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp2a7138c9d778466a90602e803a57bf3d.png",
-    "url": "https://www.lidl.pl/p/toffifee/p11425556"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Ligawka wieprzowa",
-    "oldPrice": null,
-    "newPrice": 3.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpfdcd4759a9b246fa80b72de44e102f48.png",
-    "url": "https://www.lidl.pl/p/deluxe-ligawka-wieprzowa/p11432889"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ser",
-    "name": "OSM KOSÓW Ser dojrzewający edamer w plastrach",
-    "oldPrice": 33.99,
-    "newPrice": 19.99,
-    "discountPct": 41,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpe2238143626342bbbefe5b83d9815e65.png",
-    "url": "https://www.lidl.pl/p/osm-kosow-ser-dojrzewajacy-edamer-w-plastrach/p11434367"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ryby i owoce morza",
-    "name": "Łosoś atlantycki, filet ze skórą, XXL",
-    "oldPrice": 6.99,
-    "newPrice": 4.99,
-    "discountPct": 28,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp66b31d8ae4a148afaf06a4a89a4eeb8b.png",
-    "url": "https://www.lidl.pl/p/losos-atlantycki-filet-ze-skora-xxl/p11434402"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "RYNECZEK LIDLA Polska sałata batawska z korzeniem",
-    "oldPrice": 5.99,
-    "newPrice": 4.79,
-    "discountPct": 20,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpb1947a6fca5148fcb42c77b307658a1f.png",
-    "url": "https://www.lidl.pl/p/ryneczek-lidla-polska-salata-batawska-z-korzeniem/p11492478"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ciastka i wypieki",
-    "name": "DELUXE Ciasteczka migdałowe z gorzką czekoladą",
-    "oldPrice": null,
-    "newPrice": 9.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpf7218a4c1c784e869f548afa4813cacf.png",
-    "url": "https://www.lidl.pl/p/deluxe-ciasteczka-migdalowe-z-gorzka-czekolada/p11503947"
-  },
-  {
-    "store": "Lidl",
-    "category": "Woda",
-    "name": "NAŁĘCZOWIANKA Woda mineralna niegazowana",
-    "oldPrice": null,
-    "newPrice": 11.34,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp8a7c0f9d35bb4adfae3311ef306cbfab.png",
-    "url": "https://www.lidl.pl/p/naleczowianka-woda-mineralna-niegazowana/p12215673"
-  },
-  {
-    "store": "Lidl",
-    "category": "Woda",
-    "name": "MUSZYNIANKA Woda mineralna magnezowo-wapniowa",
-    "oldPrice": null,
-    "newPrice": 13.14,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpc62306bf36324fec8fede1fe74e860a6.png",
-    "url": "https://www.lidl.pl/p/muszynianka-woda-mineralna-magnezowo-wapniowa/p12215704"
-  },
-  {
-    "store": "Lidl",
-    "category": "Napoje bezalkoholowe",
-    "name": "Coca-Cola, Coca-Cola Zero, Fanta lub Sprite",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpa6a092c88b414d6fa4459ab319f7f049.png",
-    "url": "https://www.lidl.pl/p/coca-cola-coca-cola-zero-fanta-lub-sprite/p12228853"
-  },
-  {
-    "store": "Lidl",
-    "category": "Napoje bezalkoholowe",
-    "name": "Coca-Cola, Coca-Cola Zero, Fanta Orange lub Sprite",
-    "oldPrice": null,
-    "newPrice": 11.98,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp2d3c2dde024c49f6a755dee14b19320e.png",
-    "url": "https://www.lidl.pl/p/coca-cola-coca-cola-zero-fanta-orange-lub-sprite/p12232429"
-  },
-  {
-    "store": "Lidl",
-    "category": "Mleko i śmietana",
-    "name": "Mleko Uchate UHT 3,2%",
-    "oldPrice": null,
-    "newPrice": 1.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp84b1f58d0e76435ea0f9c6fc15ecd435.png",
-    "url": "https://www.lidl.pl/p/mleko-uchate-uht-3-2/p11409627"
   },
   {
     "store": "Lidl",
@@ -1124,13 +783,13 @@
   {
     "store": "Lidl",
     "category": "Suszone owoce i orzechy",
-    "name": "Deluxe Migdały prażone",
+    "name": "DELUXE Migdały prażone smakowe",
     "oldPrice": null,
     "newPrice": 12.99,
     "discountPct": null,
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp1e2d0ddb39bb43d1a2720e1aa57d0338.png",
-    "url": "https://www.lidl.pl/p/deluxe-migdaly-prazone/p11040339"
+    "url": "https://www.lidl.pl/p/deluxe-migdaly-prazone-smakowe/p11040339"
   },
   {
     "store": "Lidl",
