@@ -2,16 +2,6 @@
   {
     "store": "Kaufland",
     "category": "Hity tygodnia",
-    "name": "Pomarańcze (luzem)",
-    "oldPrice": 6.99,
-    "newPrice": 2.99,
-    "discountPct": 57,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700035_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Hity tygodnia",
     "name": "Morliny (Kiełbasa śląska)",
     "oldPrice": 2.69,
     "newPrice": 1.29,
@@ -197,6 +187,16 @@
     "newPrice": 3.99,
     "discountPct": 33,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20931944",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
+    "name": "Ahmad Tea (Herbata liściasta)",
+    "oldPrice": 14.99,
+    "newPrice": 9.99,
+    "discountPct": 33,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00105930_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -802,81 +802,11 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Pomarańcze (luzem)",
-    "oldPrice": 6.99,
-    "newPrice": 2.99,
-    "discountPct": 57,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09700035_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Polska marchew (luzem)",
     "oldPrice": 3.99,
     "newPrice": 1.99,
     "discountPct": 50,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/09700082a-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Gwiazda betlejemska (z brokatem, śr. don. 10,5 cm)",
-    "oldPrice": null,
-    "newPrice": 11.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/09902614_P-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Cyprys świąteczny (śr. don. 9 cm)",
-    "oldPrice": null,
-    "newPrice": 11.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20358595",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Gwiazda betlejemska (śr. don. 17 cm)",
-    "oldPrice": null,
-    "newPrice": 24.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20788994",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Gwiazda betlejemska (wielopędowa)",
-    "oldPrice": null,
-    "newPrice": 21.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20269850_P-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Gwiazda betlejemska (śr. don. 10,5cm)",
-    "oldPrice": null,
-    "newPrice": 11.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4011261056602_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Grudnik (śr. don. 9 cm)",
-    "oldPrice": null,
-    "newPrice": 8.99,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_09903580_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -1517,16 +1447,6 @@
     "newPrice": 5.99,
     "discountPct": 25,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20991291_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Wysoka Grzęda (Jaja BIO)",
-    "oldPrice": null,
-    "newPrice": 19.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20783894_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11042,41 +10962,11 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Kabanos (Szynka tradycyjna od Kojsa)",
-    "oldPrice": 5.79,
-    "newPrice": 3.29,
-    "discountPct": 43,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2840860000000_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Sokołów (Pasztet z boczkiem)",
-    "oldPrice": 2.69,
-    "newPrice": 1.99,
-    "discountPct": 26,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20878906",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Kabanos (Kiełbasa dymem kopcona)",
     "oldPrice": 4.19,
     "newPrice": 2.99,
     "discountPct": 28,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/2820040000000_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Gzella (Kiełbasa polska ekstra)",
-    "oldPrice": 3.99,
-    "newPrice": 2.99,
-    "discountPct": 25,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2810650000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11172,16 +11062,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Sokołów (Szynka lub Bekon\npieczone, w plastrach)",
-    "oldPrice": null,
-    "newPrice": 9.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20923501",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Tarczyński (Krakowska sucha z szynki)",
     "oldPrice": 29.99,
     "newPrice": 19.99,
@@ -11207,16 +11087,6 @@
     "newPrice": 7.49,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20266522",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Nowy Wiśnicz (Pierogi)",
-    "oldPrice": null,
-    "newPrice": 7.49,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20266566_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11272,26 +11142,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "OSM Pszczyna (Twaróg półtłusty)",
-    "oldPrice": null,
-    "newPrice": 1.59,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20897853",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Karczma Bukówka (Pierogi z kapustą i grzybami)",
-    "oldPrice": 2.39,
-    "newPrice": 1.79,
-    "discountPct": 25,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00113545_P-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Delverde (Makaron Lingue)",
     "oldPrice": null,
     "newPrice": 5.99,
@@ -11317,26 +11167,6 @@
     "newPrice": 5.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/21013063_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Taurus (Bigos)",
-    "oldPrice": 1.99,
-    "newPrice": 1.49,
-    "discountPct": 25,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20840319",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "SmakMak (Uszka z kapustą i grzybami)",
-    "oldPrice": 2.29,
-    "newPrice": 1.79,
-    "discountPct": 21,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20889464",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11462,31 +11292,11 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Jesiotr dzwonko",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20896076",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Ryby z Mazur (Sum filet wędzony)",
     "oldPrice": null,
     "newPrice": 6.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20097298_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Pstrąg łososiowy",
-    "oldPrice": null,
-    "newPrice": 5.49,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20168663_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11742,16 +11552,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Mandarynki (w jutowym worku)",
-    "oldPrice": 17.99,
-    "newPrice": 13.99,
-    "discountPct": 22,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20098419_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Physalis",
     "oldPrice": 9.99,
     "newPrice": 8.99,
@@ -11882,41 +11682,11 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Szaszłyki ze śliwką (z wędzonego łososia)",
-    "oldPrice": null,
-    "newPrice": 7.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20825056_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Nescafe (Kawa rozpuszczalna)",
     "oldPrice": null,
     "newPrice": 34.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20111585",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Gold Edition (Zestaw makaroników)",
-    "oldPrice": null,
-    "newPrice": 13.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5407005644652_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Dan Cake (Rolada świąteczna)",
-    "oldPrice": null,
-    "newPrice": 12.99,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21000914_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -11967,16 +11737,6 @@
     "newPrice": 8.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20897049_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "ArcticFish (Polędwica z łososia)",
-    "oldPrice": null,
-    "newPrice": 16.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5902627492471_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12342,16 +12102,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Taurus (Kapusta z grzybami)",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21000804_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Taurus (Krokiety)",
     "oldPrice": null,
     "newPrice": 10.99,
@@ -12417,16 +12167,6 @@
     "newPrice": 19.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4101540476075_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Gran-Pik (Piernik brzozowski)",
-    "oldPrice": 7.99,
-    "newPrice": 6.99,
-    "discountPct": 12,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5900823013209_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12537,16 +12277,6 @@
     "newPrice": 4.99,
     "discountPct": 16,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20974090",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Filety śledziowe",
-    "oldPrice": null,
-    "newPrice": 2.69,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21003059_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -12942,16 +12672,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Sałata lodowa",
-    "oldPrice": 5.99,
-    "newPrice": 3.99,
-    "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/8427992002232_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Rzodkiewka",
     "oldPrice": 3.99,
     "newPrice": 2.99,
@@ -12977,6 +12697,36 @@
     "newPrice": 69.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20992740",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "STOISKO MIĘSNE (Filet z piersi kurczaka)",
+    "oldPrice": 24.8,
+    "newPrice": 14.99,
+    "discountPct": 39,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/00300025A_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "K-STOISKO MIĘSNE (Filet z piersi kurczaka)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_00144839_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "K-STOISKO MIĘSNE XXL (Filet z piersi kurczaka)",
+    "oldPrice": null,
+    "newPrice": 14.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/2815390000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
