@@ -23,9 +23,9 @@
     "store": "Kaufland",
     "category": "Hity tygodnia",
     "name": "Cukiernia P.Chojecki (Faworki)",
-    "oldPrice": 9.99,
+    "oldPrice": null,
     "newPrice": 8.99,
-    "discountPct": 10,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20789800-Faworki-200g",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -87,6 +87,16 @@
     "newPrice": 11.99,
     "discountPct": 40,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00089609_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
+    "name": "Filet z piersi (polskiego kurczaka)",
+    "oldPrice": 24.7,
+    "newPrice": 14.99,
+    "discountPct": 39,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/2823030000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -191,12 +201,242 @@
   },
   {
     "store": "Kaufland",
-    "category": "Hity tygodnia",
-    "name": "K-Gold Edition (Szynka włoska dojrzewająca)",
-    "oldPrice": 11.99,
-    "newPrice": 7.99,
-    "discountPct": 33,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20920971",
+    "category": "Inne",
+    "name": "Gerlach (Zestaw garnków)",
+    "oldPrice": null,
+    "newPrice": 349.0,
+    "discountPct": null,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21014064_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Rozdrabniacz (wym. 19 x 19 x 26,5 cm)",
+    "oldPrice": null,
+    "newPrice": 99.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20718253",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Switch on (Frytkownica beztłuszczowa)",
+    "oldPrice": null,
+    "newPrice": 189.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627508554_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Calvin Klein (Portfel damski)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367679797_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Tommy Hilfiger (Portfel damski)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20955093-P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 66 l)",
+    "oldPrice": null,
+    "newPrice": 169.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195625_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 66 l)",
+    "oldPrice": null,
+    "newPrice": 169.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195595_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 32 l)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195632_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 32 l)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195588_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 100 l)",
+    "oldPrice": null,
+    "newPrice": 199.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195618_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 100 l)",
+    "oldPrice": null,
+    "newPrice": 199.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195601_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "ULTIMATE SPEED (Powerbank z kompresorem\n4-funkcyjny powerbank)",
+    "oldPrice": null,
+    "newPrice": 199.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628142559_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "PARKSIDE PERFORMANCE (Akumulatorowa szlifierka\nprecyzyjna 12V)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628119360_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Vileda (Mop płaski Ultramax\n+ miotełka)",
+    "oldPrice": null,
+    "newPrice": 89.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367703607_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Mop płaski",
+    "oldPrice": null,
+    "newPrice": 119.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/9007741026673_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Odkurzacz akumulatorowy",
+    "oldPrice": null,
+    "newPrice": 449.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4006160044898_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Narzuta\nwym. 200 x 220 cm)",
+    "oldPrice": null,
+    "newPrice": 49.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628121585_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Narzuta\nwym. 200 x 220 cm)",
+    "oldPrice": null,
+    "newPrice": 49.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628121578_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 140 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140449_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym.140 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140524_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym.140 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140487_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140357_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140395_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140371_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -323,9 +563,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Filet z piersi (polskiego kurczaka)",
-    "oldPrice": null,
+    "oldPrice": 24.7,
     "newPrice": 14.99,
-    "discountPct": null,
+    "discountPct": 39,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/2823030000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1673,9 +1913,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Cukiernia P.Chojecki (Faworki)",
-    "oldPrice": 9.99,
+    "oldPrice": null,
     "newPrice": 8.99,
-    "discountPct": 10,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20789800-Faworki-200g",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1683,9 +1923,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Michaś (Ciasto Biała trufla)",
-    "oldPrice": null,
+    "oldPrice": 3.99,
     "newPrice": 3.19,
-    "discountPct": null,
+    "discountPct": 20,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20929685",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1703,9 +1943,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Cukiernia P. Chojecki (Babeczki kajmakowe)",
-    "oldPrice": null,
+    "oldPrice": 12.99,
     "newPrice": 9.99,
-    "discountPct": null,
+    "discountPct": 23,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20168740_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2137,6 +2377,16 @@
     "newPrice": 3.99,
     "discountPct": 11,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367238666_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "SodaStream (Syrop Pepsi Max)",
+    "oldPrice": null,
+    "newPrice": 17.99,
+    "discountPct": null,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20433472_P.jpg",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2762,6 +3012,16 @@
   {
     "store": "Kaufland",
     "category": "Inne",
+    "name": "Swiffer (Chusteczki mokre)",
+    "oldPrice": 14.99,
+    "newPrice": 12.99,
+    "discountPct": 13,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20095193_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
     "name": "Clatronic (Mikser  HM 6054 CB)",
     "oldPrice": null,
     "newPrice": 79.99,
@@ -2777,16 +3037,6 @@
     "newPrice": 14.99,
     "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20999636_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Crelando (Długopisy żelowe)",
-    "oldPrice": null,
-    "newPrice": 12.73,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627851445_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3672,16 +3922,6 @@
   {
     "store": "Kaufland",
     "category": "Inne",
-    "name": "Pojemnik na ciasto (piętrowy)",
-    "oldPrice": null,
-    "newPrice": 24.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20102657_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
     "name": "Esmara Men (Piżama)",
     "oldPrice": null,
     "newPrice": 29.99,
@@ -3857,1936 +4097,6 @@
     "newPrice": 39.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4047445649971_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniana piekarnia 2 w 1\n33 el.)",
-    "oldPrice": null,
-    "newPrice": 59.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987250_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany zestaw kolejowy\nXL Europa)",
-    "oldPrice": null,
-    "newPrice": 96.74,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627979781_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw kolejowy XL\ndrewniany World Wide)",
-    "oldPrice": null,
-    "newPrice": 96.74,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627979798_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany grill stołowy 2w1\n32 el.)",
-    "oldPrice": null,
-    "newPrice": 39.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987243_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Wóz strażacki",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20971402_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Konsola mini",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20972487_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw z naleśnikiem)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987069_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw kuchenny)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987083_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Ekspres do kawy)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987045_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Pluszak 100 cm\nŻółw)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628180131_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Pluszak 100 cm\nRekin)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628180148_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Pluszak 50 cm\nPanda)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628142702_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Pluszak 50 cm\nŻyrafa)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628142672_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Pluszowa sowa\n30 cm)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628146106_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Pluszowy jednorożec\n30 cm)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628146137_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Minecraft (Łamigłówka)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20985883",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Ravensburger (Minecraft Explorers)",
-    "oldPrice": null,
-    "newPrice": 29.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20985892",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Carotina baby (Grzechotka)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20886766_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-E-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-A-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-C-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-B-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw do zabawy\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D524984_S-D-Spielzeug-Kuechenzubehoer-v01__23IW00_FS_EU-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Domek (z akcesoriami)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20967711_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Parking miejski (z resorakami\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20967709C_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lalka Bobas (Ola lub Adaś)",
-    "oldPrice": null,
-    "newPrice": 59.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20967707",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Pop Demon Hunters (Light Stick\nRóżdżka)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20936809B_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw do herbaty)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987052_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Toster)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987076_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "K-Pop Demon Hunters (Monopoly Deal\nGra karciana)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975367_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Tor kulkowy)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628193421_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Tor wyścigowy)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179869_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Tor wyścigowy)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179876_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Tor wyścigowy)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179852_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (LupiBlox\nSamochód holowniczy 436 el.)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179784_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (LupiBlox\nHelikopter 396 el.)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179777_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (LupiBlox\nCiężarówka policyjna 489 el.)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179753_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Klocki magnetyczne\nMiasto 50 el.)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179449_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Klocki magnetyczne\nBudynki 30 el.)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179432_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Klocki magnetyczne\nŚwiat lodu 30 el.)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179425_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (LupiBlox\nWóz strażacki 306 el.)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179760_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Samochodziki RC)",
-    "oldPrice": null,
-    "newPrice": 59.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179883_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Maskotka świąteczna (różne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 7.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20983377A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Fisher-Price (Pianinko Szczeniaczka)",
-    "oldPrice": null,
-    "newPrice": 74.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20966132",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Tomy John Deere (Ładowarka Buddy)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20972759_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Klocki magnetyczne\nTor kulkowy)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628179456_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Urządzenia kuchenne\nMikser i robot kuchenny)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165824_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Urządzenia kuchenne\nEkspres do kawy i toster)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165817_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zabawkowy warsztat Parkside\n77 elementy)",
-    "oldPrice": null,
-    "newPrice": 111.74,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628166029_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Kuchnia do zabawy 35 el.\n56 x 100 x 35 cm)",
-    "oldPrice": null,
-    "newPrice": 111.74,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628166012_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw kawiarniany)",
-    "oldPrice": null,
-    "newPrice": 29.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628180698_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Kasa fiskalna\ndo zabawy)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628180681_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Deska do krojenia\nZ owocami)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165893_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Akcesoria kuchenne\nPatelnia i garnek)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165916_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Deska do krojenia\nZ warzywami)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165909_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Zamek Księżniczki (Dream Castle)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20981384_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Barbie (Lalka Klara)",
-    "oldPrice": null,
-    "newPrice": 74.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20967410",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Fisher-Price (Aparat Malucha)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20985135_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Puzzle 3D",
-    "oldPrice": null,
-    "newPrice": 67.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20959130",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Puzzle 3D",
-    "oldPrice": null,
-    "newPrice": 67.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20959132",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Gravi Trax Jr Ocean (Zestaw startowy do gry)",
-    "oldPrice": null,
-    "newPrice": 111.74,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20986012",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "LITTLE CHEF (TOYSINN)",
-    "oldPrice": null,
-    "newPrice": 18.73,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20990961",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Zestaw do tworzenia obrazów (z drewna)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20991550",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Triominos Classic (Gra logiczna)",
-    "oldPrice": null,
-    "newPrice": 52.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20997791",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lalka z akcesoriami",
-    "oldPrice": null,
-    "newPrice": 74.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20886533_20_281_29",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Kapibara świąteczna (Maskotka\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20969427C_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniane pojazdy rolnicze\n6 szt.)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986727_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Zuru (Pets Alive\nKapibara z dziećmi)",
-    "oldPrice": null,
-    "newPrice": 96.74,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4894680057265_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Głowa lalki (do stylizacji)",
-    "oldPrice": null,
-    "newPrice": 29.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/8721345305064_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Magic Moments (Figurka Śnieżni Przyjaciele\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20853204",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Paly-Doh (Blender do smoothies)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20689910_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Furby (K-Pop Demon Hunters\nTygrys Derpy)",
-    "oldPrice": null,
-    "newPrice": 52.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5010996443168_PL_P-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Furby (K-Pop Demon Hunters\nDemon Saja Boys)",
-    "oldPrice": null,
-    "newPrice": 52.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/5010996443182_PL_P-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Play-Doh (Pączkarnia)",
-    "oldPrice": null,
-    "newPrice": 67.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20961054",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Play-Doh (Małe przysmaki z cukierni)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975181",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "NERF Elite Rebel Ops (Wyrzutnia)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975183",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20975808_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975809B_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975811E_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975812_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle)",
-    "oldPrice": null,
-    "newPrice": 4.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975825E_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20975826_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle 1000 el. Houses mix\nBN 2026)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975835A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle Wild Animal)",
-    "oldPrice": null,
-    "newPrice": 17.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975836D_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle Botanic Fruits mix\n1000 el.)",
-    "oldPrice": null,
-    "newPrice": 17.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975837A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975838C_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle box)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20975949L_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Welly (Samochód PRL)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988336A_P-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Gra drewniana\n10 w 1)",
-    "oldPrice": null,
-    "newPrice": 67.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628118400_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Fuggler Baddies (Pluszak\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 39.98,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20984912_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Klocki (Magnetyczne)",
-    "oldPrice": null,
-    "newPrice": 29.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20986995_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Science4You (Fabryka kul do kąpieli)",
-    "oldPrice": null,
-    "newPrice": 59.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20990671",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "MINI SHOP (TOYSINN)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20990775",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Koszulka DIY",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20990852",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Obraz do wyklejania",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20827088",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Sequence Classic (Gra rodzinna)",
-    "oldPrice": null,
-    "newPrice": 74.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20997497",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lokomotywa (edukacyjna e-edu)",
-    "oldPrice": null,
-    "newPrice": 17.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20890166_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Zestaw do tworzenia (biżiterii Natalia)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20890165_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Formuła 1 (Skala 1:64\nzestaw)",
-    "oldPrice": null,
-    "newPrice": 29.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20899378_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Stacja przeładunkowa\n26 elementów)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628103222_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Dźwig załadunkowy\n17 elementów)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628103215_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Dworzec kolejowy\n23 elementy)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628103208_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Lokomotywa elektryczna\nstrażacka z przyczepą)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986987_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Lokomotywa elektryczna\nz dwoma wagonikami)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986970_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Lokomotywa elektr.\nw stylu spalinowym z wagonem)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986963_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Parowozownia\n24 elementy)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628103192_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Lokomotywa elektryczna\nświeci w ciemności + wagonik)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986956_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Carotina Baby (20 gier edukacyjnych)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20972828_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lisciani (Akademia Mangi\nStudio artystyczne)",
-    "oldPrice": null,
-    "newPrice": 59.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20972827_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Carotina Baby (Ministolik edukacyjny)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20972826_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Geomag Magicube (Bloki do układania)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20972819_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Blister (zawiera 250 koralików)",
-    "oldPrice": null,
-    "newPrice": 18.73,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20972816_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "HAMA (Blister)",
-    "oldPrice": null,
-    "newPrice": 7.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20972815C_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw drewnianych miniatur)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987540_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw drewnianych miniatur)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D521543_S-E-Holz-Miniaturmoebel-Set-v01__23IW00_FS_EU-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw drewnianych miniatur)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987533_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw drewnianych miniatur)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987526_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany robot kuchenny)",
-    "oldPrice": null,
-    "newPrice": 39.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987175_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany garnek\nze składnikami)",
-    "oldPrice": null,
-    "newPrice": 39.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987182_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw drewnianych miniatur)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987557_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany ekspres do kawy)",
-    "oldPrice": null,
-    "newPrice": 39.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987168_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany airfryer\n+ jedzenie)",
-    "oldPrice": null,
-    "newPrice": 39.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987199_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniane pojazdy miejskie\n6 szt.)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986734_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany zestaw piknik XL\n25 el.)",
-    "oldPrice": null,
-    "newPrice": 17.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986529_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany zestaw śniadaniowy\n17 el.)",
-    "oldPrice": null,
-    "newPrice": 17.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986543_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniane pojazdy ratownicze\n6 szt.)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986703_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniane pojazdy budowlane\n6 szt.)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986710_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany zestaw\nPociąg Montessori)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987007_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lisciani (Gry planszowe)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20867194",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniany zestaw\nKolejka podwodna)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987014_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lisciani (Szkoła rysowania)",
-    "oldPrice": null,
-    "newPrice": 89.24,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20882060",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Maskotka",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20982320_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Fisher Price (Książeczka z wierszykami)",
-    "oldPrice": null,
-    "newPrice": 74.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20984379_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl (Gra Skoczki)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20984383_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Barbie (Bąbelkowa syrenka)",
-    "oldPrice": null,
-    "newPrice": 74.98,
-    "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20908890_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Rainbocorns Puppycorn (Niespodziadka z pluszakiem\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 67.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4894680029828_PL_P-1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Geomag Magicube (Bloki do układania)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20973155_282_29_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Carotina (Tablica LED)",
-    "oldPrice": null,
-    "newPrice": 81.74,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20973156_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl Connect Squad (Puzzle)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20957832",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Dinozaury XL)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165947_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Dinozaury XL)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165954_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Dinozaury XL)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165961_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Dinozaury XL)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628165978_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw akcesoriów\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D522689_S-B-Kunststoff-Rollenspielkoffer-v01__23IW00_FS_EU-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw akcesoriów\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628177148_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw akcesoriów\nróżne rodzaje)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D522689_S-C-Kunststoff-Rollenspielkoffer-v01__23IW00_FS_EU-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniane jedzenie do zabawy)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987120_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Drewniane jedzenie do zabawy)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987144_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw Fast Food)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987137_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Domek dla lalek)",
-    "oldPrice": null,
-    "newPrice": 74.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987502_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Tablica stojąca)",
-    "oldPrice": null,
-    "newPrice": 52.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627984471_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Brick Trick (Układanka 3D)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20980361",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Science4You (Fabryka sztuczek)",
-    "oldPrice": null,
-    "newPrice": 52.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20980376",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Autobus miejski 1:16",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20843001_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Pieczenie ciasta\ndrewniany zestaw)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986482_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Zestaw lody\ndrewniany)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986499_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Pieczenie pizzy\ndrewniany zestaw)",
-    "oldPrice": null,
-    "newPrice": 12.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627986505_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl (Gra planszowa Kury)",
-    "oldPrice": null,
-    "newPrice": 52.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20980728",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl (Gra Yappa)",
-    "oldPrice": null,
-    "newPrice": 67.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20980731",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl (Gra Klucz do opowieści)",
-    "oldPrice": null,
-    "newPrice": 59.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20980740",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl (Gra Bet the Music)",
-    "oldPrice": null,
-    "newPrice": 67.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20980742",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl (Puzzle Premium + Kids)",
-    "oldPrice": null,
-    "newPrice": 18.73,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20980745",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl (Puzzle Premium + Kids)",
-    "oldPrice": null,
-    "newPrice": 22.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20980748e",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Wózek z lodami)",
-    "oldPrice": null,
-    "newPrice": 39.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D521531_S-A-Holz-Eiswagen-Suessigkeitenladen-2-fach-sevs-v01__23XX1A_FS_GL-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Lupilu (Sklep ze słodyczami)",
-    "oldPrice": null,
-    "newPrice": 39.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_3D521531_S-B-Holz-Eiswagen-Suessigkeitenladen-2-fach-sevs-v01__23XX1A_FS_GL-KL_NFVP",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Gravitrax (Zestaw startowy\nSpiderman)",
-    "oldPrice": null,
-    "newPrice": 141.74,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20987574",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Rexus (Naklejki świąteczne)",
-    "oldPrice": null,
-    "newPrice": 2.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988767",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Rexus (Zestaw artystyczny)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988768",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Rexus (List do Św. Mikołaja)",
-    "oldPrice": null,
-    "newPrice": 3.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20988770",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Kalambury jak z obrazka (Gra towarzyska)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21001095",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Ekipa Budowlana (Gra planszowa)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/21001097",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Toi-Toys (Ciężarówka)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20849193",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Interdruk (Puzzle mix nature)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20887344-_1",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Puzzle tuba",
-    "oldPrice": null,
-    "newPrice": 17.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20887347_2",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Przytulanka (Huggy Paws)",
-    "oldPrice": null,
-    "newPrice": 29.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20887394_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "BRUSHME (Malowanie po numerach\nwym. 40 x 50 cm)",
-    "oldPrice": null,
-    "newPrice": 22.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20680800_4",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Monster High (Ukryte sekrety\nlalka)",
-    "oldPrice": null,
-    "newPrice": 67.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20810348_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Zestaw do stylizacji (paznokci\ndla dzieci)",
-    "oldPrice": null,
-    "newPrice": 14.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20967617E_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Kolejka (Bożonarodzeniowa\nz lokomotywą parową)",
-    "oldPrice": null,
-    "newPrice": 89.24,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20967616A",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "4 Pixels (Klocki)",
-    "oldPrice": null,
-    "newPrice": 52.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20967706B_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Zwierzątko interaktywne (fryzjer lub lekarz)",
-    "oldPrice": null,
-    "newPrice": 67.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20967612",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Tor wielopoziomowy (z mostem\n193 elementy)",
-    "oldPrice": null,
-    "newPrice": 64.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20967611_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "City Truck (Auta)",
-    "oldPrice": null,
-    "newPrice": 52.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20968796",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Middle Truck (Auta)",
-    "oldPrice": null,
-    "newPrice": 52.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20968797",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Kookyloos (Fairytale)",
-    "oldPrice": null,
-    "newPrice": 34.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20977898F_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Malowanie (po numerach)",
-    "oldPrice": null,
-    "newPrice": 37.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20990383_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Hot Wheels (Color Shifters)",
-    "oldPrice": null,
-    "newPrice": 22.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE01426100-P-3",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl (Gra Spy Guy)",
-    "oldPrice": null,
-    "newPrice": 29.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20665436_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Carotina 10 Gier (Gra edukacyjna\nsztuka)",
-    "oldPrice": null,
-    "newPrice": 19.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20664826A_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Carotina 1000 pytań (Gra edukacyjna\nsztuka)",
-    "oldPrice": null,
-    "newPrice": 24.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20664827_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Dickie Toys (Samochód ciężarowy)",
-    "oldPrice": null,
-    "newPrice": 22.48,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20489056",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Carotina (Zestaw 50 gier)",
-    "oldPrice": null,
-    "newPrice": 44.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20772768_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Trefl (Puzzle)",
-    "oldPrice": null,
-    "newPrice": 9.98,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20096256_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -7012,6 +5322,246 @@
   {
     "store": "Kaufland",
     "category": "Inne",
+    "name": "Gerlach (Zestaw garnków)",
+    "oldPrice": null,
+    "newPrice": 349.0,
+    "discountPct": null,
+    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21014064_P.jpg",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Rozdrabniacz (wym. 19 x 19 x 26,5 cm)",
+    "oldPrice": null,
+    "newPrice": 99.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20718253",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Switch on (Frytkownica beztłuszczowa)",
+    "oldPrice": null,
+    "newPrice": 189.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627508554_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Calvin Klein (Portfel damski)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367679797_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Tommy Hilfiger (Portfel damski)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/DE20955093-P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 66 l)",
+    "oldPrice": null,
+    "newPrice": 169.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195625_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 66 l)",
+    "oldPrice": null,
+    "newPrice": 169.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195595_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 32 l)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195632_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 32 l)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195588_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 100 l)",
+    "oldPrice": null,
+    "newPrice": 199.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195618_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "CAT (Walizka, poj. 100 l)",
+    "oldPrice": null,
+    "newPrice": 199.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5711013195601_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "ULTIMATE SPEED (Powerbank z kompresorem\n4-funkcyjny powerbank)",
+    "oldPrice": null,
+    "newPrice": 199.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628142559_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "PARKSIDE PERFORMANCE (Akumulatorowa szlifierka\nprecyzyjna 12V)",
+    "oldPrice": null,
+    "newPrice": 149.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628119360_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Vileda (Mop płaski Ultramax\n+ miotełka)",
+    "oldPrice": null,
+    "newPrice": 89.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367703607_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Mop płaski",
+    "oldPrice": null,
+    "newPrice": 119.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/9007741026673_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Odkurzacz akumulatorowy",
+    "oldPrice": null,
+    "newPrice": 449.0,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4006160044898_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Narzuta\nwym. 200 x 220 cm)",
+    "oldPrice": null,
+    "newPrice": 49.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628121585_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Narzuta\nwym. 200 x 220 cm)",
+    "oldPrice": null,
+    "newPrice": 49.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628121578_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 140 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140449_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym.140 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140524_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym.140 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 24.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140487_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140357_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140395_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140371_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
     "name": "Piggy Pop 2.2 (Gra zręcznościowa)",
     "oldPrice": 149.99,
     "newPrice": 109.0,
@@ -7097,26 +5647,6 @@
     "newPrice": 59.99,
     "discountPct": null,
     "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20780490_P.jpg",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Roshen (Cukierki Milky Splash Toffi)",
-    "oldPrice": null,
-    "newPrice": 1.89,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00076709_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Roshen (Rurki waflowe, białe/ciemne)",
-    "oldPrice": 2.89,
-    "newPrice": 1.89,
-    "discountPct": 34,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00136606_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   }
 ]
