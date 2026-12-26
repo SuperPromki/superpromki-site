@@ -82,26 +82,6 @@
   {
     "store": "Kaufland",
     "category": "Hity tygodnia",
-    "name": "Lipton Yellow Label (Herbata czarna)",
-    "oldPrice": 19.99,
-    "newPrice": 11.99,
-    "discountPct": 40,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/00089609_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Hity tygodnia",
-    "name": "Filet z piersi (polskiego kurczaka)",
-    "oldPrice": 24.7,
-    "newPrice": 14.99,
-    "discountPct": 39,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/2823030000000_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Hity tygodnia",
     "name": "Nescafé Classic (Kawa rozpuszczalna)",
     "oldPrice": 36.99,
     "newPrice": 23.99,
@@ -201,12 +181,32 @@
   },
   {
     "store": "Kaufland",
+    "category": "Hity tygodnia",
+    "name": "K-Gold Edition (Szynka włoska dojrzewająca)",
+    "oldPrice": 11.99,
+    "newPrice": 7.99,
+    "discountPct": 33,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20920971",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Hity tygodnia",
+    "name": "Elpozo (Fuet hiszpański)",
+    "oldPrice": 14.99,
+    "newPrice": 9.99,
+    "discountPct": 33,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20612420_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
     "category": "Inne",
     "name": "Gerlach (Zestaw garnków)",
     "oldPrice": null,
     "newPrice": 349.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21014064_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21014064_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -416,6 +416,16 @@
     "oldPrice": null,
     "newPrice": 29.99,
     "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140371_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140357_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -427,16 +437,6 @@
     "newPrice": 29.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140395_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140371_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -563,9 +563,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Filet z piersi (polskiego kurczaka)",
-    "oldPrice": 24.7,
+    "oldPrice": null,
     "newPrice": 14.99,
-    "discountPct": 39,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/2823030000000_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1443,9 +1443,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Manhattan (Lody)",
-    "oldPrice": 22.99,
+    "oldPrice": null,
     "newPrice": 14.99,
-    "discountPct": 34,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/5903021301734_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -1516,7 +1516,7 @@
     "oldPrice": 5.59,
     "newPrice": 3.99,
     "discountPct": 28,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20086721_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20086721_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2243,9 +2243,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Carousel (Kawa ziarnista)",
-    "oldPrice": 64.99,
+    "oldPrice": null,
     "newPrice": 49.99,
-    "discountPct": 23,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20689587_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2323,9 +2323,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Lipton Yellow Label (Herbata czarna)",
-    "oldPrice": 19.99,
+    "oldPrice": null,
     "newPrice": 11.99,
-    "discountPct": 40,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00089609_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2386,7 +2386,7 @@
     "oldPrice": null,
     "newPrice": 17.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20433472_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20433472_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -2733,9 +2733,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Ludwik (Płyn uniwersalny)",
-    "oldPrice": 9.99,
+    "oldPrice": null,
     "newPrice": 6.99,
-    "discountPct": 30,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00062190_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2753,9 +2753,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Somat (Kapsułki do zmywarki)",
-    "oldPrice": 67.49,
+    "oldPrice": null,
     "newPrice": 49.99,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20706670",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2873,9 +2873,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Elseve (Szampon do włosów)",
-    "oldPrice": 16.99,
+    "oldPrice": null,
     "newPrice": 14.99,
-    "discountPct": 11,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00101271",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2893,9 +2893,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Syoss (Lakier lub pianka do włosów)",
-    "oldPrice": 25.99,
+    "oldPrice": null,
     "newPrice": 14.99,
-    "discountPct": 42,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/9000100590181_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2913,9 +2913,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Wellaflex (Lakier do włosów)",
-    "oldPrice": 17.49,
+    "oldPrice": null,
     "newPrice": 12.99,
-    "discountPct": 25,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/04709448",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2983,9 +2983,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Sheba (Karma dla kotów)",
-    "oldPrice": 31.99,
+    "oldPrice": null,
     "newPrice": 21.99,
-    "discountPct": 31,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/00095331",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -2993,9 +2993,9 @@
     "store": "Kaufland",
     "category": "Inne",
     "name": "Whiskas (Karma dla kotów)",
-    "oldPrice": 24.99,
+    "oldPrice": null,
     "newPrice": 14.99,
-    "discountPct": 40,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/20274774",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -3186,7 +3186,7 @@
     "oldPrice": null,
     "newPrice": 89.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20935264_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4067522093695_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3396,7 +3396,7 @@
     "oldPrice": null,
     "newPrice": 5.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20939567_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4018833931435_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3406,7 +3406,7 @@
     "oldPrice": null,
     "newPrice": 5.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20939824_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4018833603820_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3446,7 +3446,7 @@
     "oldPrice": null,
     "newPrice": 5.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20939613_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4018833603851_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3546,7 +3546,7 @@
     "oldPrice": null,
     "newPrice": 39.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20097852_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/20097852_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3766,7 +3766,7 @@
     "oldPrice": null,
     "newPrice": 9.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20970056_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_524951_S-C-FIX01-Spezialbesteck-KAT-v01_-XX1A_FS_EU-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -3816,7 +3816,7 @@
     "oldPrice": null,
     "newPrice": 499.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21014064_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21014064_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -4126,7 +4126,7 @@
     "oldPrice": null,
     "newPrice": 29.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20864507_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/3614002117573_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -4636,7 +4636,7 @@
     "oldPrice": null,
     "newPrice": 279.0,
     "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/20094386_P",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/5904680990772_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5166,7 +5166,7 @@
     "oldPrice": null,
     "newPrice": 29.99,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_20987308_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/a_522804_S-A-D-H-Pullover-oversized-Pluesch-GRS-PES-vs-v01_-XX1A_FS_EU-KL_NFVP",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5326,7 +5326,7 @@
     "oldPrice": null,
     "newPrice": 349.0,
     "discountPct": null,
-    "image": "https://media.kaufland.com/images/PPIM/KMO/PL300_21014064_P.jpg",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/21014064_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
@@ -5536,6 +5536,16 @@
     "oldPrice": null,
     "newPrice": 29.99,
     "discountPct": null,
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140371_PL_P",
+    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
+  },
+  {
+    "store": "Kaufland",
+    "category": "Inne",
+    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140357_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
@@ -5547,16 +5557,6 @@
     "newPrice": 29.99,
     "discountPct": null,
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140395_PL_P",
-    "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
-  },
-  {
-    "store": "Kaufland",
-    "category": "Inne",
-    "name": "Livarno (Pościel satynowa\nwym. 160 x 200 cm)",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/4066628140371_PL_P",
     "url": "https://sklep.kaufland.pl/oferta/przeglad.html"
   },
   {
