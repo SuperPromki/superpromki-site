@@ -166,6 +166,17 @@
   },
   {
     "store": "Lidl",
+    "category": "Warzywa",
+    "name": "Pomidory truskawowe",
+    "oldPrice": null,
+    "newPrice": 15.99,
+    "discountPct": null,
+    "note": "wymaga aplikacji Lidl Plus",
+    "image": "https://www.lidl.pl/assets/gcpbb230843fce148a494736c5c22d497ad.png",
+    "url": "https://www.lidl.pl/p/pomidory-truskawowe/p11029802"
+  },
+  {
+    "store": "Lidl",
     "category": "Owoce",
     "name": "Bio Cytryny",
     "oldPrice": null,
@@ -185,6 +196,17 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcpdfc2ecfc748e458f95ef1862135585ce.png",
     "url": "https://www.lidl.pl/p/maliny/p11029869"
+  },
+  {
+    "store": "Lidl",
+    "category": "Owoce",
+    "name": "Truskawki",
+    "oldPrice": 14.99,
+    "newPrice": 9.99,
+    "discountPct": 33,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp56bfe966b7544f7589bd8dd0f66c6098.png",
+    "url": "https://www.lidl.pl/p/truskawki/p11029931"
   },
   {
     "store": "Lidl",
