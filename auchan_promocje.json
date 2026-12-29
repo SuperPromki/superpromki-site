@@ -12,17 +12,6 @@
   },
   {
     "store": "Auchan",
-    "category": "Soki, nektary",
-    "name": "Sok pomarańczowy 100% Hortex 1 l",
-    "oldPrice": null,
-    "newPrice": 6.89,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/5c80d2d8-7cfa-496e-91da-89d9d3fd916b/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/sok-pomaranczowy-100-hortex-1-l/00028375",
-    "note": "2  za 9,96 zł"
-  },
-  {
-    "store": "Auchan",
     "category": "Napoje",
     "name": "Napój gazowany Cola Zero Coca-Cola 1.5 l",
     "oldPrice": null,
@@ -45,47 +34,14 @@
   },
   {
     "store": "Auchan",
-    "category": "Wędliny",
-    "name": "Szynka 100% mięsa Dolina Dobra 100 g",
+    "category": "Soki, nektary",
+    "name": "Sok pomarańczowy 100% Hortex 1 l",
     "oldPrice": null,
-    "newPrice": 7.64,
+    "newPrice": 6.89,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/64c78561-92ba-4893-b448-8c3ad2e318cb/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/szynka-100-miesa-dolina-dobra-100-g/00785995",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Ryby i owoce morza",
-    "name": "Łosoś atlantycki, wędzony na zimno, plastrowany Suempol 100 g",
-    "oldPrice": 16.38,
-    "newPrice": 10.98,
-    "discountPct": 33,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/0ecfab8c-1e7c-482d-993f-406d12384a4c/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/losos-atlantycki-wedzony-na-zimno-plastrowany-suempol-100-g/00566278",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Napoje",
-    "name": "Woda mineralna niegazowana Nałęczowianka 6 x 1,5 l ",
-    "oldPrice": null,
-    "newPrice": 19.08,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1ceba07b-fa5f-476d-9b0c-2022d74d492e/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/woda-mineralna-niegazowana-naleczowianka-6-x-1-5-l/00635901",
-    "note": "2  za 20,28 zł"
-  },
-  {
-    "store": "Auchan",
-    "category": "Sosy i przeciery",
-    "name": "Passata pomidorowa Mutti 700 g",
-    "oldPrice": null,
-    "newPrice": 9.78,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/9507744a-382c-4d1a-a00e-bb534946118e/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/passata-pomidorowa-mutti-700-g/00443989",
-    "note": "Drugi za 5 zł"
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/5c80d2d8-7cfa-496e-91da-89d9d3fd916b/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/sok-pomaranczowy-100-hortex-1-l/00028375",
+    "note": "2  za 9,96 zł"
   },
   {
     "store": "Auchan",
@@ -111,6 +67,39 @@
   },
   {
     "store": "Auchan",
+    "category": "Wędliny",
+    "name": "Szynka 100% mięsa Dolina Dobra 100 g",
+    "oldPrice": null,
+    "newPrice": 7.64,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/64c78561-92ba-4893-b448-8c3ad2e318cb/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/szynka-100-miesa-dolina-dobra-100-g/00785995",
+    "note": "2+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Sosy i przeciery",
+    "name": "Passata pomidorowa Mutti 700 g",
+    "oldPrice": null,
+    "newPrice": 9.78,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/9507744a-382c-4d1a-a00e-bb534946118e/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/passata-pomidorowa-mutti-700-g/00443989",
+    "note": "Drugi za 5 zł"
+  },
+  {
+    "store": "Auchan",
+    "category": "Napoje",
+    "name": "Woda mineralna niegazowana Nałęczowianka 6 x 1,5 l ",
+    "oldPrice": null,
+    "newPrice": 19.08,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1ceba07b-fa5f-476d-9b0c-2022d74d492e/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/woda-mineralna-niegazowana-naleczowianka-6-x-1-5-l/00635901",
+    "note": "2  za 20,28 zł"
+  },
+  {
+    "store": "Auchan",
     "category": "Napoje",
     "name": "Napój gazowany Zero Cukru o smaku cola nieposiadający wartości energetycznej PEPSI 2 x 1,5 l",
     "oldPrice": 15.96,
@@ -118,6 +107,50 @@
     "discountPct": 25,
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1d735dc9-7234-405f-94fa-9ef47b314843/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/napoj-gazowany-zero-cukru-o-smaku-cola-nieposiadajacy-wartosci-energetycznej-pepsi-2-x-1-5-l/00634172",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Ryby i owoce morza",
+    "name": "Łosoś atlantycki, wędzony na zimno, plastrowany Suempol 100 g",
+    "oldPrice": 16.38,
+    "newPrice": 10.98,
+    "discountPct": 33,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/0ecfab8c-1e7c-482d-993f-406d12384a4c/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/losos-atlantycki-wedzony-na-zimno-plastrowany-suempol-100-g/00566278",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Sery",
+    "name": "Ser camembert naturalny Turek 120 g",
+    "oldPrice": null,
+    "newPrice": 6.98,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/4019e732-859b-40a7-b645-1a466289746b/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/ser-camembert-naturalny-turek-120-g/00127237",
+    "note": "2+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Mleko, nabiał i jaja",
+    "name": "Jogurt naturalny typ grecki Bakoma 170 g",
+    "oldPrice": 3.38,
+    "newPrice": 2.45,
+    "discountPct": 28,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/f97ab308-b470-493b-a334-ad460d0fd33e/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/jogurt-naturalny-typ-grecki-bakoma-170-g/00563487",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Owoce, warzywa i zioła",
+    "name": "Gruszki Owoce  Auchan na wagę ok. 600 g",
+    "oldPrice": 4.19,
+    "newPrice": 2.93,
+    "discountPct": 30,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1e77a44c-736b-4954-be71-0b15dc3e7bbf/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/gruszki-owoce-auchan-na-wage-ok-600-g/00033964",
     "note": null
   },
   {
@@ -133,13 +166,46 @@
   },
   {
     "store": "Auchan",
-    "category": "Owoce, warzywa i zioła",
-    "name": "Gruszki Owoce  Auchan na wagę ok. 600 g",
-    "oldPrice": 4.19,
-    "newPrice": 2.93,
-    "discountPct": 30,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1e77a44c-736b-4954-be71-0b15dc3e7bbf/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/gruszki-owoce-auchan-na-wage-ok-600-g/00033964",
+    "category": "Napoje",
+    "name": "Napój gazowany Cola Zero Coca-Cola 1,5 l",
+    "oldPrice": null,
+    "newPrice": 8.98,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1cd01947-09f9-4d9f-9dd6-3ca584964ada/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-cola-zero-coca-cola-1-5-l/00740891",
+    "note": "Trzeci za 1 gr"
+  },
+  {
+    "store": "Auchan",
+    "category": "Napoje",
+    "name": "Napój gazowany Zero Sugar o smaku cytrynowo-limonkowym  Sprite 1,5 l",
+    "oldPrice": null,
+    "newPrice": 8.98,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/16e1f55c-9e6e-44bf-89c6-e700c21c39cf/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-zero-sugar-o-smaku-cytrynowo-limonkowym-sprite-1-5-l/00633708",
+    "note": "Trzeci za 1 gr"
+  },
+  {
+    "store": "Auchan",
+    "category": "Słodycze",
+    "name": "Wafel przekładany kremem kakaowym w czekoladzie Grześki 48 g",
+    "oldPrice": null,
+    "newPrice": 2.58,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/3386da4e-de13-4017-89c3-bf3c3d3bdf69/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/wafel-przekladany-kremem-kakaowym-w-czekoladzie-grzeski-48-g/00503114",
+    "note": "1+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Słodycze",
+    "name": "Czekolada gorzka 64% kakao Wawel 90 g",
+    "oldPrice": 7.49,
+    "newPrice": 4.89,
+    "discountPct": 35,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/45438fb5-41a8-440c-bbe8-7b233abfdb39/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/czekolada-gorzka-64-kakao-wawel-90-g/00237356",
     "note": null
   },
   {
@@ -166,47 +232,14 @@
   },
   {
     "store": "Auchan",
-    "category": "Sery",
-    "name": "Ser mozzarella w zalewie Galbani 150 g",
-    "oldPrice": 8.98,
-    "newPrice": 6.45,
-    "discountPct": 28,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1eb61a47-d907-42ac-8ae5-1db0d1f563e8/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/ser-mozzarella-w-zalewie-galbani-150-g/00585418",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Mleko, nabiał i jaja",
-    "name": "Jogurt naturalny typ grecki Bakoma 170 g",
-    "oldPrice": 3.38,
-    "newPrice": 2.45,
-    "discountPct": 28,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/f97ab308-b470-493b-a334-ad460d0fd33e/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/jogurt-naturalny-typ-grecki-bakoma-170-g/00563487",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Napoje",
-    "name": "Napój gazowany Cola Zero Coca-Cola 1,5 l",
+    "category": "Słone przekąski",
+    "name": "Chipsy ziemniaczane o smaku papryki Lay's 200 g",
     "oldPrice": null,
-    "newPrice": 8.98,
+    "newPrice": 9.48,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1cd01947-09f9-4d9f-9dd6-3ca584964ada/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-cola-zero-coca-cola-1-5-l/00740891",
-    "note": "Trzeci za 1 gr"
-  },
-  {
-    "store": "Auchan",
-    "category": "Napoje",
-    "name": "Napój gazowany Zero Sugar o smaku cytrynowo-limonkowym  Sprite 1,5 l",
-    "oldPrice": null,
-    "newPrice": 8.98,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/16e1f55c-9e6e-44bf-89c6-e700c21c39cf/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-zero-sugar-o-smaku-cytrynowo-limonkowym-sprite-1-5-l/00633708",
-    "note": "Trzeci za 1 gr"
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/2452089c-fab5-43f4-bc7b-32daaa46117e/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/chipsy-ziemniaczane-o-smaku-papryki-lay-s-200-g/00963054",
+    "note": "Drugi 60% taniej"
   },
   {
     "store": "Auchan",
@@ -221,14 +254,14 @@
   },
   {
     "store": "Auchan",
-    "category": "Sery",
-    "name": "Ser camembert naturalny Turek 120 g",
+    "category": "Dania gotowe i wyroby garmażeryjne",
+    "name": "Gnocchi włoskie kopytka ziemniaczane Primo Gusto 500 g",
     "oldPrice": null,
-    "newPrice": 6.98,
+    "newPrice": 8.08,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/4019e732-859b-40a7-b645-1a466289746b/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/ser-camembert-naturalny-turek-120-g/00127237",
-    "note": "2+1 za grosz"
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b80a83a4-5768-4b98-8933-22955bbc51bf/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/gnocchi-wloskie-kopytka-ziemniaczane-primo-gusto-500-g/00045957",
+    "note": "Drugi za 1 zł"
   },
   {
     "store": "Auchan",
@@ -244,13 +277,24 @@
   {
     "store": "Auchan",
     "category": "Słone przekąski",
-    "name": "Chipsy ziemniaczane o smaku papryki Lay's 200 g",
+    "name": "Tortilla chipsy kukurydziane o smaku sera Auchan 150 g",
     "oldPrice": null,
-    "newPrice": 9.48,
+    "newPrice": 3.99,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/2452089c-fab5-43f4-bc7b-32daaa46117e/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/chipsy-ziemniaczane-o-smaku-papryki-lay-s-200-g/00963054",
-    "note": "Drugi 60% taniej"
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/ad1cdde1-0ad2-4476-b228-a668b9045776/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/tortilla-chipsy-kukurydziane-o-smaku-sera-auchan-150-g/00884002",
+    "note": "2+1 za grosz"
+  },
+  {
+    "store": "Auchan",
+    "category": "Wędliny",
+    "name": "Kabanosy Exclusive z indyka Tarczyński 90 g",
+    "oldPrice": null,
+    "newPrice": 7.89,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/bf602ab4-6666-4688-bcd3-cb2a4f01f3cf/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/kabanosy-exclusive-z-indyka-tarczynski-90-g/00523842",
+    "note": "2+1 za grosz"
   },
   {
     "store": "Auchan",
@@ -261,6 +305,39 @@
     "discountPct": 31,
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/13244251-1c84-47ad-864c-daa3a7da6511/300x300.jpg",
     "url": "https://zakupy.auchan.pl/products/krakersy-pelnoziarniste-sezam-len-i-chia-dobry-chrup-lajkonik-100-g/00285166",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Słone przekąski",
+    "name": "Chipsy Oven Baked o smaku grilowanej papryki Lay's 180 g",
+    "oldPrice": null,
+    "newPrice": 9.48,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/45b473de-97a0-494f-a07e-046f5f75f603/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/chipsy-oven-baked-o-smaku-grilowanej-papryki-lay-s-180-g/00963414",
+    "note": "Drugi 60% taniej"
+  },
+  {
+    "store": "Auchan",
+    "category": "Słone przekąski",
+    "name": "Chipsy ziemniaczane o smaku serka fromage Lay's 200 g",
+    "oldPrice": null,
+    "newPrice": 9.48,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/6ca5a96d-81d0-44d7-b618-2f0829b8a4eb/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/chipsy-ziemniaczane-o-smaku-serka-fromage-lay-s-200-g/00963048",
+    "note": "Drugi 60% taniej"
+  },
+  {
+    "store": "Auchan",
+    "category": "Papier toaletowy, ręczniki i chusteczki",
+    "name": "Papier toaletowy Mega rolki bez końca Foxy 4 rolki",
+    "oldPrice": 17.18,
+    "newPrice": 9.99,
+    "discountPct": 42,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/ef5c7379-b17a-448a-ac19-cd365d62e629/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/papier-toaletowy-mega-rolki-bez-konca-foxy-4-rolki/00290100",
     "note": null
   },
   {
@@ -277,45 +354,12 @@
   {
     "store": "Auchan",
     "category": "Słone przekąski",
-    "name": "Chipsy ziemniaczane o smaku serka fromage Lay's 200 g",
+    "name": "Chipsy Oven Baked o smaku jogurtu z ziołami  Lay's 180 g",
     "oldPrice": null,
     "newPrice": 9.48,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/6ca5a96d-81d0-44d7-b618-2f0829b8a4eb/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/chipsy-ziemniaczane-o-smaku-serka-fromage-lay-s-200-g/00963048",
-    "note": "Drugi 60% taniej"
-  },
-  {
-    "store": "Auchan",
-    "category": "Wędliny",
-    "name": "Kiełbasa Krakowska Dolina Dobra 90 g",
-    "oldPrice": null,
-    "newPrice": 7.64,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/db4abaab-9a94-4f7a-8e5e-c7de702d6d18/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/kielbasa-krakowska-dolina-dobra-90-g/00515845",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Soki, nektary",
-    "name": "Sok pomarańczowy 100% Hortex 1 l",
-    "oldPrice": null,
-    "newPrice": 6.89,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b1084786-b86c-4ed0-baa8-3a12397c053c/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/sok-pomaranczowy-100-hortex-1-l/00631851",
-    "note": "2  za 9,96 zł"
-  },
-  {
-    "store": "Auchan",
-    "category": "Słone przekąski",
-    "name": "Chipsy Oven Baked o smaku grilowanej papryki Lay's 180 g",
-    "oldPrice": null,
-    "newPrice": 9.48,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/45b473de-97a0-494f-a07e-046f5f75f603/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/chipsy-oven-baked-o-smaku-grilowanej-papryki-lay-s-180-g/00963414",
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/604b72be-dd12-4d83-986b-c946819f6d50/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/chipsy-oven-baked-o-smaku-jogurtu-z-ziolami-lay-s-180-g/00963355",
     "note": "Drugi 60% taniej"
   },
   {
@@ -331,6 +375,39 @@
   },
   {
     "store": "Auchan",
+    "category": "Mleko, nabiał i jaja",
+    "name": "Jogurt naturalny z probiotykami Activia 165 g",
+    "oldPrice": 3.14,
+    "newPrice": 2.45,
+    "discountPct": 22,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/fab43fb5-2eb2-4adf-a18a-6626865a8053/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/jogurt-naturalny-z-probiotykami-activia-165-g/00960098",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Owoce, warzywa i zioła",
+    "name": "Limonka Owoce  Auchan na wagę ok. 300 g",
+    "oldPrice": 8.4,
+    "newPrice": 4.5,
+    "discountPct": 46,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b4940a98-8000-45d7-a154-9e0798462ee3/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/limonka-owoce-auchan-na-wage-ok-300-g/00031928",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Sery",
+    "name": "Ser mozzarella w zalewie Galbani 150 g",
+    "oldPrice": 8.98,
+    "newPrice": 6.45,
+    "discountPct": 28,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/1eb61a47-d907-42ac-8ae5-1db0d1f563e8/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/ser-mozzarella-w-zalewie-galbani-150-g/00585418",
+    "note": null
+  },
+  {
+    "store": "Auchan",
     "category": "Słone przekąski",
     "name": "Tortilla naturalne solone Auchan 150 g",
     "oldPrice": null,
@@ -342,14 +419,14 @@
   },
   {
     "store": "Auchan",
-    "category": "Wędliny",
-    "name": "Kabanosy Exclusive z indyka Tarczyński 90 g",
-    "oldPrice": null,
-    "newPrice": 7.89,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/bf602ab4-6666-4688-bcd3-cb2a4f01f3cf/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/kabanosy-exclusive-z-indyka-tarczynski-90-g/00523842",
-    "note": "2+1 za grosz"
+    "category": "Bez laktozy",
+    "name": "Serek homogenizowany waniliowy bez laktozy Maluta 220 g",
+    "oldPrice": 3.79,
+    "newPrice": 2.79,
+    "discountPct": 26,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/8262a8e7-25fa-45de-a54c-8ea6c962b53a/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/serek-homogenizowany-waniliowy-bez-laktozy-maluta-220-g/00097859",
+    "note": null
   },
   {
     "store": "Auchan",
@@ -364,25 +441,25 @@
   },
   {
     "store": "Auchan",
-    "category": "Słone przekąski",
-    "name": "Tortilla chipsy kukurydziane o smaku sera Auchan 150 g",
+    "category": "Napoje",
+    "name": "Napój energetyczny  Red Bull 250 ml",
     "oldPrice": null,
-    "newPrice": 3.99,
+    "newPrice": 6.48,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/ad1cdde1-0ad2-4476-b228-a668b9045776/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/tortilla-chipsy-kukurydziane-o-smaku-sera-auchan-150-g/00884002",
-    "note": "2+1 za grosz"
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/4af465ea-f41e-4e6f-8ac4-988fc21d6c18/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/napoj-energetyczny-red-bull-250-ml/00775898",
+    "note": "3  za 14,94 zł"
   },
   {
     "store": "Auchan",
-    "category": "Kuchnie Świata",
-    "name": "Sushi Nori Auchan 6 arkuszy",
-    "oldPrice": null,
-    "newPrice": 5.99,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e637c171-cbde-40e3-b270-9864998fb0fd/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/sushi-nori-auchan-6-arkuszy/00199707",
-    "note": "2  za 9,58 zł"
+    "category": "Sery",
+    "name": "Mascarpone Auchan 500 g",
+    "oldPrice": 15.99,
+    "newPrice": 12.79,
+    "discountPct": 20,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7737cefb-78a0-4a71-816b-9d735c19cd3a/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/mascarpone-auchan-500-g/00615178",
+    "note": null
   },
   {
     "store": "Auchan",
@@ -397,35 +474,46 @@
   },
   {
     "store": "Auchan",
-    "category": "Słone przekąski",
-    "name": "Chrupki o smaku serowym Cheetos 130 g",
-    "oldPrice": 7.49,
-    "newPrice": 4.86,
-    "discountPct": 35,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/0b1f94f5-b919-4c0d-941f-e2006e9fa5cf/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/chrupki-o-smaku-serowym-cheetos-130-g/00869867",
-    "note": null
+    "category": "Soki, nektary",
+    "name": "Sok pomarańczowy 100% Hortex 1 l",
+    "oldPrice": null,
+    "newPrice": 5.98,
+    "discountPct": null,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/b1084786-b86c-4ed0-baa8-3a12397c053c/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/sok-pomaranczowy-100-hortex-1-l/00631851",
+    "note": "2  za 9,96 zł"
   },
   {
     "store": "Auchan",
-    "category": "Słone przekąski",
-    "name": "Chipsy Oven Baked o smaku jogurtu z ziołami  Lay's 180 g",
+    "category": "Napoje",
+    "name": "Napój gazowany Orange zero sugar o smaku pomarańczowym  Fanta 1,5 l",
     "oldPrice": null,
-    "newPrice": 9.48,
+    "newPrice": 8.98,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/604b72be-dd12-4d83-986b-c946819f6d50/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/chipsy-oven-baked-o-smaku-jogurtu-z-ziolami-lay-s-180-g/00963355",
-    "note": "Drugi 60% taniej"
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/2bcc1e9e-d74e-48af-b8f2-a1ddc76069fe/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-orange-zero-sugar-o-smaku-pomaranczowym-fanta-1-5-l/00633699",
+    "note": "Trzeci za 1 gr"
   },
   {
     "store": "Auchan",
     "category": "Wędliny",
-    "name": "Drobiowa szyneczka Dobrusie Dolina Dobra 100 g",
+    "name": "Szynka Szwarcwaldzka Auchan 80 g",
+    "oldPrice": 7.49,
+    "newPrice": 6.49,
+    "discountPct": 13,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/cbae5001-4311-4986-8ece-e96341321f06/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/szynka-szwarcwaldzka-auchan-80-g/00987573",
+    "note": null
+  },
+  {
+    "store": "Auchan",
+    "category": "Wędliny",
+    "name": "Kiełbasa Krakowska Dolina Dobra 90 g",
     "oldPrice": null,
-    "newPrice": 9.59,
+    "newPrice": 7.64,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/05046511-5618-476c-a3f1-5b2f14f911a1/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/drobiowa-szyneczka-dobrusie-dolina-dobra-100-g/00779059",
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/db4abaab-9a94-4f7a-8e5e-c7de702d6d18/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/kielbasa-krakowska-dolina-dobra-90-g/00515845",
     "note": "2+1 za grosz"
   },
   {
@@ -441,112 +529,24 @@
   },
   {
     "store": "Auchan",
-    "category": "Kawa",
-    "name": "Napój owsiany bez laktozy Inka 1 l",
-    "oldPrice": null,
-    "newPrice": 9.18,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/9a9ab954-e59c-4c74-9956-31f4f711bf4d/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/napoj-owsiany-bez-laktozy-inka-1-l/00130536",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Soki, nektary",
-    "name": "Napój wieloowocowy Mango Tymbark 1 l",
-    "oldPrice": null,
-    "newPrice": 4.49,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/481d9228-3c21-438f-a1f5-687b4de82d2a/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/napoj-wieloowocowy-mango-tymbark-1-l/00974873",
-    "note": "2  za 7,16 zł"
-  },
-  {
-    "store": "Auchan",
-    "category": "Słone przekąski",
-    "name": "Tortilla  słodkie chilli Auchan 150 g",
-    "oldPrice": null,
-    "newPrice": 3.99,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/02d85f88-1902-43ca-b96b-63cc40cbaa40/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/tortilla-slodkie-chilli-auchan-150-g/00302356",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Słone przekąski",
-    "name": "Chipsy original Pringles 165 g",
-    "oldPrice": 11.08,
-    "newPrice": 7.98,
-    "discountPct": 28,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/5aa9799a-9793-49d8-b5cf-abacca922a26/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/chipsy-original-pringles-165-g/00187928",
+    "category": "Pewni Dobrego",
+    "name": "Ayran Pewni Dobrego 330 g",
+    "oldPrice": 2.69,
+    "newPrice": 2.45,
+    "discountPct": 9,
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/7aa3bc47-4d59-40f9-8af0-039a1da8b1c6/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/ayran-pewni-dobrego-330-g/00367552",
     "note": null
   },
   {
     "store": "Auchan",
-    "category": "Wędliny",
-    "name": "Szyneczka Dobrusie Dolina Dobra 100 g",
+    "category": "Kuchnie Świata",
+    "name": "Sushi Nori Auchan 6 arkuszy",
     "oldPrice": null,
-    "newPrice": 7.64,
+    "newPrice": 5.99,
     "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/19d8e6f0-e938-4b39-a118-8f2f3883fb54/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/szyneczka-dobrusie-dolina-dobra-100-g/00584842",
-    "note": "2+1 za grosz"
-  },
-  {
-    "store": "Auchan",
-    "category": "Napoje",
-    "name": "Woda mineralna mocniejszy gaz Nałęczowianka 6 x 1,5 l",
-    "oldPrice": null,
-    "newPrice": 19.08,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/d1d53a5b-7a26-4cde-a180-fda9746b0e4c/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/woda-mineralna-mocniejszy-gaz-naleczowianka-6-x-1-5-l/00635897",
-    "note": "2  za 20,28 zł"
-  },
-  {
-    "store": "Auchan",
-    "category": "Słone przekąski",
-    "name": "Chipsy Strong o smaku chili i limonki  Lay's 190 g",
-    "oldPrice": null,
-    "newPrice": 9.48,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a03446e3-eae1-4de2-9089-af351c747679/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/chipsy-strong-o-smaku-chili-i-limonki-lay-s-190-g/00963220",
-    "note": "Drugi 60% taniej"
-  },
-  {
-    "store": "Auchan",
-    "category": "Wędliny",
-    "name": "Szynka Szwarcwaldzka Auchan 80 g",
-    "oldPrice": 7.49,
-    "newPrice": 6.49,
-    "discountPct": 13,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/cbae5001-4311-4986-8ece-e96341321f06/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/szynka-szwarcwaldzka-auchan-80-g/00987573",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Napoje",
-    "name": "Napój gazowany o smaku cola PEPSI 2 x 1,5 l",
-    "oldPrice": 15.96,
-    "newPrice": 11.97,
-    "discountPct": 25,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/668d302b-b66d-4a19-8435-3272e887090d/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/napoj-gazowany-o-smaku-cola-pepsi-2-x-1-5-l/00634167",
-    "note": null
-  },
-  {
-    "store": "Auchan",
-    "category": "Wędliny",
-    "name": "Kabanosy Exclusive wołowe z wieprzowiną Tarczyński 90 g",
-    "oldPrice": null,
-    "newPrice": 7.89,
-    "discountPct": null,
-    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/de096d20-5032-460f-886a-ea828dfa5f91/300x300.jpg",
-    "url": "https://zakupy.auchan.pl/products/kabanosy-exclusive-wolowe-z-wieprzowina-tarczynski-90-g/00181515",
-    "note": "2+1 za grosz"
+    "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e637c171-cbde-40e3-b270-9864998fb0fd/300x300.jpg",
+    "url": "https://zakupy.auchan.pl/products/sushi-nori-auchan-6-arkuszy/00199707",
+    "note": "2  za 9,58 zł"
   }
 ]
