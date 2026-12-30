@@ -155,6 +155,28 @@
   },
   {
     "store": "Lidl",
+    "category": "Konserwy mięsne i rybne",
+    "name": "DELUXE Selekcja pasztetów",
+    "oldPrice": null,
+    "newPrice": 10.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp07cd752dca194e41b083858009226de2.png",
+    "url": "https://www.lidl.pl/p/deluxe-selekcja-pasztetow/p11030693"
+  },
+  {
+    "store": "Lidl",
+    "category": "Ryby i owoce morza mrożone",
+    "name": "DELUXE Carpaccio",
+    "oldPrice": null,
+    "newPrice": 16.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp419cc803cd2649928a1d3135a7dfbbd9.png",
+    "url": "https://www.lidl.pl/p/deluxe-carpaccio/p11113443"
+  },
+  {
+    "store": "Lidl",
     "category": "Kiełbasy i wędliny",
     "name": "PIKOK Selekcja szynek w plastrach",
     "oldPrice": 9.99,
@@ -174,6 +196,39 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp2d005e24fdb5405e801c8c6cddfa35a6.png",
     "url": "https://www.lidl.pl/p/deska-serow-ser-gran-reserva/p11138026"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "DELUXE Mortadella Bologna z pistacjami",
+    "oldPrice": null,
+    "newPrice": 7.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp50ecddc31b7145738dcc31ee960b9e74.png",
+    "url": "https://www.lidl.pl/p/deluxe-mortadella-bologna-z-pistacjami/p11140049"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
+    "name": "DELUXE Fiocchetto",
+    "oldPrice": null,
+    "newPrice": 9.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp610d001a455b4328a22239ab1ea62c52.png",
+    "url": "https://www.lidl.pl/p/deluxe-fiocchetto/p11147593"
+  },
+  {
+    "store": "Lidl",
+    "category": "Ser",
+    "name": "DELUXE Ser miękki dojrzewający Crémeux de Normandie",
+    "oldPrice": null,
+    "newPrice": 11.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp4cf1c07adb704960bc772b7e2ff07233.png",
+    "url": "https://www.lidl.pl/p/deluxe-ser-miekki-dojrzewajacy-cremeux-de-normandie/p11151328"
   },
   {
     "store": "Lidl",
@@ -200,6 +255,17 @@
   {
     "store": "Lidl",
     "category": "Kiełbasy i wędliny",
+    "name": "DELUXE Fuet, kiełbasa wieprzowa",
+    "oldPrice": null,
+    "newPrice": 11.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpcb4ab938f04a4890980de3c7557d3334.png",
+    "url": "https://www.lidl.pl/p/deluxe-fuet-kielbasa-wieprzowa/p11259693"
+  },
+  {
+    "store": "Lidl",
+    "category": "Kiełbasy i wędliny",
     "name": "PIKOK Prosciutto Cotto",
     "oldPrice": 11.19,
     "newPrice": 8.95,
@@ -218,6 +284,17 @@
     "note": "wymaga aplikacji Lidl Plus",
     "image": "https://www.lidl.pl/assets/gcp5e0b1c2611914c1b9b37fe318c213448.png",
     "url": "https://www.lidl.pl/p/rzeznik-karkowka-wieprzowa-bez-kosci/p11412197"
+  },
+  {
+    "store": "Lidl",
+    "category": "Ser",
+    "name": "DELUXE Selekcja 5 serów francuskich",
+    "oldPrice": null,
+    "newPrice": 29.99,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcp9cf71252dffb463a96fa848257dd6802.png",
+    "url": "https://www.lidl.pl/p/deluxe-selekcja-5-serow-francuskich/p11426411"
   },
   {
     "store": "Lidl",
@@ -277,6 +354,17 @@
   {
     "store": "Lidl",
     "category": "Napoje bezalkoholowe",
+    "name": "Pepsi, Pepsi Zero, Mirinda lub 7UP",
+    "oldPrice": null,
+    "newPrice": 7.98,
+    "discountPct": null,
+    "note": null,
+    "image": "https://www.lidl.pl/assets/gcpeb1cc2d0ec814d3ba477407339f2cfb1.png",
+    "url": "https://www.lidl.pl/p/pepsi-pepsi-zero-mirinda-lub-7up/p12213968"
+  },
+  {
+    "store": "Lidl",
+    "category": "Napoje bezalkoholowe",
     "name": "Coca-Cola, Coca-Cola Zero, Fanta Orange lub Sprite",
     "oldPrice": null,
     "newPrice": 11.98,
@@ -284,17 +372,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp2d3c2dde024c49f6a755dee14b19320e.png",
     "url": "https://www.lidl.pl/p/coca-cola-coca-cola-zero-fanta-orange-lub-sprite/p12232429"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ser",
-    "name": "DELUXE Selekcja 5 serów francuskich",
-    "oldPrice": null,
-    "newPrice": 29.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp9cf71252dffb463a96fa848257dd6802.png",
-    "url": "https://www.lidl.pl/p/deluxe-selekcja-5-serow-francuskich/p11426411"
   },
   {
     "store": "Lidl",
@@ -331,39 +408,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Pomidory truskawowe",
-    "oldPrice": null,
-    "newPrice": 15.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpbb230843fce148a494736c5c22d497ad.png",
-    "url": "https://www.lidl.pl/p/pomidory-truskawowe/p11029802"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Bio Cytryny",
-    "oldPrice": null,
-    "newPrice": 4.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpeff07836b37b43d49f50350eb543b2b9.png",
-    "url": "https://www.lidl.pl/p/bio-cytryny/p11029856"
-  },
-  {
-    "store": "Lidl",
-    "category": "Mrożone owoce i warzywa",
-    "name": "Maliny",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpdfc2ecfc748e458f95ef1862135585ce.png",
-    "url": "https://www.lidl.pl/p/maliny/p11029869"
-  },
-  {
-    "store": "Lidl",
     "category": "Owoce",
     "name": "Truskawki",
     "oldPrice": 14.99,
@@ -394,28 +438,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp4d140e4906d24b22820408665f84f91e.png",
     "url": "https://www.lidl.pl/p/winogrona-jasne-bezpestkowe/p11030020"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Limetki",
-    "oldPrice": null,
-    "newPrice": 1.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp2442a716973a478297fcc2866ed56041.png",
-    "url": "https://www.lidl.pl/p/limetki/p11030139"
-  },
-  {
-    "store": "Lidl",
-    "category": "Konserwy mięsne i rybne",
-    "name": "DELUXE Selekcja pasztetów",
-    "oldPrice": null,
-    "newPrice": 10.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp07cd752dca194e41b083858009226de2.png",
-    "url": "https://www.lidl.pl/p/deluxe-selekcja-pasztetow/p11030693"
   },
   {
     "store": "Lidl",
@@ -463,50 +485,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Ryby i owoce morza mrożone",
-    "name": "DELUXE Carpaccio",
-    "oldPrice": null,
-    "newPrice": 16.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp419cc803cd2649928a1d3135a7dfbbd9.png",
-    "url": "https://www.lidl.pl/p/deluxe-carpaccio/p11113443"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Mortadella Bologna z pistacjami",
-    "oldPrice": null,
-    "newPrice": 7.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp50ecddc31b7145738dcc31ee960b9e74.png",
-    "url": "https://www.lidl.pl/p/deluxe-mortadella-bologna-z-pistacjami/p11140049"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Fiocchetto",
-    "oldPrice": null,
-    "newPrice": 9.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp610d001a455b4328a22239ab1ea62c52.png",
-    "url": "https://www.lidl.pl/p/deluxe-fiocchetto/p11147593"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Pomelo żółte, luzem",
-    "oldPrice": null,
-    "newPrice": 5.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpb5f58c1e33e14cbdaebf7c4fc20d4797.png",
-    "url": "https://www.lidl.pl/p/pomelo-zolte-luzem/p11150773"
-  },
-  {
-    "store": "Lidl",
     "category": "Owoce",
     "name": "Melon żółty, luzem",
     "oldPrice": 8.99,
@@ -529,28 +507,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Owoce",
-    "name": "Bio Banany, luzem",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp807328cdd8bc4b3f99c3d1a8d7b41f37.png",
-    "url": "https://www.lidl.pl/p/bio-banany-luzem/p11150996"
-  },
-  {
-    "store": "Lidl",
-    "category": "Warzywa",
-    "name": "Ogórek długi zielony",
-    "oldPrice": null,
-    "newPrice": 2.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp7c5d9adbeeed4af7ba340e784635f4fe.png",
-    "url": "https://www.lidl.pl/p/ogorek-dlugi-zielony/p11151055"
-  },
-  {
-    "store": "Lidl",
     "category": "Świeże zioła",
     "name": "RYNECZEK LIDLA Mięta w doniczce",
     "oldPrice": null,
@@ -559,17 +515,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp4c3a1835c59b4e9e8286f0bf013ccee0.png",
     "url": "https://www.lidl.pl/p/ryneczek-lidla-mieta-w-doniczce/p11151180"
-  },
-  {
-    "store": "Lidl",
-    "category": "Ser",
-    "name": "DELUXE Ser miękki dojrzewający Crémeux de Normandie",
-    "oldPrice": null,
-    "newPrice": 11.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp4cf1c07adb704960bc772b7e2ff07233.png",
-    "url": "https://www.lidl.pl/p/deluxe-ser-miekki-dojrzewajacy-cremeux-de-normandie/p11151328"
   },
   {
     "store": "Lidl",
@@ -592,17 +537,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpb3c40a0638334689863a7c0dc95e9ce6.png",
     "url": "https://www.lidl.pl/p/papryczki-pikantne-luzem/p11214403"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "DELUXE Fuet, kiełbasa wieprzowa",
-    "oldPrice": null,
-    "newPrice": 11.99,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpcb4ab938f04a4890980de3c7557d3334.png",
-    "url": "https://www.lidl.pl/p/deluxe-fuet-kielbasa-wieprzowa/p11259693"
   },
   {
     "store": "Lidl",
@@ -672,28 +606,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Drób",
-    "name": "RZEŹNIK Polski kurczak – podudzia, XXL",
-    "oldPrice": null,
-    "newPrice": 6.49,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpe45633860460499dbfef0d7cc5e176a5.png",
-    "url": "https://www.lidl.pl/p/rzeznik-polski-kurczak-podudzia-xxl/p11408105"
-  },
-  {
-    "store": "Lidl",
-    "category": "Drób",
-    "name": "RZEŹNIK Polski kurczak – uda, XXL",
-    "oldPrice": null,
-    "newPrice": 6.49,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcpb68e528b7405462c8e79b852255c02b4.png",
-    "url": "https://www.lidl.pl/p/rzeznik-polski-kurczak-uda-xxl/p11408127"
-  },
-  {
-    "store": "Lidl",
     "category": "Jajka",
     "name": "ZŁOTA NIOSKA Polskie świeże jaja z chowu ściółkowego, wielkość M, klasa A",
     "oldPrice": null,
@@ -702,17 +614,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp4d0b26ba4a104315bcc9e4c8f3afc618.png",
     "url": "https://www.lidl.pl/p/zlota-nioska-polskie-swieze-jaja-z-chowu-sciolkowego-wielkosc-m-klasa-a/p11410158"
-  },
-  {
-    "store": "Lidl",
-    "category": "Wieprzowina",
-    "name": "RZEŹNIK Mięso mielone z łopatki wieprzowej, XXL",
-    "oldPrice": 21.98,
-    "newPrice": 10.99,
-    "discountPct": 50,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp74ff5ccca8ce4cc9ba0b9e3b2f286f50.png",
-    "url": "https://www.lidl.pl/p/rzeznik-mieso-mielone-z-lopatki-wieprzowej-xxl/p11412175"
   },
   {
     "store": "Lidl",
@@ -727,28 +628,6 @@
   },
   {
     "store": "Lidl",
-    "category": "Ser",
-    "name": "PILOS Ser Carski w plastrach, XXL",
-    "oldPrice": 11.99,
-    "newPrice": 9.99,
-    "discountPct": 16,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpe2aeb1bd354f48f991db82102f94d57e.png",
-    "url": "https://www.lidl.pl/p/pilos-ser-carski-w-plastrach-xxl/p11433378"
-  },
-  {
-    "store": "Lidl",
-    "category": "Kiełbasy i wędliny",
-    "name": "PIKOK Parówki z szynki, XXL",
-    "oldPrice": 11.39,
-    "newPrice": 6.99,
-    "discountPct": 38,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcp598bf72a630b4590a90dafc23da1faab.png",
-    "url": "https://www.lidl.pl/p/pikok-parowki-z-szynki-xxl/p11437364"
-  },
-  {
-    "store": "Lidl",
     "category": "Warzywa",
     "name": "RYNECZEK LIDLA Polska cebula szalotka, luzem",
     "oldPrice": 1.19,
@@ -757,17 +636,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcp17c5d3b29d4649feac3bbcfeade6fde9.png",
     "url": "https://www.lidl.pl/p/ryneczek-lidla-polska-cebula-szalotka-luzem/p11490908"
-  },
-  {
-    "store": "Lidl",
-    "category": "Owoce",
-    "name": "Awokado Hass",
-    "oldPrice": null,
-    "newPrice": 6.99,
-    "discountPct": null,
-    "note": "wymaga aplikacji Lidl Plus",
-    "image": "https://www.lidl.pl/assets/gcp737bac5cdbb34af4b99711e798563379.png",
-    "url": "https://www.lidl.pl/p/awokado-hass/p11492051"
   },
   {
     "store": "Lidl",
@@ -812,17 +680,6 @@
     "note": null,
     "image": "https://www.lidl.pl/assets/gcpefd152ea48be4faa9c9d66c2e64b6ff2.png",
     "url": "https://www.lidl.pl/p/mila-s-world-karma-mokra-dla-kota-pate-saszetki/p11701112"
-  },
-  {
-    "store": "Lidl",
-    "category": "Napoje bezalkoholowe",
-    "name": "Pepsi, Pepsi Zero, Mirinda lub 7UP",
-    "oldPrice": null,
-    "newPrice": 7.98,
-    "discountPct": null,
-    "note": null,
-    "image": "https://www.lidl.pl/assets/gcpeb1cc2d0ec814d3ba477407339f2cfb1.png",
-    "url": "https://www.lidl.pl/p/pepsi-pepsi-zero-mirinda-lub-7up/p12213968"
   },
   {
     "store": "Lidl",
